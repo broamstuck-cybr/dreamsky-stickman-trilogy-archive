@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>height</key>
+	<string>640</string>
+	<key>Q</key>
+	<dict>
+		<key>x</key>
+		<string>217</string>
+		<key>y</key>
+		<string>56.799999999999955</string>
+	</dict>
+	<key>R</key>
+	<dict>
+		<key>x</key>
+		<string>302</string>
+		<key>y</key>
+		<string>115.75</string>
+	</dict>
+	<key>A</key>
+	<dict>
+		<key>x</key>
+		<string>87.54999999999995</string>
+		<key>y</key>
+		<string>83.75</string>
+	</dict>
+	<key>width</key>
+	<string>960</string>
+	<key>W</key>
+	<dict>
+		<key>x</key>
+		<string>204.39999999999998</string>
+		<key>y</key>
+		<string>144.3</string>
+	</dict>
+	<key>E</key>
+	<dict>
+		<key>x</key>
+		<string>133.39999999999998</string>
+		<key>y</key>
+		<string>205.3</string>
+	</dict>
+	<key>J</key>
+	<dict>
+		<key>x</key>
+		<string>49.549999999999955</string>
+		<key>y</key>
+		<string>208.3</string>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,25 @@
+{
+  "game": "Stickman Ninja (v1.13)",
+  "smali": {
+    "kept_smali": 2720,
+    "skipped_ad_sdk_smali": 12970
+  },
+  "cpp_native": {
+    "libcocos2dcpp.so": {
+      "total_syms": 66255,
+      "game_syms": 41737,
+      "classes": 1799
+    },
+    "libjs.so": {
+      "total_syms": 331,
+      "game_syms": 5,
+      "classes": 0
+    }
+  },
+  "assets_from_apk": 2535,
+  "assets_from_obb": 0,
+  "csb_parsed": 0,
+  "ccbi_parsed": 0,
+  "sqlite_tables_exported": 6,
+  "xml_plists_to_json": 5
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="@dimen/mol_dialog_width" android:layout_height="wrap_content">
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/mol_isfolder" android:background="@drawable/mol_click_back" android:paddingLeft="@dimen/mold_padding" android:paddingRight="@dimen/mold_padding" android:layout_width="fill_parent" android:layout_height="@dimen/mol_select_itme_height">
+            <TextView android:textSize="@dimen/mol_item_text" android:textColor="@color/mol_black" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/mol_descriptionId" android:layout_width="@dimen/mol_title_text_width" android:layout_height="fill_parent" android:text="Hay Day" android:maxLines="2" android:layout_alignParentLeft="true" />
+            <LinearLayout android:gravity="center" android:id="@id/mol_folder" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+                <ImageButton android:id="@id/mol_folder_image" android:background="@drawable/mol_folder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/mol_item_text" android:textColor="@color/mol_red" android:gravity="center" android:id="@id/mol_pay_points" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="@dimen/mold_padding" android:text="RP 200,000.00" android:layout_toLeftOf="@id/mol_folder" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="@dimen/mol_select_itme_height">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/mol_item_small_text" android:textColor="@color/mol_black" android:gravity="center" android:id="@id/mol_money_type" android:paddingLeft="@dimen/mold_padding" android:paddingTop="@dimen/mol_line_pad_top" android:paddingRight="@dimen/mold_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mol Indonesia" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="@dimen/mol_item_small_text" android:textColor="@color/mol_gray_1" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/mol_email" android:paddingRight="@dimen/mold_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="pupey@mol.com" android:singleLine="true" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/mol_item_small_text" android:textColor="@color/mol_black" android:gravity="left" android:id="@id/mol_balance_state" android:paddingLeft="@dimen/mold_padding" android:paddingTop="@dimen/mol_line_distance" android:paddingRight="@dimen/mold_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="RP 1,500,000.00" />
+        </LinearLayout>
+        <TextView android:id="@id/mol_point_opertor" android:background="@color/mol_opertor" android:paddingTop="@dimen/mol_line_pad_top" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <LinearLayout android:orientation="vertical" android:id="@id/mol_is_banlance" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/mol_item_small_text" android:textColor="@color/mol_red" android:gravity="center_vertical" android:paddingLeft="@dimen/mold_padding" android:layout_width="fill_parent" android:layout_height="@dimen/mol_pay_line_height" android:text="You do not have enough balance." />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/mol_folder_content" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:gravity="center_vertical" android:paddingLeft="@dimen/mold_padding" android:paddingRight="@dimen/mold_padding" android:layout_width="fill_parent" android:layout_height="@dimen/mol_pay_line_height">
+                    <TextView android:textSize="@dimen/mol_item_small_text" android:textColor="@color/mol_black" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="You need" android:layout_alignParentLeft="true" />
+                    <TextView android:textSize="@dimen/mol_item_small_text" android:textColor="@color/mol_black" android:gravity="center_vertical" android:id="@id/mol_you_need_points" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="500 MolPoints" android:layout_alignParentRight="true" />
+                </RelativeLayout>
+                <RelativeLayout android:gravity="center_vertical" android:paddingLeft="@dimen/mold_padding" android:paddingRight="@dimen/mold_padding" android:layout_width="fill_parent" android:layout_height="@dimen/mol_pay_line_height">
+                    <TextView android:textSize="@dimen/mol_item_small_text" android:textColor="@color/mol_black" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="You owe" android:layout_alignParentLeft="true" />
+                    <TextView android:textSize="@dimen/mol_item_small_text" android:textColor="@color/mol_black" android:gravity="center_vertical" android:id="@id/mol_you_own_points" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="0 MolPoints" android:layout_alignParentRight="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <TextView android:background="@color/mol_opertor" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/mol_other_wallets_btn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/mol_select_itme_height">
+                <TextView android:textSize="@dimen/mol_item_text" android:textColor="@color/mol_black" android:gravity="center_vertical" android:id="@id/mol_other_wallets" android:background="@drawable/mol_click_back" android:paddingLeft="@dimen/mold_padding" android:layout_width="fill_parent" android:layout_height="@dimen/mol_select_itme_height" android:text="Other Wallets" android:layout_alignParentLeft="true" />
+                <LinearLayout android:gravity="center" android:paddingRight="@dimen/mold_padding" android:layout_width="wrap_content" android:layout_height="@dimen/mol_select_itme_height" android:layout_alignParentRight="true">
+                    <ImageView android:background="@drawable/mol_go" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </RelativeLayout>
+            <TextView android:background="@color/mol_opertor" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/mol_item_small_text" android:textColor="@color/mol_red" android:gravity="center_vertical" android:id="@id/mol_despair" android:paddingLeft="@dimen/mold_padding" android:paddingRight="@dimen/mold_padding" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/mol_pay_line_height" android:text="You do not have enough balance." />
+        <RelativeLayout android:gravity="bottom" android:paddingLeft="@dimen/mold_padding" android:paddingRight="@dimen/mold_padding" android:paddingBottom="@dimen/mold_padding" android:layout_width="fill_parent" android:layout_height="@dimen/mol_pb_size">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/mol_logo" />
+            <Button android:id="@id/mol_wallet_pays" android:text="PAY" android:layout_alignParentRight="true" style="@style/mol_base_confirm_text" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

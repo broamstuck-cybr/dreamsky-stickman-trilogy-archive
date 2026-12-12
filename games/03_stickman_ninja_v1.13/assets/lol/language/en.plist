@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>推荐服:</key><string>Recommended:</string>
+		<key>服务器名称:</key><string>Server name:</string>
+		<key>您在队列的位置:第</key><string>queue: the</string>
+		<key>位</key><string>few</string>
+		<key>当前排队总人数:</key><string>Total of queued:</string>
+		<key>人</key><string>Num</string>
+		<key>等待中</key><string>Waiting</string>
+		<key>新区</key><string>New</string>
+		<key>维护</key><string>Disable</string>
+		<key>服</key><string>Server</string>
+		<key>维护中</key><string>Disabling</string>
+		<key>未绑定账号在切换账号后将会丢失，是否确定切换账号</key><string>Unbound account will be lost after switching account, whether to determine the switch account</string>
+		<key>确定</key><string>Sure</string>
+		<key>取消</key><string>Cancel</string>
+		<key>账号</key><string>Account</string>
+		<key>注册成功</key><string>Successful</string>
+		<key>密码</key><string>Password</string>
+		<key>客户端版本过低,请更新客户端</key><string>The client version is low, please update.</string>
+		<key>更新</key><string>Update</string>
+		<key>推荐</key><string>Recommended</string>
+		<key>推荐服务器</key><string>Recommended servers</string>
+		<key>选择服务器</key><string>Choose servers</string>
+		<key>绑定</key><string>Bind</string>
+		<key>账号(4-15个字符)</key><string>Account number (4-15 characters)</string>
+		<key>密码(6-15个字符)</key><string>Password (6-15 characters)</string>
+		<key>版本:%s</key><string>Version:%s</string>
+		<key>QQ群:%s</key><string>QQ Group:%s</string>
+		<key>请阅读并勾选同意服务条款，即可进入游戏</key><string>Please read and tick the agreed terms of service to enter the game</string>
+		<key>登录</key><string>Login</string>
+		<key>去推荐服</key><string>To recommend</string>
+		<key>退出排队</key><string>Exit queuing</string>
+		<key>登录排队</key><string>Login Queuing</string>
+		<key>返回</key><string>Return</string>
+		<key>微信登录</key><string>WeChat</string>
+		<key>快速注册</key><string>Quick</string>
+		<key>QQ登录</key><string>QQ</string>
+		<key>注册</key><string>Register</string>
+		<key>切换账号</key><string>Switch</string>
+		<key>我已经详细阅读并同意</key><string>I have read and agre</string>
+		<key>游戏使用许可及服务协议</key><string>Usage License and agreement</string>
+		<key>绑定账号</key><string>Bind</string>
+		<key>所有服务器</key><string>All servers</string>
+		<key>爆满</key><string>Full</string>
+		<key>流畅</key><string>Normal</string>
+		<key>请输入账号</key><string>enter account</string>
+		<key>账户</key><string>Account</string>
+		<key>拥有召唤师</key><string>Has the role</string>
+		<key>火柴不足！</key><string>Treasure insufficient</string>
+		<key>金币不足！</key><string>Coin insufficient</string>
+		<key>正在检查数据更新</key><string>Is checking the data update...</string>
+		<key>网络连接失败,请先检查系统设置,再重试！</key><string>Network connection failed, please check the system Settings, and try again!</string>
+		<key>重试</key><string>retry</string>
+		<key>检查设置</key><string>Check the Settings</string>
+		<key>更新完成正在初始化数据</key><string>Update is complete, initializing data...</string>
+		<key>有新的资源更新，是否立即下载？</key><string>There is a new resource updates, download now?</string>
+		<key>是</key><string>yes</string>
+		<key>否</key><string>no</string>
+		<key>正在更新</key><string>Updating</string>		
+		<key>更新完成，需要重启客户端，是否重启</key><string>Update is complete, need to restart the client, whether to restart</string>
+		<key>正在初始化数据</key><string>Initializing data...</string>
+		<key>当本地MD5文件损坏时候，把res下的MD5文件拷贝过来</key><string>When local MD5 file damage, the res of MD5 file copy to come over</string>
+		<key>正在解压资源...</key><string>Are extract resources...</string>		
+		<key>下载成功,正在解压资源...</key><string>Download success, are extract resources...</string>
+		<key>解压完成正在初始化数据</key><string>Extract the complete, initializing data...</string>
+		<key>解压成功===： %s</key><string>Extract the complete===： %s</string>
+		<key>正在检查是否有资源需要更新</key><string>Checking for updates</string>
+		<key>绑定成功赠送30火柴</key><string>Bind success present 30 treasure</string>
+		<key>网络连接失败</key><string>Connection failed!</string>
+		<key>资源版本校验失败是否重新更新</key><string>Resource version check failed, whether or not to update?</string>
+		<key>资源类型错误！</key><string>Resource type error！</string>
+		<key>资源不足！</key><string>Insufficient resources!</string>
+		<key>是否要退出游戏?</key><string>Do you want to quit the game?</string>
+		<key>服务器请求失败！</key><string>Server request failed!</string>
+		<key>服务器繁忙请稍后再试！</key><string>The server is busy, please try again later!</string>
+		<key>请重启客户端！</key><string>Please restart the client!</string>
+		<key>登陆出错，请重新选择《登陆游戏》！</key><string>Login error, please re-login!</string>
+		<key>服务器正处于维护阶段，请稍候再尝试登录!</key><string>The server is being maintained, please try login later!</string>
+		<key>用户名或密码无效!</key><string>Invalid username or password!</string>
+		<key>无效登录，请重新选择角色！</key><string>Invalid login, please re-select the role!</string>
+		<key>请先登录</key><string>Please login first</string>
+		<key>检测到您的账号使用非法软件，已被封停</key><string>To detect your account using illegal software, has been banned login!</string>
+		<key>剩余时间</key><string>RemainingTime：</string>
+		<key>客服账号</key><string>FB：</string>
+		<key>你已被永久封号</key><string>You have been permanently banned login!</string>
+		<key>网络断开,请重新登录</key><string>Network disconnection, please log in again later!</string>
+		<key>【登录排队】</key><string>【Login queue】</string>
+		<key>召唤师等级不足！20</key><string>Player has not reached level 20！</string>
+		<key>该激活码已被使用过！</key><string>The conversion code has been used!</string>
+		<key>该激活码还未生效！</key><string>The conversion code is not yet in effect!</string>
+		<key>该激活码已过期！</key><string>The conversion code has been exhausted!</string>
+		<key>您已领取过该礼包，不可重复领取！</key><string>You have received gift, can't get it again!</string>
+		<key>再按一次退出游戏</key><string>Click again to exit the game!</string>
+		<key>强化系统说明</key><string>Failure get an anger, when anger is full, can get card $n• Enhance operation will consume the card you had $n• Card will be used according to the order obtained $n• Cards have different effects, some need  conditions $n• increase success rate of next enhancement after failure</string>
+		<key>属性明细说明</key><string>Base damage = (Act-Def) x (Bdef/Def) $n $n• Shield: Resist the damage and increase the bully level $n• CRT: Increase the probability of crite $n• RES: Reduce the probability of being crite $n• CDD: boost the damage caused by crite $n• CDDR: Reduce the damage to being crite $n• FUA: Increase the damage caused by each attack $n• IMU: Reduce the damage suffered each time you are hit $n• PAR: Ignoring the DEF  of part of the hit side$n• Initial Rage: Get angry immediately when you start$n• LSL: Increase  blood sucking during  attack $n• Dodge: Increase the probability of dodging when hit $n• DAmRB: Bounce damage to the attacker by percentage</string>
+		<key>具体规则：\n1. 你的好友每次点击你的分享链接，你将获得 5 元宝，每日最多可获得 100 元宝。\n2. 每天同一个人多次点击链接，你只能获得一次奖励。\n3. 同个ip有次数限制，多次点击无效。\n4.每个玩家最多只能获得500元宝</key><string>Specific rules: \ n1. Your friend every click share your link, you'll get five matches, the daily maximum gain 100 matches. \ n2 every day the same person repeatedly click on the link, you can only get a reward. \ n3 with IP number, click the invalid. \ n4 interchange. Each player can only get 500 matches</string>
+	</dict>
+</plist>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/dssdk_write" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip">
+        <RadioGroup android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RadioButton android:gravity="center" android:id="@id/moregame_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="精品推荐" style="@style/button.tab.radio" />
+            <RadioButton android:gravity="center" android:id="@id/reward_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="激励下载" style="@style/button.tab.radio" />
+        </RadioGroup>
+        <ImageView android:id="@id/cross_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dssdk_cross_close" android:contentDescription="@android:string/cancel" />
+    </LinearLayout>
+    <ScrollView android:layout_gravity="bottom" android:id="@id/view_data" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" />
+</LinearLayout>
