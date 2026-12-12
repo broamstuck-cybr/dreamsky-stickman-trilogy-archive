@@ -1,0 +1,42 @@
+{
+  "format": "CocosBuilder_ccbi",
+  "size_bytes": 727,
+  "classes": [
+    "CCLabelTTF",
+    "CCNode",
+    "CCSprite"
+  ],
+  "referenced_assets": [
+    "ziyuan_huochai.png"
+  ],
+  "tokens": [
+    "anchorPoint",
+    "scale",
+    "ignoreAnchorPointForPosition",
+    "position",
+    "string",
+    "dimensions",
+    "horizontalAlignment",
+    "fontSize",
+    "Helvetica",
+    "verticalAlignment",
+    "fontName",
+    "CCLabelTTF",
+    "color",
+    "displayFrame",
+    "CCNode",
+    "CCSprite",
+    "Lab1",
+    "Default Timeline",
+    "ziyuan_huochai.png",
+    "999",
+    "Lab0",
+    "LabName",
+    "SprIcon",
+    "LabNum",
+    "ManekiNekoDrawInfoItem",
+    "88",
+    "333?",
+    "hx"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "format": "CocosBuilder_ccbi",
+  "size_bytes": 879,
+  "classes": [
+    "CCLabelTTF",
+    "CCSprite",
+    "CCNode"
+  ],
+  "referenced_assets": [
+    "ccb_ui/dungeons/ziyuan_hb.png",
+    "ccb_ui/dungeons/fanpai02.png",
+    "ccb_ui/dungeons/fanpai05.png"
+  ],
+  "tokens": [
+    "anchorPoint",
+    "scale",
+    "ignoreAnchorPointForPosition",
+    "position",
+    "string",
+    "dimensions",
+    "horizontalAlignment",
+    "fontSize",
+    "Helvetica",
+    "verticalAlignment",
+    "fontName",
+    "CCLabelTTF",
+    "displayFrame",
+    "CCSprite",
+    "CCNode",
+    "LabExtra",
+    "ccb_ui/dungeons/ziyuan_hb.png",
+    "LabTitle",
+    "ccb_ui/dungeons/fanpai02.png",
+    "88888",
+    "SprExtra",
+    "DungeonsFlipCardObvSide",
+    "LabItemName",
+    "LabExtraTitle",
+    "SprExtraBar",
+    "ccb_ui/dungeons/fanpai05.png",
+    "Default Timeline",
+    "color",
+    "h8",
+    "8"
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dreamsky_ipaynow_array">
+        <item>@string/dreamsky_alipa_charge</item>
+        <item>@string/dreamsky_weixin_web_charge</item>
+    </string-array>
+</resources>

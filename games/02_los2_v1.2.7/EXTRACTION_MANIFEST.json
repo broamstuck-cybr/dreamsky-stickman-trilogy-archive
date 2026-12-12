@@ -1,0 +1,20 @@
+{
+  "game": "League of Stickman 2 (v1.2.7)",
+  "smali": {
+    "kept_smali": 5337,
+    "skipped_ad_sdk_smali": 11486
+  },
+  "cpp_native": {
+    "libcocos2dcpp.so": {
+      "total_syms": 100699,
+      "game_syms": 55050,
+      "classes": 2117
+    }
+  },
+  "assets_from_apk": 48,
+  "assets_from_obb": 15176,
+  "csb_parsed": 0,
+  "ccbi_parsed": 48,
+  "sqlite_tables_exported": 8,
+  "xml_plists_to_json": 5
+}

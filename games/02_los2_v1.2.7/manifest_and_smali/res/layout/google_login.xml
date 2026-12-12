@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/MainLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout style="@style/MainDisplay">
+        <Button android:id="@id/button_win" android:text="@string/click_me" style="@style/Button" />
+    </FrameLayout>
+    <LinearLayout android:id="@id/sign_in_bar" style="@style/SignInOutBar">
+        <com.google.android.gms.common.SignInButton android:id="@id/button_sign_in" style="@style/SignInButton" />
+        <TextView android:text="@string/sign_in_explanation" style="@style/SignInOutBarBlurb" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/sign_out_bar" android:visibility="gone" style="@style/SignInOutBar">
+        <TextView android:text="@string/you_are_signed_in" style="@style/SignInOutBarBlurb" />
+        <Button android:id="@id/button_sign_out" android:text="@string/sign_out" style="@style/SignOutButton" />
+    </LinearLayout>
+</LinearLayout>

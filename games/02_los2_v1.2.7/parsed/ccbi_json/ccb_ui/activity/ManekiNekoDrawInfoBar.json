@@ -1,0 +1,41 @@
+{
+  "format": "CocosBuilder_ccbi",
+  "size_bytes": 585,
+  "classes": [
+    "CCBFile",
+    "CCNode",
+    "CCScale9Sprite"
+  ],
+  "referenced_assets": [
+    "ccb_ui/activity/wengzi.png"
+  ],
+  "tokens": [
+    "scale",
+    "CCBFile",
+    "*ccb_ui/activity/ManekiNekoDrawInfoItem.ccb",
+    "ccbFile",
+    "anchorPoint",
+    "ignoreAnchorPointForPosition",
+    "position",
+    "CCNode",
+    "ManekiNekoDrawInfoBar",
+    "Default Timeline",
+    "insetLeft",
+    "Item2",
+    "spriteFrame",
+    "ItemRoot",
+    "opacity",
+    "insetBottom",
+    "Item3",
+    "Bg",
+    "insetRight",
+    "ccb_ui/activity/wengzi.png",
+    "preferedSize",
+    "Item0",
+    "insetTop",
+    "Item1",
+    "CCScale9Sprite",
+    "color",
+    "h8"
+  ]
+}

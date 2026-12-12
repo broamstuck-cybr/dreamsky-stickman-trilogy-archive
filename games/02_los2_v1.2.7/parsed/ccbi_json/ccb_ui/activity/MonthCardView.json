@@ -1,0 +1,36 @@
+{
+  "format": "CocosBuilder_ccbi",
+  "size_bytes": 570,
+  "classes": [
+    "CCBFile",
+    "CCNode",
+    "CCLabelTTF"
+  ],
+  "referenced_assets": [],
+  "tokens": [
+    "scale",
+    "position",
+    "CCBFile",
+    "anchorPoint",
+    "ignoreAnchorPointForPosition",
+    "ccbFile",
+    "!ccb_ui/activity/MonthCardNode.ccb",
+    "SuperCard",
+    "CCNode",
+    "dimensions",
+    "Default Timeline",
+    "horizontalAlignment",
+    "contentSize",
+    "fontSize",
+    "Arial-BoldMT",
+    "&ccb_ui/activity/MonthCardSuperNode.ccb",
+    "NormalCard",
+    "MonthCardView",
+    "verticalAlignment",
+    "TipText",
+    "fontName",
+    "CCLabelTTF",
+    "string",
+    "color"
+  ]
+}

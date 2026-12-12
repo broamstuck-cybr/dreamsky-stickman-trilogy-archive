@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+ <dict>
+   <key>QQ群:%s</key><string>QQ group:%s</string>
+   <key>版本:%s(%s)</key><string>Version:%s(%s)</string>
+   <key>登录失败，请重试</key><string>Log in failed，please try again</string>
+   <key>请先注册</key><string>Please register first</string>
+   <key>请先登录</key><string>Please log in</string>
+   <key>网络连接失败,请重试！</key><string>Fail to connect, please try again</string>
+   <key>资源版本校验失败，是否重新更新？</key><string>Fail to check the resource version. Upagain？</string>
+   <key>登录</key><string>Log in</string>
+   <key>客户端版本过低,请更新客户端</key><string>Low app version. Please update</string>
+   <key>更新</key><string>Update</string>
+   <key>取消</key><string>Cancel</string>
+   <key>维护中</key><string>Maintaining</string>
+   <key>登录失败，请重试</key><string>Log in failed，please try again</string>
+   <key>登录失败</key><string>Log in failed</string>
+   <key>授权</key><string>Authorize</string>
+   <key>未绑定账号在切换账号后将会丢失，是否确定切换账号？</key><string>You will lose your accafter switch account if you don't bind it. Confirm to switch?</string>
+   <key>确定</key><string>Confirm</string>
+   <key>取消</key><string>Cancel</string>
+   <key>账号</key><string>Account</string>
+   <key>密码</key><string>Password</string>
+   <key>注册成功</key><string>Registered</string>
+   <key>推荐服:</key><string>Recommending server</string>
+   <key>服务器名称:</key><string>Server:</string>
+   <key>您在队列的位置:第</key><string>You are in the</string>
+   <key>位</key><string>th of the queue</string>
+   <key>当前排队总人数:</key><string>Total players in the queue</string>
+   <key>人</key><string>players</string>
+   <key>等待中</key><string>Waiting</string>
+   <key>账号(4-15个字符)</key><string>Account(4-15 characters)</string>
+   <key>密码(6-15个字符)</key><string>Password(6-15 characters)</string>
+   <key>新区</key><string>New server</string>
+   <key>爆满</key><string>Full</string>
+   <key>维护</key><string>Maintaining</string>
+   <key>服</key><string>Server</string>
+   <key>推荐</key><string>Recommending</string>
+   <key>推荐服务器</key><string>Recommending server</string>
+   <key>账户</key><string>Account</string>
+   <key>密码</key><string>Password</string>
+   <key>绑定</key><string>Bind</string>
+   <key>返回</key><string>Back</string>
+   <key>请输入账号</key><string>Please enter account</string>
+   <key>绑定成功赠送30火柴</key><string>Claim 30 matches after binding</string>
+   <key>快速注册</key><string>Quick register</string>
+   <key>登录</key><string>Log in</string>
+   <key>注册</key><string>Register</string>
+   <key>切换账号</key><string>Switch account</string>
+   <key>绑定账号</key><string>Bind account</string>
+   <key>账户</key><string>Account</string>
+   <key>密码</key><string>Password</string>
+   <key>返回</key><string>Back</string>
+   <key>去推荐服</key><string>Go to recommending server</string>
+   <key>退出排队</key><string>Quit from queue</string>
+   <key>【登录排队】</key><string>【Queue of logging in】</string>
+   <key>返回</key><string>Back</string>
+   <key>新区</key><string>New server</string>
+   <key>所有服务器</key><string>All servers</string>
+   <key>拥有召唤师</key><string>Own a Summoner</string>
+   <key>流畅</key><string>Fluent</string>
+   <key>暂无可观看视频</key><string>No available video now</string>
+   <key>今日已达奖励上限是否继续观看</key><string>No more rewards today. Continue to watch?</string> 
+   <key>下载obb文件</key><string>Download obb files</string>
+   <key>正在检测obb文件</key><string>Dectecting obb files</string>
+   <key>登录失败正在重试</key><string>Log in failed. Retrying</string>
+   <key>更新完成正在初始化数据</key><string>Updating completed. initializing the data</string>
+   <key>正在检查是否有资源需要更新</key><string>Checking new resource...</string>
+   <key>重试</key><string>Try again</string>
+   <key>退出游戏</key><string>Exit</string>
+   <key>正在解压资源</key><string>Unpacking resource...</string>
+   <key>有新的资源更新是否立即下载</key><string>There is updating resource. Download now?</string>
+   <key>是</key><string>Yes</string>
+   <key>否</key><string>No</string>
+   <key>下载成功正在解压资源</key><string>Downloading completed. Unpacking resource...</string>
+   <key>解压完成正在初始化数据</key><string>Unpacking completed，initializing the data...</string>
+   <key>正在检查数据更新</key><string>Checking updating data......</string>
+   <key>网络连接失败请先检查系统设置再重试</key><string>Network connecting failed. Please csystem settings and try again.</string>
+   <key>重试</key><string>Try again</string>
+   <key>检查设置</key><string>Check settings</string>
+   <key>客户端版本过低请更新客户端</key><string>Low version. Please update.</string>
+   <key>更新</key><string>Update</string>
+   <key>取消</key><string>Cancel</string>
+   <key>更新资源失败请检查网络并重启客户端</key><string>Updating failed. Please check networkrestart app</string>
+   <key>更新资源失败</key><string>Updating failed</string>
+   <key>正在初始化数据</key><string>Initializing the data...</string>
+   <key>loading_logo_jianxin.png</key><string>loading_logo_jianxin_en.png</string>
+   <key>loading_logo_kaka.png</key><string>loading_logo_kaka_en.png</string>
+   <key>loading_logo_jiansheng.png</key><string>loading_logo_jiansheng_en.png</string>
+   <key>loading_logo_sunwukong.png</key><string>loading_logo_sunwukong_en.png</string>
+   <key>loading_logo_yingren.png</key><string>loading_logo_yingren_en.png</string>
+   <key>loading_logo_kaxiu.png</key><string>loading_logo_kaxiu_en.png</string>
+   <key>loading_logo_xier.png</key><string>loading_logo_xier_en.png</string>
+   <key>loading_logo_akesi.png</key><string>loading_logo_akesi_en.png</string>
+   <key>loading_logo_shayanwo.png</key><string>loading_logo_shayanwo_en.png</string>
+   <key>loading_logo_zlzj.png</key><string>loading_logo_zlzj_en.png</string>
+   <key>loading_logo_lbr.png</key><string>loading_logo_lbr_en.png</string>
+   <key>loading_logo_sisheng.png</key><string>loading_logo_sisheng_en.png</string>
+   <key>loading_logo_mm.png</key><string>loading_logo_mm_en.png</string>
+   <key>loading_logo_em.png</key><string>loading_logo_em_en.png</string>
+   <key>loading_logo_yr.png</key><string>loading_logo_yr_en.png</string>
+   <key>切换亚洲区</key><string>To Asia</string>
+   <key>切换美洲区</key><string>To America</string>
+   <key>loading_logo.png</key><string>loading_logo_en.png</string>
+   <key>loading_logo_yingren.png</key><string>loading_logo_yingren_en.png</string>   
+   <key>是否要退出游戏？</key><string>Quit the game?</string>
+   <key>再按一次退出游戏</key><string>Tap again to exit</string>
+   <key>网络断开，请重新登录</key><string>Internet disconnected. Please login again.</string>
+   <key>公告</key><string>[Notice]</string>
+   <key>正在更新</key><string>Updating</string>   
+   <key>该账号只能在该设备使用，无法更换设备使用，是否确定创建该账号?</key><string>Guest accountonly be used on this device. Confirm to create guest account?</string>
+   <key>注册成功自动登录失败请自行登录</key><string>Registered. Auto login failed. Please try later</string>
+   <key>注册失败请过会再试</key><string>Failed to register. Please try later</string>
+   <key>修改密码失败请过会再试</key><string>Failed to change password. Please try later</string>
+   <key>华为登录</key><string>Huawei</string>
+   <key>修改密码</key><string>Change password</string>
+   <key>游客登录</key><string>Guest login</string>
+   <key>Google登录</key><string>Google</string>
+   <key>Facebook登录</key><string>Facebook</string>
+   <key>切换账号</key><string>Switch account</string>
+   <key>账号(5-17个字符)</key><string>Account(5-17 characters)</string>
+   <key>密码(8-16个字符)</key><string>Password(8-16 characters)</string>
+   <key>旧密码</key><string>Old password</string>
+   <key>新密码</key><string>New password</string>
+   <key>修改</key><string>Change</string>
+   <key>返回</key><string>Back</string>
+   <key>请输入旧密码</key><string>Please enter old password</string>
+   <key>请输入新密码</key><string>Please enter new password</string>
+   <key>新旧密码不能一样</key><string>New password can't be the same with the old one</string>
+   <key>修改成功</key><string>Success</string>   
+   <key>付费版奖励验证信息未收到</key><string>Paid version verifying failed，please check netsettings and restart the game.</string>
+   <key>头像上传成功，24小时内审核成功后生效</key><string>Avatar uploadedj. Take effect areviewed.</string>
+   <key>是否要退出游戏?</key><string>Exit the game?</string>
+   <key>亚马逊登录</key><string>Amazon</string>
+   <key>账号登录</key><string>Account</string>
+   <key>小米登录</key><string>Mi</string>
+   <key>正在检测权限</key><string>Checking permissions</string>
+   <key>获取不到权限无法继续运行游戏是否继续获取权限</key><string>Storage permissions are required to play this game. We use this permission to access game data stored on this device.</string>
+   <key>新手教学中暂时不能中断</key><string>Can't stop during guidance</string>
+   <key>具体规则：\n1. 你的好友每次点击你的分享链接，你将获得 5 火柴，每日最多可获得 100 火柴。\n2. 每天同一个人多次点击链接，你只能获得一次奖励。\n3. 同个ip有次数限制，多次点击无效。\n4.每个玩家最多只能获得500火柴</key><string>Rules: \n1. Every time your friend taps your link, you will obtain Stick*5. You can get up to Stick*100 per day. \n2. You can only get the reward once from the same person per day. \n3. Multiple taps with the same IP address will be invalid. \n4. You can only get Stick*100 in total.</string>
+   <key>钱老板的矿区现已对你开放，你只要花费一定的代价就能得到一定的开采时间，越高品质的矿，开采时间和开采效率越高</key><string>Mr. Money's mining area is now open to you. You can pay some price to get a certain amount of mining time. The higher the quality of the mine, the higher the mining time and the Mining SPD.</string>
+   <key>·开启【宠物扭蛋】可直接获得宠物$n·“喂食”宠物可提升宠物等级$n·宠物升级可提升宠物的基础属性$n·进阶宠物可提升宠物的成长值和技能效果</key><string>- Open a [Capsule] to obtain a pet directly.$n- Feed your pet to level it up.$n- Level up a pet to boost its Base Stats.$n- Advance your pet to boost its Growth and skill effects.</string>
+   <key>·可在【魂匣】中解锁和升级怪物魂卡$n·怪物魂石可通过挑战【魂殿】获得$n·提升V等级可获得更多的魂殿每日挑战次数$n·挑战魂殿时开启倍数，在结算时可以获得对应倍数的战利品</key><string>- You can unlock and upgrade monster's Soul Card in [Soul Casket].$n- Monster's Soulstone can be obtained from [Soul Temple].$n- Upgrade your VIP level to obtain more daily attempts of Soul Temple.$n- Turn on Multiple in Soul Temple, and your loots will be multiplied</string>
+   <key>·喂食灵兽可使全英雄获得属性加成$n·当前灵兽喂食满级之后可以解锁下一只灵兽的喂食$n·每次喂食都有几率产生暴击，暴击后可多解锁一个属性珠</key><string> - Feed Beast to earn all heroes Stats Bonuses.$n- New Beast can be feedable after the current Beast reaches level cap.$n- Crit may occur every time you use Feed. When it occurs, an extra stats orb will be unlocked.</string>
+   <key>符文规则描述</key><string>- Challenge Rune Tower to obtain runes.$n- Socket runes to give all heroes Stats Bonuses.$n- Level up Summoner level and Beast level to unlock new rune slots.$n- Rune Tower's challenge attempts reset at 00:00 every day.</string>
+   <key>魔王入侵规则描述</key><string>- Challenge is available when the Demon is unsealed.$n- Hero deployment's limit is different every day.$n- You will obtain rewards upon every challenge.$n- Rewards will be sent out every day according to Today's Ranking.$n- When Boss is killed, the Kills Ranking Reward will be sent out according to Total Ranking.$n- When Boss is killed, activate King's Treasure to obtain valuable items.</string>
+   <key>魔窟规则描述</key><string>-Demon Den produces the most Summoner EXP and it has a chance to drop higher-quality gears.$n- Stamina can be recovered slowly or purchased. You can also claim extra Stamina during a fixed time.$n- VIP 1 players can Raid Demon Den's stages.$n- The difficulty of the Demon Den is related to the highest hero level.</string>
+   <key>灵兽规则描述</key><string>- Feed  Beast to earn all heroes Stats Bonuses.$n- New Beast can be feedable after the current Beast reaches level cap.$n- Crit may occur every time you use Feed. When it occurs, an extra stats orb will be unlocked.</string>
+   <key>宠物规则描述</key><string>- Open [Capsule] can obtain a pet directly.$n- Pets deployed grant all heroes Stats Bonuses.$n- Pet deployed can Attach a hero; the hero attached will obtain greater Stats Bonuses and be able to use this pet's skills.$n- Pet Skill max level = Summoner level x2$n- After advancing a pet: a. Increases the pet's Growth; b. Boosts the pet's skill effect.</string>
+   <key>强化规则描述</key><string>- Every Enhance failure grants Rage. When Rage is full, you can beat Blacksmith and obtain Enhance Card.$n- An Enhance Card will be consumed when Enhance.$n- Enhance Cards will be used according to their obtaining time.$n- Different Enhance Cards have different effects; some of the effects can only be triggered when the requirements are met.$n- The Enhance failure will increase the success rate of next Enhance.</string>
+   <key>矿山规则描述</key><string>- Select different mines to mine. Mines of higher quality grant higher mining efficiency and longer mining duration.$n- Mines under mining can use the help of heroes. Heroes with higher POW grant higher mining efficiency.</string>
+   <key>赌场规则描述</key><string>- A round of play starts every 90 seconds in Casino.The betting phase lasts 60 seconds and result phase lasts 30 seconds. $n The odds of big and small is 1 to 2; one win is 2x odds and two wins 10x odds. $nPlayers can tap the lower left Cash Out button to claim rewards $nThe ranking resets every day. Top 3 Summoners will get a special title. (This applies to both rankings of King of Gamblers and God of Gamblers.)</string>
+   <key>属性明细规则描述</key><string>Base DMG=(ATK-DEF)*(Break/DEF)$n$n- Shield: Covers incoming damage and increases Super Armor level. $n- Crit: Crit hit rate.$n- Crit RES: Resists incoming crit hit.$n- Crit DMG Bonus: Increases crit hit damage. $n- Crit DR: Reduces incoming crit hit damage. $n- Bonus DMG: Increases damage for each attack.$n- Bonus RED: Reduces each incoming damage. $n- PEN: Ignores part of the target's defense.$n- Base Rage: Rage that you gain at the beginning of the battle.$n- Lifesteal Level: Increases lifesteal rate for attack. $n- Dodge Level: Increases dodge rate. $n- DMG Reflect: Reflects part of the damage to the attacker.</string>
+   <key>酒馆规则描述</key><string>·副本挑战次数于每日0:00重置$n·通过指定关卡，可解锁更高难度的关卡，关卡难度越高，掉落越丰富$n·挑战过程中无论胜利与失败，都可获得掉落奖励，并且扣除挑战次数$n·快速挑战可直接获得当前关卡已解锁的最高难度的通关奖励</string>
+   <key>魂殿规则描述</key><string>- Stages use fixed values, but you can only select the summoned heroes. $n- Match or invite friends to get stage loot bonus. $n- Start the Multiple to get multiplied loots when the loots are calculated. $n- If you fail or lose the connection during the challenge, no attempts will be deducted and no multiples will be consumed. $n- Attempts and multiples reset at 00:00 every day. $n- VIP 4 or above can unlock Quick Challenge. Quick Challenge attempts = remaining challenge attempts - remaining multiples. $n- Upgrade your VIP level to get more daily challenge attempts.</string>
+   <key>斗兽场规则描述</key><string>- Each season lasts one week. Rewards will be sent according to the ranking after the season ends.$n- You have to join at least one challenge to get your ranking in the season.$n- Challenge attempts reset at 00:00 every day. $n- You will get bonus loots after each challenge.$n- The order of deploying monsters determines the order of their appearance.</string>
+   <key>远古遗迹规则描述</key><string>- Ancient Ruins of different difficulties require different amount of Ancient Scrolls.$n- Research [Ancient Ruins] in Guild Tech to unlock new stages.$n- Clear previous dungeons to unlock harder ones.$n- Weekly Points of each dungeon resets at 24:00 every Sunday. Meanwhile, the Weekly Points Ranking Rewards will be sent to all rewarded guild members.$n- Dungeon Pts = tickets consumed</string>
+   <key>PVP规则介绍规则描述</key><string>- 1 point for victory and 0 point for defeat (invited players are not included).$n- Quick Challenge Duration: 12:00-22:00$n- Summoners with same pts will be ranked according to the time they have reached that pts.$n- Summoners that rank top 100 with pts >0 at 18:55 every Saturday reach finals.$n- Finals: 19:00-19:40 Saturday$n- Infinite Arena uses hero fixed values (all heroes' values are balanced)$n- Weekly PVP pts reset at 24:00 every Saturday.</string>
+   <key>神器规则描述</key><string>- Artifact can be equipped after unlocked. Heroes equipped with the artifact gets its skill.$n- The artifact grants 20% Stats Bonus for all heroes, and 100% Stats Bonus for the hero equipped with it.$n- Artifact upgrades to increase the Stats Bonus. Artifact ascending increases stats bonus and skill effect.</string>
+   <key>公会战规则规则描述</key><string>- The qualifier for Guild War is Guild Demon at 12:00 every Saturday. The top 8 guilds enter the championship. The Guild War will be cancelled if participating guild of Guild Demon are less than 4. $n$n- Participants enter Guild War Main Event at 12:25 every Saturday (players that join the guild for less than 2 hours cannot enter the battlefield) and the matching starts at 12:27; Semifinals entrance starts at 12:35 and the matching starts at 12:37; Finals entrance starts at 12:45 and the matching starts at 12:47; the winner will be decided at 12:55. $n$n- Players matched fight 3 battles (you need to deploy 3 different heroes and you will be determined as failed if you don't deploy any). 1 point for each victory, 0 point for each defeat, and 1 point for a bye. Guild Pts is the total points of the participated guild members. Guilds with higher pts enter the next match. In the case of same pts, the guild that ranks higher in Guild Demon wins. $n$n- Before the match, players can make bets at the battle interface. Rewards will be sent by mail after the match ends. $n$n- Weekly Guild War rewards will be sent by mail at 12:55 every Saturday when the championship ends. Rewards are: $nNo. 1 Guild: Guild Crystal*2,500; No. 1 Guild Member: Guild Donation*800$nNo. 2 Guild Guild: Crystal*2,000; No. 1 Guild Member: Guild Donation*500$nNo. 3-4 Guild Guild: Crystal*1,500; No. 3-4 Guild Member: Guild Donation*300$nNo. 5-8 Guild Guild: Crystal*1,000; No. 5-8 Guild Member: Guild Donation*120</string>
+   <key>神器寻宝规则描述</key><string>- Treasure Hunt consumes Artifact Hunt Voucher or Stick. Artifact Hunt Voucher can be obtained from the Activeness Chest in [Daily Quest].$n- Treasure Hunt will level up after it reaches a certain amount, which will grant bonuses.$n- When the guild's total Treasure Hunt reaches a certain amount, you will obtain the corresponding chest rewards.$n- Bonus: $n Hunt the same treasure x2: 2x Rewards$n Hunt the same treasure x3: 5x Rewards$n Hunt the same treasure x4: 10x Rewards$n Hunt the same treasure x5: 20x Rewards$n Hunt the same treasure x6: 50x Rewards$nProbability: $n 10% Random Artifact Parts$n 15% Random Artifact Parts (White)$n 10% Random Artifact Parts (Blue)$n 10% Random Artifact Parts (Purple)$n 5% Random Artifact Parts (golden)$n 40% Forge Stone*5$n 10% Stick*10</string>
+   <key>无尽副本规则描述</key><string>- Clear a stage to obtain the clearance reward. Pass some specific stages to claim their chest rewards.$n- You can switch a hero and continue when your hero is killed during the battle. Hero's remaining HP will be saved after you pass the stage.$n- You can reset stages at 00:00 every Monday. After resetting, the stages -20 and all heroes' HP will be restored.$n- In this mode, characters have high bonus damages and cannot use Lifesteal. (Healing is still available)</string>
+   <key>宝箱概率公示规则描述</key><string>Devil Chest:
+  10% Hero
+    A-class Hero : B-class Hero : C-class Hero = 7 : 15 : 35
+  20% Hero Soulstone
+  40% Rune
+    Elite Rune 7.5%
+    Lv. 6+ Rune 8.125%
+  12% Red Set
+  18% Egg
+
+Capsule:
+40% Pet
+  White Pet 37.5%
+  Blue Pet 22.5%
+  Purple Pet 29.99%
+  golden Pet 10%
+  Red Pet 0.01%
+  * Red Pet Guarantee: Red Pet is guaranteed when you accumulatively purchase a specific number of times with Sticks. (Capsule Coin and Free Draw are not counted.)
+    First Guarantee:Purchase 30-40 times
+    Second Guarantee:Purchase 120-150 times
+    Third Guarantee:Purchase 500-550 times
+    After third Guarantee:Purchase 1000-2000 times
+30% Dungeon
+20% Pet EXP Stone
+10% Spirit Stone</string>
+   <key>守护女神规则描述</key><string>- Challenge Escort Goddess to obtain abundant Feathers and Holy Feathers.$n- You can refresh the chest before entering the dungeon. The higher the quality, the better the rewards.$n- Once the goddess is escorted to the destination, the challenge completes.$n- Only one hero can be deployed. The challenge fails if the hero or the goddess dies during the escort.$n- Use Stick to refresh chest quality 10 times, and a red chest is guaranteed.</string>
+   <key>翅膀规则描述</key><string>- Wings can be attached after Transform. Once the wings are attached, they will show on the hero.$n- Cultivate and Transform the wings to grant 100% stats bonus to all heroes. (Attach is not required.)</string>
+   <key>膜拜规则描述</key><string>- Statues of top 3 summoners in POW ranking refresh at midnight daily.$n- No.1 summoner in POW ranking could receive worship from other players.$n- Each player can worship once daily to receive gold rewards.</string>
+   <key>在appstore里对我们游戏进行评论，将评论截图发给我们，将获得100火柴奖励。$n注意：$n1.可以使用发布成功后的截图，也可以使用发布界面的截图$n2.截图上传地址：http://pl.hcrlm.com/（可保存该地址，本活动长期有效，每个版本都可以重新评论领取奖励）。$n3.上传截图的时候请记得填写角色ID（角色ID可点击村庄右上角的召唤师头像查看），审核时间一般在一个工作日内，审核通过后将通过邮件发放奖励。$n4.谢绝任何故意的、恶意的上传行为，否则将根据程度给予取消资格、封号、封IP等处理。</key><string>Please leave us a review on our game in App Store or Google Play and send us a screenshot of your review to get 100 Sticks. $nNote: $n1. You can use the screenshot after your review is submitted or the screenshot of your review in the submission page.$n2. Upload your screenshot to: http://pl.hcrlm.com/ (You may want to save this address, because it's a long-term event and you can give us a review on every version to get rewards.) $n3. Please send us your Character ID when you upload the screenshot. (Tap the Summoner avatar to view your ID.) We will verify your screen shot in one workday and send out the rewards by mail. $n4. Any uploading with malicious intention is not allowed, otherwise you will be disqualified or banned.</string>
+   <key>尊贵的火柴人召唤师，感谢您一直对火柴人的支持与贡献，现诚邀您加我们的尊贵vip专属客服QQ：2168659162，有任何游戏疑惑问题都可以找VIP客服询问与处理，还有专属的VIP礼包领取哟，感谢您对火柴人联盟2的大力支持！祝你生活愉快！</key><string>Dear Summoner, we sincerely thank you for you support. We now invite you to add our VIP Customer Service QQ:2168659162. If you have any questions, please feel free to contact the Customer Service. You will also get a special VIP Pack. Thank you again for your support to League of Stickman 2! Have a good day!</string>
+   <key>活动时间：{0}至{1}$n活动内容：活动期间内，我们将从竞技场结算排名{2}、{3}、{4}、{5}、{6}的玩家中随机出5位幸运用户，获得我们免费赠送的全套火柴人联盟海报~包邮哦！！$nPS：活动期间每个玩家最多只能获得一次奖励，活动领取方案将通过邮件发送。</key><string>Duration: {0} - {1}$nDescription: During the event, we'll select 5 players among No. {2}, No. {3}, No. {4}, No. {5}, and No. {6} in Arena (Result). The 5 players will obtain a full set of League of Stickman posters! Free delivery!! $nNote: During the event, players can only obtain the reward once. The rewards will be send out via mail.</string>
+   <key>活动时间：{0}至{1}$n活动内容：活动期间内，我们将从竞技场结算排名{2}、{3}、{4}、{5}、{6}的玩家中随机出5位幸运用户，获得新英雄猪霸！（已经拥有猪霸英雄的将转化为猪霸灵魂石）</key><string>Duration: {0} - {1}$nDescription: During the event, we'll select 5 players among No. {2}, No. {3}, No. {4}, No. {5}, and No. {6} in Arena (Result). The 5 players will obtain the new hero, Boar Lord! (If you have owned the hero Boar Lord, it will convert to Boar Lord Soulstones)</string>
+   <key>活动时间：{0}至{1}$n活动内容：活动期间内，在“酒馆”内开启新的挑战关卡“双11副本”，关卡掉落的各类“1”符号道具可用于兑换稀有道具，同时将根据每天的关卡积分排名发放排名奖励。</key><string>Duration: {0} - {1}$nDescription: During the event, unlock the new stage Double 11 Dungeon in Tavern to loot event items. You can exchange them for rare items. Meanwhile, you will get rewards according to the daily stage points ranking.</string>
+   <key>竞技场规则描述</key><string>- Arena ranking rewards will be sent out via mail at 21:00 daily. $n- Each battle victory gives 2 points while failure gives 1 point. Points reset daily at midnight.$n- Points rewards of each level can be collected once per day.$n- Breakthrough rewards of each level can be collected only once.$n</string>
+   <key>幸运宝箱说明描述</key><string>- Open once to receive 10 points. Open 10 times to receive 100 points.  $n- Points ranking refreshes in real time. $n- Points ranking reward  will be sent out at midnight after the event ends. $n- Reach 50, 200,  500, 1000, 1500, 2000, 3000 points to receive rewards accordingly.  $n- Points rewards will be sent to your email if you do not claim them  in time. $n- Drops: Egg, 1-7 Star Red Gear, Hero, Hero Soulstone, Rune,  Elite Rune $n- 4% Hero, 8% Hero Soulstone, 20% Rune, 28% Red Gear, 40%  Egg</string>
+   <key>冒险篇章序言</key><string>Adventure Chapter$nBraves' first step in Sylph Utopia's adventure.$n$nAdventurer Union created this pact which states the duty of a adventurer.$n$nFulfill quests of each adventure level to achieve adventurer titles.</string>
+   <key>冒险系统说明描述</key><string>-Complete all quests of a adventure level to claim sylph parts chest and unlock new difficulty. $n-Daily rewards of current adventure level are available every day (daily challenge of Phantom Hades is required after reaching Bronze Adventure level).$n-Reach Bronze Adventure level to unlock Phantom Hades and Sylph synth system.$n-Players need to fulfill all quests (except the final chapter) and claim corresponding chapter rewards to unlock Final Chapter.</string>
+   <key>英灵系统说明描述</key><string>-Sylph of each class has 5 parts which are divided into 5 qualities: white, blue, purple, gold and red.$n-Sylph Parts can be synthesized by sylph materials. High quality Sylph Parts require more materials and have lower success synth rate. $n-Successfully synthesize a blue or higher quality part will make the formula public. $n-Parts stats are given random. The higher the quality, the more and better the stat strings.$n-Parts can be recycled into Sylph materials.</string>
+   <key>幻鬼之界副本说明描述</key><string>-Consume Fatigue Points to challenge Phantom Hades to loot weapon and materials. Defeat final BOSS to clear the dungeon.$n-Dungeons are divided into 4 difficulties. Normal difficulty is unlocked by default. Clear lower difficulty to unlock new difficulty. $n-Fatigue Points are required in Phantom Hades. Players could not challenge dungeons if with insufficient Fatigue Points.$n-Daily Fatigue Point cap is 40. Fatigue Points reset daily at midnight. Players could buy monthly cards to raise the cap.</string>
+ </dict>
+</plist>

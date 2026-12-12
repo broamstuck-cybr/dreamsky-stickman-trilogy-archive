@@ -1,0 +1,32 @@
+{
+  "format": "CocosBuilder_ccbi",
+  "size_bytes": 413,
+  "classes": [
+    "CCSprite",
+    "CCNode"
+  ],
+  "referenced_assets": [
+    "ccb_ui/activity/08.png",
+    "ccb_ui/activity/07.png",
+    "ccb_ui/activity/06.png"
+  ],
+  "tokens": [
+    "anchorPoint",
+    "ignoreAnchorPointForPosition",
+    "scale",
+    "displayFrame",
+    "CCSprite",
+    "visible",
+    "CCNode",
+    "position",
+    "Root",
+    "ccb_ui/activity/08.png",
+    "Number2",
+    "Default Timeline",
+    "ccb_ui/activity/07.png",
+    "Number0",
+    "ccb_ui/activity/06.png",
+    "Number1",
+    "ManekiNekoNumber"
+  ]
+}

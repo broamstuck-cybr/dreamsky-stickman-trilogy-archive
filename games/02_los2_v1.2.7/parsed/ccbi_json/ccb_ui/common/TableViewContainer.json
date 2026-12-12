@@ -1,0 +1,24 @@
+{
+  "format": "CocosBuilder_ccbi",
+  "size_bytes": 246,
+  "classes": [
+    "CCLayer",
+    "CCBTableViewContainer"
+  ],
+  "referenced_assets": [],
+  "tokens": [
+    "mouseEnabled",
+    "anchorPoint",
+    "Default Timeline",
+    "ignoreAnchorPointForPosition",
+    "touchEnabled",
+    "contentSize",
+    "CCLayer",
+    "keyboardEnabled",
+    "CCBTableViewContainer",
+    "accelerometerEnabled",
+    "scale",
+    "(h",
+    "(H"
+  ]
+}

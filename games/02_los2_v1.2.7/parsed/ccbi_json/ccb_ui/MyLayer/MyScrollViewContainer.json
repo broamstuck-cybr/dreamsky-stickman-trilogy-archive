@@ -1,0 +1,27 @@
+{
+  "format": "CocosBuilder_ccbi",
+  "size_bytes": 335,
+  "classes": [
+    "CCLayerGradient",
+    "CCLayer"
+  ],
+  "referenced_assets": [],
+  "tokens": [
+    "mouseEnabled",
+    "anchorPoint",
+    "ignoreAnchorPointForPosition",
+    "touchEnabled",
+    "contentSize",
+    "keyboardEnabled",
+    "accelerometerEnabled",
+    "scale",
+    "endColor",
+    "CCLayerGradient",
+    "Default Timeline",
+    "vector",
+    "CCLayer",
+    "startColor",
+    "8x",
+    "8("
+  ]
+}

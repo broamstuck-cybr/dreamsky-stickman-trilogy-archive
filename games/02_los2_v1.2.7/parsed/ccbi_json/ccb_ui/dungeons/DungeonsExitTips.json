@@ -1,0 +1,51 @@
+{
+  "format": "CocosBuilder_ccbi",
+  "size_bytes": 763,
+  "classes": [
+    "CCNode",
+    "CCSprite",
+    "CCControlButton"
+  ],
+  "referenced_assets": [
+    "%ccb_ui/dungeons/B6_rukoujiantou_1.png",
+    "%ccb_ui/dungeons/B6_rukoudongtaidi.png"
+  ],
+  "tokens": [
+    "anchorPoint",
+    "scale",
+    "ignoreAnchorPointForPosition",
+    "%ccb_ui/dungeons/B6_rukoujiantou_1.png",
+    "onClickExit",
+    "titleColor|2",
+    "CCNode",
+    "displayFrame",
+    "CCSprite",
+    "titleColor|3",
+    "backgroundSpriteFrame|2",
+    "CCControlButton",
+    "zoomOnTouchDown",
+    "titleTTF|1",
+    "enabled",
+    "BtnGoto",
+    "ccControl",
+    "Helvetica",
+    "labelAnchorPoint",
+    "backgroundSpriteFrame|1",
+    "title|1",
+    "preferedSize",
+    "titleTTFSize|1",
+    "DungeonsExitTips",
+    "%ccb_ui/dungeons/B6_rukoudongtaidi.png",
+    "Default Timeline",
+    "position",
+    "rotation",
+    "backgroundSpriteFrame|3",
+    "titleColor|1",
+    "DD",
+    "\"\"",
+    "hH",
+    "(8",
+    "hP",
+    "8h"
+  ]
+}

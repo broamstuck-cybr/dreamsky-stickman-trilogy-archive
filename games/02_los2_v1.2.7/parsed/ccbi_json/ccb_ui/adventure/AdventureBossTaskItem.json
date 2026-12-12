@@ -1,0 +1,46 @@
+{
+  "format": "CocosBuilder_ccbi",
+  "size_bytes": 706,
+  "classes": [
+    "CCLabelTTF",
+    "CCNode",
+    "CCScale9Sprite"
+  ],
+  "referenced_assets": [
+    "integraldraw_fengexian.png"
+  ],
+  "tokens": [
+    "scale",
+    "ignoreAnchorPointForPosition",
+    "anchorPoint",
+    "position",
+    "string",
+    "horizontalAlignment",
+    "dimensions",
+    "fontSize",
+    "Arial-BoldMT",
+    "verticalAlignment",
+    "fontName",
+    "CCLabelTTF",
+    "color",
+    "Default Timeline",
+    "CCNode",
+    "insetLeft",
+    "LabDesc",
+    "spriteFrame",
+    "opacity",
+    "contentSize",
+    "insetBottom",
+    "LabTimes",
+    "insetRight",
+    "AdventureBossTaskItem",
+    "1.",
+    "1 / 1",
+    "preferedSize",
+    "integraldraw_fengexian.png",
+    "insetTop",
+    "CCScale9Sprite",
+    "XP",
+    "88"
+  ]
+}
