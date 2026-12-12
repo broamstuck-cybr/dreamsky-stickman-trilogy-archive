@@ -1,0 +1,85 @@
+{
+  "frames": {
+    "1034_A_effup/0000": {
+      "aliases": [],
+      "spriteOffset": "{-38,-1}",
+      "spriteSize": "{42,24}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,57},{42,24}}",
+      "textureRotated": false
+    },
+    "1034_A_effup/0001": {
+      "aliases": [],
+      "spriteOffset": "{-38,-1}",
+      "spriteSize": "{42,24}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,57},{42,24}}",
+      "textureRotated": false
+    },
+    "1034_A_effup/0002": {
+      "aliases": [],
+      "spriteOffset": "{-38,-1}",
+      "spriteSize": "{42,24}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,57},{42,24}}",
+      "textureRotated": false
+    },
+    "1034_A_effup/0003": {
+      "aliases": [],
+      "spriteOffset": "{-41,-1}",
+      "spriteSize": "{48,28}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{48,28}}",
+      "textureRotated": false
+    },
+    "1034_A_effup/0004": {
+      "aliases": [],
+      "spriteOffset": "{-41,-1}",
+      "spriteSize": "{48,28}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{48,28}}",
+      "textureRotated": false
+    },
+    "1034_A_effup/0005": {
+      "aliases": [],
+      "spriteOffset": "{-41,-1}",
+      "spriteSize": "{48,28}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{48,28}}",
+      "textureRotated": false
+    },
+    "1034_A_effup/0006": {
+      "aliases": [],
+      "spriteOffset": "{-41,0}",
+      "spriteSize": "{48,24}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,31},{48,24}}",
+      "textureRotated": false
+    },
+    "1034_A_effup/0007": {
+      "aliases": [],
+      "spriteOffset": "{-41,0}",
+      "spriteSize": "{48,24}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,31},{48,24}}",
+      "textureRotated": false
+    },
+    "1034_A_effup/0008": {
+      "aliases": [],
+      "spriteOffset": "{-41,0}",
+      "spriteSize": "{48,24}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,31},{48,24}}",
+      "textureRotated": false
+    }
+  },
+  "metadata": {
+    "format": 3,
+    "pixelFormat": "RGBA8888",
+    "premultiplyAlpha": false,
+    "realTextureFileName": "1034_A_effup.png",
+    "size": "{50,82}",
+    "smartupdate": "$TexturePacker:SmartUpdate:ce838d6f58890f2e3038cde7fbf6c206:d4e0bd5050a75ec1c345424321edfff5:f48c9b9adac63527b3c0d10e1fa7f0dc$",
+    "textureFileName": "1034_A_effup.png"
+  }
+}

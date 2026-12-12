@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:paddingRight="@dimen/mold_padding" android:layout_width="fill_parent" android:layout_height="@dimen/mol_select_itme_height">
+        <ImageView android:id="@id/mol_is_selected" android:layout_width="3.0dip" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/mol_item_text" android:textColor="@color/mol_black" android:gravity="center" android:id="@id/mol_money_type" android:paddingLeft="@dimen/mold_padding" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="RRRRRRRRRR" android:layout_toRightOf="@id/mol_is_selected" />
+        <TextView android:textSize="@dimen/mol_item_text" android:textColor="@color/mol_black" android:gravity="center" android:id="@id/mol_total_money_points" android:paddingTop="@dimen/mol_line_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1500 MOlPoints" android:layout_alignParentRight="true" />
+        <TextView android:textSize="@dimen/mol_item_small_text" android:textColor="@color/mol_black" android:gravity="center" android:id="@id/mol_pay_toall_money" android:paddingTop="@dimen/mol_line_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RP 1,500,000.00" android:layout_below="@id/mol_total_money_points" android:layout_alignRight="@id/mol_total_money_points" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</LinearLayout>

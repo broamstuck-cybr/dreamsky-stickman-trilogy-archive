@@ -1,0 +1,84 @@
+{
+  "frames": {
+    "W0002.png": {
+      "width": 44,
+      "height": 44,
+      "originalWidth": 44,
+      "originalHeight": 44,
+      "x": 0,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "W0003.png": {
+      "width": 44,
+      "height": 44,
+      "originalWidth": 44,
+      "originalHeight": 44,
+      "x": 46,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "W0004.png": {
+      "width": 44,
+      "height": 44,
+      "originalWidth": 44,
+      "originalHeight": 44,
+      "x": 0,
+      "y": 46,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "W0005.png": {
+      "width": 44,
+      "height": 44,
+      "originalWidth": 44,
+      "originalHeight": 44,
+      "x": 46,
+      "y": 46,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "W0006.png": {
+      "width": 44,
+      "height": 44,
+      "originalWidth": 44,
+      "originalHeight": 44,
+      "x": 0,
+      "y": 92,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "W0007.png": {
+      "width": 44,
+      "height": 44,
+      "originalWidth": 44,
+      "originalHeight": 44,
+      "x": 46,
+      "y": 92,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "W0008.png": {
+      "width": 44,
+      "height": 44,
+      "originalWidth": 44,
+      "originalHeight": 44,
+      "x": 0,
+      "y": 138,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    }
+  },
+  "metadata": {
+    "format": 0,
+    "textureFileName": "home_ranklable0.png",
+    "realTextureFileName": "home_ranklable0.png",
+    "size": "{128,256}"
+  },
+  "texture": {
+    "width": 128,
+    "height": 256
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "frames": {
+    "shaco_E_effup/0000": {
+      "frame": "{{2,83},{69,26}}",
+      "offset": "{3,0}",
+      "rotated": true,
+      "sourceColorRect": "{{106,87},{69,26}}",
+      "sourceSize": "{275,200}"
+    },
+    "shaco_E_effup/0001": {
+      "frame": "{{2,83},{69,26}}",
+      "offset": "{3,0}",
+      "rotated": true,
+      "sourceColorRect": "{{106,87},{69,26}}",
+      "sourceSize": "{275,200}"
+    },
+    "shaco_E_effup/0002": {
+      "frame": "{{2,2},{79,26}}",
+      "offset": "{-3,1}",
+      "rotated": true,
+      "sourceColorRect": "{{95,86},{79,26}}",
+      "sourceSize": "{275,200}"
+    },
+    "shaco_E_effup/0003": {
+      "frame": "{{2,2},{79,26}}",
+      "offset": "{-3,1}",
+      "rotated": true,
+      "sourceColorRect": "{{95,86},{79,26}}",
+      "sourceSize": "{275,200}"
+    },
+    "shaco_E_effup/0004": {
+      "frame": "{{2,154},{91,24}}",
+      "offset": "{-10,0}",
+      "rotated": true,
+      "sourceColorRect": "{{82,88},{91,24}}",
+      "sourceSize": "{275,200}"
+    },
+    "shaco_E_effup/0005": {
+      "frame": "{{2,154},{91,24}}",
+      "offset": "{-10,0}",
+      "rotated": true,
+      "sourceColorRect": "{{82,88},{91,24}}",
+      "sourceSize": "{275,200}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "shaco_E_effup.png",
+    "size": "{32,256}",
+    "smartupdate": "$TexturePacker:SmartUpdate:31260c2f3409abcc78790f9f2a3ee8f6:1/1$",
+    "textureFileName": "shaco_E_effup.png"
+  }
+}

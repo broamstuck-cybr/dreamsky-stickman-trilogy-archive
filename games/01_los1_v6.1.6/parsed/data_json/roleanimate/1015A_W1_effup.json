@@ -1,0 +1,221 @@
+{
+  "frames": {
+    "1015A_W1_effup/0000": {
+      "aliases": [],
+      "spriteOffset": "{35,-36}",
+      "spriteSize": "{112,64}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{361,1},{112,64}}",
+      "textureRotated": true
+    },
+    "1015A_W1_effup/0001": {
+      "aliases": [],
+      "spriteOffset": "{35,-36}",
+      "spriteSize": "{112,64}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{361,1},{112,64}}",
+      "textureRotated": true
+    },
+    "1015A_W1_effup/0002": {
+      "aliases": [],
+      "spriteOffset": "{77,-25}",
+      "spriteSize": "{120,66}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{120,66}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0003": {
+      "aliases": [],
+      "spriteOffset": "{77,-25}",
+      "spriteSize": "{120,66}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{120,66}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0004": {
+      "aliases": [],
+      "spriteOffset": "{120,-18}",
+      "spriteSize": "{116,66}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{243,1},{116,66}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0005": {
+      "aliases": [],
+      "spriteOffset": "{120,-18}",
+      "spriteSize": "{116,66}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{243,1},{116,66}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0006": {
+      "aliases": [],
+      "spriteOffset": "{158,-11}",
+      "spriteSize": "{118,66}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{123,1},{118,66}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0007": {
+      "aliases": [],
+      "spriteOffset": "{158,-11}",
+      "spriteSize": "{118,66}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{123,1},{118,66}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0008": {
+      "aliases": [],
+      "spriteOffset": "{184,-5}",
+      "spriteSize": "{110,62}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,69},{110,62}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0009": {
+      "aliases": [],
+      "spriteOffset": "{184,-5}",
+      "spriteSize": "{110,62}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,69},{110,62}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0010": {
+      "aliases": [],
+      "spriteOffset": "{186,0}",
+      "spriteSize": "{108,62}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{113,69},{108,62}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0011": {
+      "aliases": [],
+      "spriteOffset": "{186,0}",
+      "spriteSize": "{108,62}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{113,69},{108,62}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0012": {
+      "aliases": [],
+      "spriteOffset": "{189,2}",
+      "spriteSize": "{102,60}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{223,131},{102,60}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0013": {
+      "aliases": [],
+      "spriteOffset": "{189,2}",
+      "spriteSize": "{102,60}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{223,131},{102,60}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0014": {
+      "aliases": [],
+      "spriteOffset": "{187,3}",
+      "spriteSize": "{106,60}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{223,69},{106,60}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0015": {
+      "aliases": [],
+      "spriteOffset": "{187,3}",
+      "spriteSize": "{106,60}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{223,69},{106,60}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0016": {
+      "aliases": [],
+      "spriteOffset": "{183,4}",
+      "spriteSize": "{100,58}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,133},{100,58}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0017": {
+      "aliases": [],
+      "spriteOffset": "{183,4}",
+      "spriteSize": "{100,58}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,133},{100,58}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0018": {
+      "aliases": [],
+      "spriteOffset": "{169,6}",
+      "spriteSize": "{96,54}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{427,1},{96,54}}",
+      "textureRotated": true
+    },
+    "1015A_W1_effup/0019": {
+      "aliases": [],
+      "spriteOffset": "{169,6}",
+      "spriteSize": "{96,54}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{427,1},{96,54}}",
+      "textureRotated": true
+    },
+    "1015A_W1_effup/0020": {
+      "aliases": [],
+      "spriteOffset": "{154,8}",
+      "spriteSize": "{90,52}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{427,99},{90,52}}",
+      "textureRotated": true
+    },
+    "1015A_W1_effup/0021": {
+      "aliases": [],
+      "spriteOffset": "{154,8}",
+      "spriteSize": "{90,52}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{427,99},{90,52}}",
+      "textureRotated": true
+    },
+    "1015A_W1_effup/0022": {
+      "aliases": [],
+      "spriteOffset": "{119,11}",
+      "spriteSize": "{96,56}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{103,133},{96,56}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0023": {
+      "aliases": [],
+      "spriteOffset": "{119,11}",
+      "spriteSize": "{96,56}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{103,133},{96,56}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0024": {
+      "aliases": [],
+      "spriteOffset": "{9,4}",
+      "spriteSize": "{96,60}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{327,131},{96,60}}",
+      "textureRotated": false
+    },
+    "1015A_W1_effup/0025": {
+      "aliases": [],
+      "spriteOffset": "{9,4}",
+      "spriteSize": "{96,60}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{327,131},{96,60}}",
+      "textureRotated": false
+    }
+  },
+  "metadata": {
+    "format": 3,
+    "pixelFormat": "RGBA8888",
+    "premultiplyAlpha": false,
+    "realTextureFileName": "1015A_W1_effup.png",
+    "size": "{482,192}",
+    "smartupdate": "$TexturePacker:SmartUpdate:5b4f780abcb4289baeb9dc0761d250a8:b7e35fd5ecc70022245d604d362da20f:ab6a7caf80bd58e3f9263eb98469add8$",
+    "textureFileName": "1015A_W1_effup.png"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "frames": {
+    "smoke_2_role/0000": {
+      "frame": "{{74,112},{38,18}}",
+      "offset": "{0,3}",
+      "rotated": false,
+      "sourceColorRect": "{{221,148},{38,18}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0001": {
+      "frame": "{{76,88},{48,22}}",
+      "offset": "{5,7}",
+      "rotated": false,
+      "sourceColorRect": "{{221,142},{48,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0002": {
+      "frame": "{{2,190},{64,30}}",
+      "offset": "{7,10}",
+      "rotated": true,
+      "sourceColorRect": "{{215,135},{64,30}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0003": {
+      "frame": "{{2,76},{72,34}}",
+      "offset": "{11,13}",
+      "rotated": false,
+      "sourceColorRect": "{{215,130},{72,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0004": {
+      "frame": "{{2,76},{72,34}}",
+      "offset": "{11,13}",
+      "rotated": false,
+      "sourceColorRect": "{{215,130},{72,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0005": {
+      "frame": "{{90,2},{84,36}}",
+      "offset": "{18,14}",
+      "rotated": true,
+      "sourceColorRect": "{{216,128},{84,36}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0006": {
+      "frame": "{{90,2},{84,36}}",
+      "offset": "{18,14}",
+      "rotated": true,
+      "sourceColorRect": "{{216,128},{84,36}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0007": {
+      "frame": "{{2,2},{86,36}}",
+      "offset": "{18,14}",
+      "rotated": false,
+      "sourceColorRect": "{{215,128},{86,36}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0008": {
+      "frame": "{{2,2},{86,36}}",
+      "offset": "{18,14}",
+      "rotated": false,
+      "sourceColorRect": "{{215,128},{86,36}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0009": {
+      "frame": "{{2,2},{86,36}}",
+      "offset": "{18,14}",
+      "rotated": false,
+      "sourceColorRect": "{{215,128},{86,36}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0010": {
+      "frame": "{{2,40},{76,34}}",
+      "offset": "{26,16}",
+      "rotated": false,
+      "sourceColorRect": "{{228,127},{76,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0011": {
+      "frame": "{{2,40},{76,34}}",
+      "offset": "{26,16}",
+      "rotated": false,
+      "sourceColorRect": "{{228,127},{76,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0012": {
+      "frame": "{{2,40},{76,34}}",
+      "offset": "{26,16}",
+      "rotated": false,
+      "sourceColorRect": "{{228,127},{76,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0013": {
+      "frame": "{{2,112},{70,32}}",
+      "offset": "{29,16}",
+      "rotated": false,
+      "sourceColorRect": "{{234,128},{70,32}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0014": {
+      "frame": "{{2,112},{70,32}}",
+      "offset": "{29,16}",
+      "rotated": false,
+      "sourceColorRect": "{{234,128},{70,32}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0015": {
+      "frame": "{{2,112},{70,32}}",
+      "offset": "{29,16}",
+      "rotated": false,
+      "sourceColorRect": "{{234,128},{70,32}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0016": {
+      "frame": "{{74,132},{56,32}}",
+      "offset": "{36,17}",
+      "rotated": true,
+      "sourceColorRect": "{{248,127},{56,32}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0017": {
+      "frame": "{{74,132},{56,32}}",
+      "offset": "{36,17}",
+      "rotated": true,
+      "sourceColorRect": "{{248,127},{56,32}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0018": {
+      "frame": "{{74,132},{56,32}}",
+      "offset": "{36,17}",
+      "rotated": true,
+      "sourceColorRect": "{{248,127},{56,32}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0019": {
+      "frame": "{{80,40},{4,4}}",
+      "offset": "{52,23}",
+      "rotated": false,
+      "sourceColorRect": "{{290,135},{4,4}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0020": {
+      "frame": "{{80,40},{4,4}}",
+      "offset": "{52,23}",
+      "rotated": false,
+      "sourceColorRect": "{{290,135},{4,4}}",
+      "sourceSize": "{480,320}"
+    },
+    "smoke_2_role/0021": {
+      "frame": "{{80,40},{4,4}}",
+      "offset": "{52,23}",
+      "rotated": false,
+      "sourceColorRect": "{{290,135},{4,4}}",
+      "sourceSize": "{480,320}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "smoke_2_role.png",
+    "size": "{128,256}",
+    "smartupdate": "$TexturePacker:SmartUpdate:800e6453a29063a28ce11d2f1a2895da:1/1$",
+    "textureFileName": "smoke_2_role.png"
+  }
+}

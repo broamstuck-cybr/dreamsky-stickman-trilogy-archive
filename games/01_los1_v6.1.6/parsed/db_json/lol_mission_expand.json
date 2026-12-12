@@ -1,0 +1,20 @@
+{
+  "table": "mission_expand",
+  "row_count": 2,
+  "rows": [
+    {
+      "serial": "1",
+      "id": "关卡ID",
+      "times": "每日进入次数",
+      "reset_time": "重置次数",
+      "reset_times": "重置价格"
+    },
+    {
+      "serial": "2",
+      "id": "id",
+      "times": "times",
+      "reset_time": "reset_time",
+      "reset_times": "reset_times"
+    }
+  ]
+}

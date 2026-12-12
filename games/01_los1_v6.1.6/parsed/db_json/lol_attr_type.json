@@ -1,0 +1,31 @@
+{
+  "table": "attr_type",
+  "row_count": 5,
+  "rows": [
+    {
+      "serial": "1",
+      "name": "属性名字",
+      "type": "对应类型"
+    },
+    {
+      "serial": "2",
+      "name": "攻击",
+      "type": "0"
+    },
+    {
+      "serial": "3",
+      "name": "防御",
+      "type": "1"
+    },
+    {
+      "serial": "4",
+      "name": "生命",
+      "type": "2"
+    },
+    {
+      "serial": "5",
+      "name": "暴击",
+      "type": "3"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "frames": {
+    "Res1/jiesuan20001.png": {
+      "frame": "{{799,546},{416,418}}",
+      "offset": "{-13,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200010.png": {
+      "frame": "{{1362,692},{146,147}}",
+      "offset": "{-13,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200011.png": {
+      "frame": "{{1389,839},{146,147}}",
+      "offset": "{-13,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200012.png": {
+      "frame": "{{0,0},{658,458}}",
+      "offset": "{0,0}",
+      "rotated": true,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200013.png": {
+      "frame": "{{458,0},{546,380}}",
+      "offset": "{-1,-2}",
+      "rotated": true,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200014.png": {
+      "frame": "{{0,658},{442,308}}",
+      "offset": "{-2,-4}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200015.png": {
+      "frame": "{{838,299},{345,240}}",
+      "offset": "{-3,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200016.png": {
+      "frame": "{{1183,244},{255,178}}",
+      "offset": "{-4,-7}",
+      "rotated": true,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200017.png": {
+      "frame": "{{1361,244},{174,147}}",
+      "offset": "{-4,-6}",
+      "rotated": true,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200018.png": {
+      "frame": "{{1376,0},{174,147}}",
+      "offset": "{-4,-6}",
+      "rotated": true,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200019.png": {
+      "frame": "{{1215,692},{174,147}}",
+      "offset": "{-4,-6}",
+      "rotated": true,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan20002.png": {
+      "frame": "{{442,658},{357,358}}",
+      "offset": "{-14,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan200020.png": {
+      "frame": "{{1215,866},{174,147}}",
+      "offset": "{-4,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan20003.png": {
+      "frame": "{{838,0},{299,298}}",
+      "offset": "{-13,-6}",
+      "rotated": true,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan20004.png": {
+      "frame": "{{1136,0},{244,240}}",
+      "offset": "{-13,-6}",
+      "rotated": true,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan20005.png": {
+      "frame": "{{1215,499},{193,193}}",
+      "offset": "{-13,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan20006.png": {
+      "frame": "{{1408,418},{146,147}}",
+      "offset": "{-13,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan20007.png": {
+      "frame": "{{1508,174},{146,147}}",
+      "offset": "{-13,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan20008.png": {
+      "frame": "{{1523,0},{146,147}}",
+      "offset": "{-13,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    },
+    "Res1/jiesuan20009.png": {
+      "frame": "{{1508,565},{146,147}}",
+      "offset": "{-13,-6}",
+      "rotated": false,
+      "sourceSize": "{658,458}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "textureFileName": "Plist1.png",
+    "realTextureFileName": "Plist1.png",
+    "size": "{2048,1024}"
+  },
+  "texture": {
+    "width": 2048,
+    "height": 1024
+  }
+}

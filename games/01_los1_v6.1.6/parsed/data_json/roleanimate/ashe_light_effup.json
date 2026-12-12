@@ -1,0 +1,95 @@
+{
+  "frames": {
+    "ashe_light_effup/0000": {
+      "frame": "{{54,98},{18,12}}",
+      "offset": "{-1,-1}",
+      "rotated": true,
+      "sourceColorRect": "{{230,155},{18,12}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0001": {
+      "frame": "{{36,80},{42,16}}",
+      "offset": "{13,0}",
+      "rotated": true,
+      "sourceColorRect": "{{232,152},{42,16}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0002": {
+      "frame": "{{54,80},{70,16}}",
+      "offset": "{32,1}",
+      "rotated": false,
+      "sourceColorRect": "{{237,151},{70,16}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0003": {
+      "frame": "{{2,38},{88,18}}",
+      "offset": "{47,2}",
+      "rotated": true,
+      "sourceColorRect": "{{243,149},{88,18}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0004": {
+      "frame": "{{2,2},{112,16}}",
+      "offset": "{62,2}",
+      "rotated": false,
+      "sourceColorRect": "{{246,150},{112,16}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0005": {
+      "frame": "{{2,20},{110,16}}",
+      "offset": "{64,2}",
+      "rotated": false,
+      "sourceColorRect": "{{249,150},{110,16}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0006": {
+      "frame": "{{22,38},{88,12}}",
+      "offset": "{77,3}",
+      "rotated": true,
+      "sourceColorRect": "{{273,151},{88,12}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0007": {
+      "frame": "{{22,38},{88,12}}",
+      "offset": "{77,3}",
+      "rotated": true,
+      "sourceColorRect": "{{273,151},{88,12}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0008": {
+      "frame": "{{116,2},{76,10}}",
+      "offset": "{84,3}",
+      "rotated": true,
+      "sourceColorRect": "{{286,152},{76,10}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0009": {
+      "frame": "{{116,2},{76,10}}",
+      "offset": "{84,3}",
+      "rotated": true,
+      "sourceColorRect": "{{286,152},{76,10}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0010": {
+      "frame": "{{36,38},{30,10}}",
+      "offset": "{61,4}",
+      "rotated": true,
+      "sourceColorRect": "{{286,151},{30,10}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_light_effup/0011": {
+      "frame": "{{36,38},{30,10}}",
+      "offset": "{61,4}",
+      "rotated": true,
+      "sourceColorRect": "{{286,151},{30,10}}",
+      "sourceSize": "{480,320}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "ashe_light_effup.png",
+    "size": "{128,128}",
+    "smartupdate": "$TexturePacker:SmartUpdate:7ab68c06424b1663acd038bc9012d87c:1/1$",
+    "textureFileName": "ashe_light_effup.png"
+  }
+}

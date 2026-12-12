@@ -1,0 +1,191 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "layout_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          490.0,
+          326.0
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_2",
+        "position": [
+          0.0,
+          -16.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          462.0,
+          270.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_7.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          234.0,
+          149.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title_1",
+        "position": [
+          0.0,
+          140.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          123.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "世界boss介绍"
+          },
+          {
+            "field": 4,
+            "value": "世界boss介绍"
+          }
+        ]
+      },
+      {
+        "class": "ScrollView",
+        "name": "scroll_1",
+        "position": [
+          -230.0,
+          -150.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          460.0,
+          268.0
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_info",
+            "position": [
+              14.0,
+              -2.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              432.0,
+              900.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

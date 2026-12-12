@@ -1,0 +1,365 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_beijing_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          320.0,
+          320.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "Image_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          293.0,
+          300.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_3.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "Image_2",
+            "position": [
+              145.0,
+              225.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              292.0,
+              2.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_pic_0003.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "Image_2_0",
+            "position": [
+              145.0,
+              91.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              292.0,
+              2.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_pic_0003.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_youlost",
+        "position": [
+          0.0,
+          110.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          177.0,
+          53.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_pic_0009.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_shengli",
+        "position": [
+          0.0,
+          110.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          180.0,
+          48.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_pic_0008.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_zhanlipin",
+        "position": [
+          0.0,
+          55.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          60.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "战利品"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_heidi_1",
+        "position": [
+          -45.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          65.0,
+          65.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_item_bg_2.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "IMG_daoju_1",
+            "position": [
+              32.0,
+              32.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              45.0,
+              45.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_btn_info_2_1.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_heidi_2",
+        "position": [
+          45.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          65.0,
+          65.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_item_bg_2.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "IMG_daoju_2",
+            "position": [
+              32.0,
+              32.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              45.0,
+              45.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_btn_info_2_1.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_exit",
+        "position": [
+          0.0,
+          -105.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          86.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_2_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_2_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_2_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "退出"
+          }
+        ]
+      }
+    ]
+  }
+}

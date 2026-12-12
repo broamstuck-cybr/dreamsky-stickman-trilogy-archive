@@ -1,0 +1,217 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity390042802",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg",
+        "position": [
+          171.0,
+          43.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          343.0,
+          85.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/Zong/11.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Jifen_Icon",
+        "position": [
+          121.0,
+          42.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          30.0,
+          30.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/jifen.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Jiefn",
+        "position": [
+          146.0,
+          45.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_1",
+        "position": [
+          289.0,
+          42.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          103.0,
+          37.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Num ",
+        "position": [
+          290.0,
+          12.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Item_Icon",
+        "position": [
+          40.0,
+          43.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          74.0,
+          74.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/ZS.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Icon_Num",
+        "position": [
+          78.0,
+          21.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      }
+    ]
+  }
+}

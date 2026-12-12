@@ -1,0 +1,151 @@
+{
+  "frames": {
+    "chenggong_texiao0005.png": {
+      "frame": "{{0,166},{433,188}}",
+      "offset": "{-3,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{141,77},{433,188}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_texiao0006.png": {
+      "frame": "{{0,166},{433,188}}",
+      "offset": "{-3,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{141,77},{433,188}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_texiao0007.png": {
+      "frame": "{{433,172},{593,256}}",
+      "offset": "{-4,-3}",
+      "rotated": false,
+      "sourceColorRect": "{{60,45},{593,256}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_texiao0008.png": {
+      "frame": "{{0,428},{607,262}}",
+      "offset": "{-3,-3}",
+      "rotated": false,
+      "sourceColorRect": "{{54,42},{607,262}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_texiao0009.png": {
+      "frame": "{{607,431},{623,268}}",
+      "offset": "{-3,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{46,38},{623,268}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_texiao0010.png": {
+      "frame": "{{0,699},{639,272}}",
+      "offset": "{-4,-3}",
+      "rotated": false,
+      "sourceColorRect": "{{37,37},{639,272}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_texiao0011.png": {
+      "frame": "{{639,699},{645,278}}",
+      "offset": "{-8,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{30,33},{645,278}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_texiao0012.png": {
+      "frame": "{{1026,110},{321,260}}",
+      "offset": "{-11,-13}",
+      "rotated": true,
+      "sourceColorRect": "{{189,53},{321,260}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0001.png": {
+      "frame": "{{0,0},{687,52}}",
+      "offset": "{-4,-3}",
+      "rotated": false,
+      "sourceColorRect": "{{13,147},{687,52}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0002.png": {
+      "frame": "{{0,0},{687,52}}",
+      "offset": "{-4,-3}",
+      "rotated": false,
+      "sourceColorRect": "{{13,147},{687,52}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0003.png": {
+      "frame": "{{0,52},{613,54}}",
+      "offset": "{-4,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{50,145},{613,54}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0004.png": {
+      "frame": "{{0,52},{613,54}}",
+      "offset": "{-4,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{50,145},{613,54}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0005.png": {
+      "frame": "{{687,0},{485,54}}",
+      "offset": "{-4,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{114,145},{485,54}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0006.png": {
+      "frame": "{{687,0},{485,54}}",
+      "offset": "{-4,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{114,145},{485,54}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0007.png": {
+      "frame": "{{0,106},{325,58}}",
+      "offset": "{-5,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{193,143},{325,58}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0008.png": {
+      "frame": "{{668,110},{347,62}}",
+      "offset": "{-5,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{182,141},{347,62}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0009.png": {
+      "frame": "{{325,108},{343,58}}",
+      "offset": "{-5,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{184,143},{343,58}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0010.png": {
+      "frame": "{{950,54},{341,56}}",
+      "offset": "{-5,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{185,144},{341,56}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0011.png": {
+      "frame": "{{613,54},{337,54}}",
+      "offset": "{-5,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{187,145},{337,54}}",
+      "sourceSize": "{721,340}"
+    },
+    "chenggong_zi0012.png": {
+      "frame": "{{613,54},{337,54}}",
+      "offset": "{-5,-2}",
+      "rotated": false,
+      "sourceColorRect": "{{187,145},{337,54}}",
+      "sourceSize": "{721,340}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "jingjichangchenggong.png",
+    "size": "{1291,977}",
+    "smartupdate": "$TexturePacker:SmartUpdate:a22d9ede24ba45a51c8c664cf22875a7:7a11eb489c2be0ca16f03c749860ce46:adf5144fcccfc38966eec42a91aa211c$",
+    "textureFileName": "jingjichangchenggong.png"
+  }
+}

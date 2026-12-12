@@ -1,0 +1,78 @@
+{
+  "table": "mainmenu",
+  "row_count": 9,
+  "rows": [
+    {
+      "serial": "2",
+      "id": "功能id",
+      "uid": "功能Uiid",
+      "icon": "功能图标",
+      "name": "名字",
+      "subtype": "ui子类型"
+    },
+    {
+      "serial": "3",
+      "id": "id",
+      "uid": "uid",
+      "icon": "icon",
+      "name": "name",
+      "subtype": "subtype"
+    },
+    {
+      "serial": "4",
+      "id": "1",
+      "uid": "212",
+      "icon": "menu_hero.png",
+      "name": "英雄",
+      "subtype": "0"
+    },
+    {
+      "serial": "5",
+      "id": "2",
+      "uid": "50",
+      "icon": "menu_equip.png",
+      "name": "装备",
+      "subtype": "0"
+    },
+    {
+      "serial": "6",
+      "id": "3",
+      "uid": "269",
+      "icon": "menu_fuwen.png",
+      "name": "符文",
+      "subtype": "0"
+    },
+    {
+      "serial": "7",
+      "id": "4",
+      "uid": "235",
+      "icon": "icon_jingling.png",
+      "name": "精灵",
+      "subtype": "0"
+    },
+    {
+      "serial": "8",
+      "id": "5",
+      "uid": "30",
+      "icon": "menu_pack.png",
+      "name": "背包",
+      "subtype": "0"
+    },
+    {
+      "serial": "9",
+      "id": "6",
+      "uid": "60",
+      "icon": "menu_treasure.png",
+      "name": "宝箱",
+      "subtype": "0"
+    },
+    {
+      "serial": "10",
+      "id": "7",
+      "uid": "70",
+      "icon": "menu_money.png",
+      "name": "商城",
+      "subtype": "0"
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "table": "Taskall",
+  "row_count": 47,
+  "rows": [
+    {
+      "id": "序号",
+      "taskmsg": "任务内容",
+      "smalltype": "任务类型",
+      "tasktype": "任务ID",
+      "task_icon": "任务ICON"
+    },
+    {
+      "id": "id",
+      "taskmsg": "taskmsg",
+      "smalltype": "smalltype",
+      "tasktype": "tasktype",
+      "task_icon": "task_icon"
+    },
+    {
+      "id": "1",
+      "taskmsg": "参加世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "22",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "2",
+      "taskmsg": "使用%s参与世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "27",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "3",
+      "taskmsg": "使用%s参与世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "27",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "4",
+      "taskmsg": "使用%s参与世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "27",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "5",
+      "taskmsg": "世界Boss入围50名以内%d次",
+      "smalltype": "1",
+      "tasktype": "28",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "6",
+      "taskmsg": "参与无尽模式%d次",
+      "smalltype": "2",
+      "tasktype": "26",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "7",
+      "taskmsg": "无尽模式中单次获得%d灵魂",
+      "smalltype": "2",
+      "tasktype": "9",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "8",
+      "taskmsg": "通关普通副本%d次",
+      "smalltype": "3",
+      "tasktype": "4",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "9",
+      "taskmsg": "通关精英副本%d次",
+      "smalltype": "4",
+      "tasktype": "29",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "10",
+      "taskmsg": "通关深渊副本%d次",
+      "smalltype": "4",
+      "tasktype": "23",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "11",
+      "taskmsg": "通关英雄副本%d次",
+      "smalltype": "4",
+      "tasktype": "24",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "12",
+      "taskmsg": "通关水晶副本%d次",
+      "smalltype": "4",
+      "tasktype": "25",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "13",
+      "taskmsg": "分享游戏%d次",
+      "smalltype": "5",
+      "tasktype": "15",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "14",
+      "taskmsg": "宝箱抽奖%d次",
+      "smalltype": "6",
+      "tasktype": "19",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "15",
+      "taskmsg": "观看广告%d次",
+      "smalltype": "7",
+      "tasktype": "20",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "16",
+      "taskmsg": "参加世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "22",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "17",
+      "taskmsg": "使用%s参与世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "27",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "18",
+      "taskmsg": "使用%s参与世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "27",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "19",
+      "taskmsg": "使用%s参与世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "27",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "20",
+      "taskmsg": "世界Boss入围50名以内%d次",
+      "smalltype": "1",
+      "tasktype": "28",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "21",
+      "taskmsg": "参与无尽模式%d次",
+      "smalltype": "2",
+      "tasktype": "26",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "22",
+      "taskmsg": "无尽模式中单次获得%d灵魂",
+      "smalltype": "2",
+      "tasktype": "9",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "23",
+      "taskmsg": "通关普通副本%d次",
+      "smalltype": "3",
+      "tasktype": "4",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "24",
+      "taskmsg": "通关精英副本%d次",
+      "smalltype": "4",
+      "tasktype": "29",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "25",
+      "taskmsg": "通关深渊副本%d次",
+      "smalltype": "4",
+      "tasktype": "23",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "26",
+      "taskmsg": "通关英雄副本%d次",
+      "smalltype": "4",
+      "tasktype": "24",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "27",
+      "taskmsg": "通关水晶副本%d次",
+      "smalltype": "4",
+      "tasktype": "25",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "28",
+      "taskmsg": "分享游戏%d次",
+      "smalltype": "5",
+      "tasktype": "15",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "29",
+      "taskmsg": "宝箱抽奖%d次",
+      "smalltype": "6",
+      "tasktype": "19",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "30",
+      "taskmsg": "观看广告%d次",
+      "smalltype": "7",
+      "tasktype": "20",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "31",
+      "taskmsg": "参加世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "22",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "32",
+      "taskmsg": "使用%s参与世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "27",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "33",
+      "taskmsg": "使用%s参与世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "27",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "34",
+      "taskmsg": "使用%s参与世界Boss%d次",
+      "smalltype": "1",
+      "tasktype": "27",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "35",
+      "taskmsg": "世界Boss入围50名以内%d次",
+      "smalltype": "1",
+      "tasktype": "28",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "36",
+      "taskmsg": "参与无尽模式%d次",
+      "smalltype": "2",
+      "tasktype": "26",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "37",
+      "taskmsg": "无尽模式中单次获得%d灵魂",
+      "smalltype": "2",
+      "tasktype": "9",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "38",
+      "taskmsg": "通关普通副本%d次",
+      "smalltype": "3",
+      "tasktype": "4",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "39",
+      "taskmsg": "通关精英副本%d次",
+      "smalltype": "4",
+      "tasktype": "29",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "40",
+      "taskmsg": "通关深渊副本%d次",
+      "smalltype": "4",
+      "tasktype": "23",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "41",
+      "taskmsg": "通关英雄副本%d次",
+      "smalltype": "4",
+      "tasktype": "24",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "42",
+      "taskmsg": "通关水晶副本%d次",
+      "smalltype": "4",
+      "tasktype": "25",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "43",
+      "taskmsg": "分享游戏%d次",
+      "smalltype": "5",
+      "tasktype": "15",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "44",
+      "taskmsg": "宝箱抽奖%d次",
+      "smalltype": "6",
+      "tasktype": "19",
+      "task_icon": "icon_normal"
+    },
+    {
+      "id": "45",
+      "taskmsg": "观看广告%d次",
+      "smalltype": "7",
+      "tasktype": "20",
+      "task_icon": "icon_normal"
+    }
+  ]
+}

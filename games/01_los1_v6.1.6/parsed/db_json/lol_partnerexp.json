@@ -1,0 +1,1998 @@
+{
+  "table": "partnerexp",
+  "row_count": 332,
+  "rows": [
+    {
+      "sertal": "ID",
+      "partnerID": "精灵ID",
+      "lv": "等级",
+      "EXP": "所需经验"
+    },
+    {
+      "sertal": "sertal",
+      "partnerID": "partnerID",
+      "lv": "lv",
+      "EXP": "EXP"
+    },
+    {
+      "sertal": "1",
+      "partnerID": "2101",
+      "lv": "1",
+      "EXP": "860"
+    },
+    {
+      "sertal": "2",
+      "partnerID": "2101",
+      "lv": "2",
+      "EXP": "1000"
+    },
+    {
+      "sertal": "3",
+      "partnerID": "2101",
+      "lv": "3",
+      "EXP": "1080"
+    },
+    {
+      "sertal": "4",
+      "partnerID": "2101",
+      "lv": "4",
+      "EXP": "1160"
+    },
+    {
+      "sertal": "5",
+      "partnerID": "2101",
+      "lv": "5",
+      "EXP": "1240"
+    },
+    {
+      "sertal": "6",
+      "partnerID": "2101",
+      "lv": "6",
+      "EXP": "1320"
+    },
+    {
+      "sertal": "7",
+      "partnerID": "2101",
+      "lv": "7",
+      "EXP": "1400"
+    },
+    {
+      "sertal": "8",
+      "partnerID": "2101",
+      "lv": "8",
+      "EXP": "1480"
+    },
+    {
+      "sertal": "9",
+      "partnerID": "2101",
+      "lv": "9",
+      "EXP": "1560"
+    },
+    {
+      "sertal": "10",
+      "partnerID": "2101",
+      "lv": "10",
+      "EXP": "1620"
+    },
+    {
+      "sertal": "11",
+      "partnerID": "2101",
+      "lv": "11",
+      "EXP": "1680"
+    },
+    {
+      "sertal": "12",
+      "partnerID": "2101",
+      "lv": "12",
+      "EXP": "1740"
+    },
+    {
+      "sertal": "13",
+      "partnerID": "2101",
+      "lv": "13",
+      "EXP": "1800"
+    },
+    {
+      "sertal": "14",
+      "partnerID": "2101",
+      "lv": "14",
+      "EXP": "1860"
+    },
+    {
+      "sertal": "15",
+      "partnerID": "2101",
+      "lv": "15",
+      "EXP": "1920"
+    },
+    {
+      "sertal": "16",
+      "partnerID": "2101",
+      "lv": "16",
+      "EXP": "1980"
+    },
+    {
+      "sertal": "17",
+      "partnerID": "2101",
+      "lv": "17",
+      "EXP": "2040"
+    },
+    {
+      "sertal": "18",
+      "partnerID": "2101",
+      "lv": "18",
+      "EXP": "2100"
+    },
+    {
+      "sertal": "19",
+      "partnerID": "2101",
+      "lv": "19",
+      "EXP": "2160"
+    },
+    {
+      "sertal": "20",
+      "partnerID": "2101",
+      "lv": "20",
+      "EXP": "2200"
+    },
+    {
+      "sertal": "21",
+      "partnerID": "2101",
+      "lv": "21",
+      "EXP": "2240"
+    },
+    {
+      "sertal": "22",
+      "partnerID": "2101",
+      "lv": "22",
+      "EXP": "2280"
+    },
+    {
+      "sertal": "23",
+      "partnerID": "2101",
+      "lv": "23",
+      "EXP": "2320"
+    },
+    {
+      "sertal": "24",
+      "partnerID": "2101",
+      "lv": "24",
+      "EXP": "2360"
+    },
+    {
+      "sertal": "25",
+      "partnerID": "2101",
+      "lv": "25",
+      "EXP": "2400"
+    },
+    {
+      "sertal": "26",
+      "partnerID": "2101",
+      "lv": "26",
+      "EXP": "2440"
+    },
+    {
+      "sertal": "27",
+      "partnerID": "2101",
+      "lv": "27",
+      "EXP": "2480"
+    },
+    {
+      "sertal": "28",
+      "partnerID": "2101",
+      "lv": "28",
+      "EXP": "2520"
+    },
+    {
+      "sertal": "29",
+      "partnerID": "2101",
+      "lv": "29",
+      "EXP": "2560"
+    },
+    {
+      "sertal": "30",
+      "partnerID": "2101",
+      "lv": "30",
+      "EXP": "0"
+    },
+    {
+      "sertal": "31",
+      "partnerID": "2102",
+      "lv": "1",
+      "EXP": "2600"
+    },
+    {
+      "sertal": "32",
+      "partnerID": "2102",
+      "lv": "2",
+      "EXP": "2656"
+    },
+    {
+      "sertal": "33",
+      "partnerID": "2102",
+      "lv": "3",
+      "EXP": "2712"
+    },
+    {
+      "sertal": "34",
+      "partnerID": "2102",
+      "lv": "4",
+      "EXP": "2768"
+    },
+    {
+      "sertal": "35",
+      "partnerID": "2102",
+      "lv": "5",
+      "EXP": "2824"
+    },
+    {
+      "sertal": "36",
+      "partnerID": "2102",
+      "lv": "6",
+      "EXP": "2880"
+    },
+    {
+      "sertal": "37",
+      "partnerID": "2102",
+      "lv": "7",
+      "EXP": "2936"
+    },
+    {
+      "sertal": "38",
+      "partnerID": "2102",
+      "lv": "8",
+      "EXP": "2992"
+    },
+    {
+      "sertal": "39",
+      "partnerID": "2102",
+      "lv": "9",
+      "EXP": "3048"
+    },
+    {
+      "sertal": "40",
+      "partnerID": "2102",
+      "lv": "10",
+      "EXP": "3104"
+    },
+    {
+      "sertal": "41",
+      "partnerID": "2102",
+      "lv": "11",
+      "EXP": "3160"
+    },
+    {
+      "sertal": "42",
+      "partnerID": "2102",
+      "lv": "12",
+      "EXP": "3216"
+    },
+    {
+      "sertal": "43",
+      "partnerID": "2102",
+      "lv": "13",
+      "EXP": "3272"
+    },
+    {
+      "sertal": "44",
+      "partnerID": "2102",
+      "lv": "14",
+      "EXP": "3328"
+    },
+    {
+      "sertal": "45",
+      "partnerID": "2102",
+      "lv": "15",
+      "EXP": "3384"
+    },
+    {
+      "sertal": "46",
+      "partnerID": "2102",
+      "lv": "16",
+      "EXP": "3440"
+    },
+    {
+      "sertal": "47",
+      "partnerID": "2102",
+      "lv": "17",
+      "EXP": "3496"
+    },
+    {
+      "sertal": "48",
+      "partnerID": "2102",
+      "lv": "18",
+      "EXP": "3552"
+    },
+    {
+      "sertal": "49",
+      "partnerID": "2102",
+      "lv": "19",
+      "EXP": "3608"
+    },
+    {
+      "sertal": "50",
+      "partnerID": "2102",
+      "lv": "20",
+      "EXP": "3664"
+    },
+    {
+      "sertal": "51",
+      "partnerID": "2102",
+      "lv": "21",
+      "EXP": "3716"
+    },
+    {
+      "sertal": "52",
+      "partnerID": "2102",
+      "lv": "22",
+      "EXP": "3768"
+    },
+    {
+      "sertal": "53",
+      "partnerID": "2102",
+      "lv": "23",
+      "EXP": "3820"
+    },
+    {
+      "sertal": "54",
+      "partnerID": "2102",
+      "lv": "24",
+      "EXP": "3872"
+    },
+    {
+      "sertal": "55",
+      "partnerID": "2102",
+      "lv": "25",
+      "EXP": "3924"
+    },
+    {
+      "sertal": "56",
+      "partnerID": "2102",
+      "lv": "26",
+      "EXP": "3976"
+    },
+    {
+      "sertal": "57",
+      "partnerID": "2102",
+      "lv": "27",
+      "EXP": "4028"
+    },
+    {
+      "sertal": "58",
+      "partnerID": "2102",
+      "lv": "28",
+      "EXP": "4080"
+    },
+    {
+      "sertal": "59",
+      "partnerID": "2102",
+      "lv": "29",
+      "EXP": "4132"
+    },
+    {
+      "sertal": "60",
+      "partnerID": "2102",
+      "lv": "30",
+      "EXP": "4184"
+    },
+    {
+      "sertal": "61",
+      "partnerID": "2102",
+      "lv": "31",
+      "EXP": "4236"
+    },
+    {
+      "sertal": "62",
+      "partnerID": "2102",
+      "lv": "32",
+      "EXP": "4288"
+    },
+    {
+      "sertal": "63",
+      "partnerID": "2102",
+      "lv": "33",
+      "EXP": "4340"
+    },
+    {
+      "sertal": "64",
+      "partnerID": "2102",
+      "lv": "34",
+      "EXP": "4392"
+    },
+    {
+      "sertal": "65",
+      "partnerID": "2102",
+      "lv": "35",
+      "EXP": "4444"
+    },
+    {
+      "sertal": "66",
+      "partnerID": "2102",
+      "lv": "36",
+      "EXP": "4496"
+    },
+    {
+      "sertal": "67",
+      "partnerID": "2102",
+      "lv": "37",
+      "EXP": "4548"
+    },
+    {
+      "sertal": "68",
+      "partnerID": "2102",
+      "lv": "38",
+      "EXP": "4600"
+    },
+    {
+      "sertal": "69",
+      "partnerID": "2102",
+      "lv": "39",
+      "EXP": "4652"
+    },
+    {
+      "sertal": "70",
+      "partnerID": "2102",
+      "lv": "40",
+      "EXP": "0"
+    },
+    {
+      "sertal": "71",
+      "partnerID": "2103",
+      "lv": "1",
+      "EXP": "4764"
+    },
+    {
+      "sertal": "72",
+      "partnerID": "2103",
+      "lv": "2",
+      "EXP": "4824"
+    },
+    {
+      "sertal": "73",
+      "partnerID": "2103",
+      "lv": "3",
+      "EXP": "4884"
+    },
+    {
+      "sertal": "74",
+      "partnerID": "2103",
+      "lv": "4",
+      "EXP": "4944"
+    },
+    {
+      "sertal": "75",
+      "partnerID": "2103",
+      "lv": "5",
+      "EXP": "5004"
+    },
+    {
+      "sertal": "76",
+      "partnerID": "2103",
+      "lv": "6",
+      "EXP": "5064"
+    },
+    {
+      "sertal": "77",
+      "partnerID": "2103",
+      "lv": "7",
+      "EXP": "5124"
+    },
+    {
+      "sertal": "78",
+      "partnerID": "2103",
+      "lv": "8",
+      "EXP": "5184"
+    },
+    {
+      "sertal": "79",
+      "partnerID": "2103",
+      "lv": "9",
+      "EXP": "5244"
+    },
+    {
+      "sertal": "80",
+      "partnerID": "2103",
+      "lv": "10",
+      "EXP": "5304"
+    },
+    {
+      "sertal": "81",
+      "partnerID": "2103",
+      "lv": "11",
+      "EXP": "5364"
+    },
+    {
+      "sertal": "82",
+      "partnerID": "2103",
+      "lv": "12",
+      "EXP": "5424"
+    },
+    {
+      "sertal": "83",
+      "partnerID": "2103",
+      "lv": "13",
+      "EXP": "5484"
+    },
+    {
+      "sertal": "84",
+      "partnerID": "2103",
+      "lv": "14",
+      "EXP": "5544"
+    },
+    {
+      "sertal": "85",
+      "partnerID": "2103",
+      "lv": "15",
+      "EXP": "5604"
+    },
+    {
+      "sertal": "86",
+      "partnerID": "2103",
+      "lv": "16",
+      "EXP": "5664"
+    },
+    {
+      "sertal": "87",
+      "partnerID": "2103",
+      "lv": "17",
+      "EXP": "5724"
+    },
+    {
+      "sertal": "88",
+      "partnerID": "2103",
+      "lv": "18",
+      "EXP": "5784"
+    },
+    {
+      "sertal": "89",
+      "partnerID": "2103",
+      "lv": "19",
+      "EXP": "5844"
+    },
+    {
+      "sertal": "90",
+      "partnerID": "2103",
+      "lv": "20",
+      "EXP": "5904"
+    },
+    {
+      "sertal": "91",
+      "partnerID": "2103",
+      "lv": "21",
+      "EXP": "5964"
+    },
+    {
+      "sertal": "92",
+      "partnerID": "2103",
+      "lv": "22",
+      "EXP": "6024"
+    },
+    {
+      "sertal": "93",
+      "partnerID": "2103",
+      "lv": "23",
+      "EXP": "6084"
+    },
+    {
+      "sertal": "94",
+      "partnerID": "2103",
+      "lv": "24",
+      "EXP": "6144"
+    },
+    {
+      "sertal": "95",
+      "partnerID": "2103",
+      "lv": "25",
+      "EXP": "6204"
+    },
+    {
+      "sertal": "96",
+      "partnerID": "2103",
+      "lv": "26",
+      "EXP": "6264"
+    },
+    {
+      "sertal": "97",
+      "partnerID": "2103",
+      "lv": "27",
+      "EXP": "6324"
+    },
+    {
+      "sertal": "98",
+      "partnerID": "2103",
+      "lv": "28",
+      "EXP": "6384"
+    },
+    {
+      "sertal": "99",
+      "partnerID": "2103",
+      "lv": "29",
+      "EXP": "6444"
+    },
+    {
+      "sertal": "100",
+      "partnerID": "2103",
+      "lv": "30",
+      "EXP": "6504"
+    },
+    {
+      "sertal": "101",
+      "partnerID": "2103",
+      "lv": "31",
+      "EXP": "6564"
+    },
+    {
+      "sertal": "102",
+      "partnerID": "2103",
+      "lv": "32",
+      "EXP": "6624"
+    },
+    {
+      "sertal": "103",
+      "partnerID": "2103",
+      "lv": "33",
+      "EXP": "6684"
+    },
+    {
+      "sertal": "104",
+      "partnerID": "2103",
+      "lv": "34",
+      "EXP": "6744"
+    },
+    {
+      "sertal": "105",
+      "partnerID": "2103",
+      "lv": "35",
+      "EXP": "6804"
+    },
+    {
+      "sertal": "106",
+      "partnerID": "2103",
+      "lv": "36",
+      "EXP": "6864"
+    },
+    {
+      "sertal": "107",
+      "partnerID": "2103",
+      "lv": "37",
+      "EXP": "6924"
+    },
+    {
+      "sertal": "108",
+      "partnerID": "2103",
+      "lv": "38",
+      "EXP": "6984"
+    },
+    {
+      "sertal": "109",
+      "partnerID": "2103",
+      "lv": "39",
+      "EXP": "7044"
+    },
+    {
+      "sertal": "110",
+      "partnerID": "2103",
+      "lv": "40",
+      "EXP": "7104"
+    },
+    {
+      "sertal": "111",
+      "partnerID": "2103",
+      "lv": "41",
+      "EXP": "7164"
+    },
+    {
+      "sertal": "112",
+      "partnerID": "2103",
+      "lv": "42",
+      "EXP": "7224"
+    },
+    {
+      "sertal": "113",
+      "partnerID": "2103",
+      "lv": "43",
+      "EXP": "7284"
+    },
+    {
+      "sertal": "114",
+      "partnerID": "2103",
+      "lv": "44",
+      "EXP": "7344"
+    },
+    {
+      "sertal": "115",
+      "partnerID": "2103",
+      "lv": "45",
+      "EXP": "7404"
+    },
+    {
+      "sertal": "116",
+      "partnerID": "2103",
+      "lv": "46",
+      "EXP": "7464"
+    },
+    {
+      "sertal": "117",
+      "partnerID": "2103",
+      "lv": "47",
+      "EXP": "7524"
+    },
+    {
+      "sertal": "118",
+      "partnerID": "2103",
+      "lv": "48",
+      "EXP": "7584"
+    },
+    {
+      "sertal": "119",
+      "partnerID": "2103",
+      "lv": "49",
+      "EXP": "7644"
+    },
+    {
+      "sertal": "120",
+      "partnerID": "2103",
+      "lv": "50",
+      "EXP": "0"
+    },
+    {
+      "sertal": "121",
+      "partnerID": "2104",
+      "lv": "1",
+      "EXP": "7764"
+    },
+    {
+      "sertal": "122",
+      "partnerID": "2104",
+      "lv": "2",
+      "EXP": "7824"
+    },
+    {
+      "sertal": "123",
+      "partnerID": "2104",
+      "lv": "3",
+      "EXP": "7884"
+    },
+    {
+      "sertal": "124",
+      "partnerID": "2104",
+      "lv": "4",
+      "EXP": "7944"
+    },
+    {
+      "sertal": "125",
+      "partnerID": "2104",
+      "lv": "5",
+      "EXP": "8004"
+    },
+    {
+      "sertal": "126",
+      "partnerID": "2104",
+      "lv": "6",
+      "EXP": "8064"
+    },
+    {
+      "sertal": "127",
+      "partnerID": "2104",
+      "lv": "7",
+      "EXP": "8124"
+    },
+    {
+      "sertal": "128",
+      "partnerID": "2104",
+      "lv": "8",
+      "EXP": "8184"
+    },
+    {
+      "sertal": "129",
+      "partnerID": "2104",
+      "lv": "9",
+      "EXP": "8244"
+    },
+    {
+      "sertal": "130",
+      "partnerID": "2104",
+      "lv": "10",
+      "EXP": "8304"
+    },
+    {
+      "sertal": "131",
+      "partnerID": "2104",
+      "lv": "11",
+      "EXP": "8364"
+    },
+    {
+      "sertal": "132",
+      "partnerID": "2104",
+      "lv": "12",
+      "EXP": "8424"
+    },
+    {
+      "sertal": "133",
+      "partnerID": "2104",
+      "lv": "13",
+      "EXP": "8484"
+    },
+    {
+      "sertal": "134",
+      "partnerID": "2104",
+      "lv": "14",
+      "EXP": "8544"
+    },
+    {
+      "sertal": "135",
+      "partnerID": "2104",
+      "lv": "15",
+      "EXP": "8604"
+    },
+    {
+      "sertal": "136",
+      "partnerID": "2104",
+      "lv": "16",
+      "EXP": "8664"
+    },
+    {
+      "sertal": "137",
+      "partnerID": "2104",
+      "lv": "17",
+      "EXP": "8724"
+    },
+    {
+      "sertal": "138",
+      "partnerID": "2104",
+      "lv": "18",
+      "EXP": "8784"
+    },
+    {
+      "sertal": "139",
+      "partnerID": "2104",
+      "lv": "19",
+      "EXP": "8844"
+    },
+    {
+      "sertal": "140",
+      "partnerID": "2104",
+      "lv": "20",
+      "EXP": "8904"
+    },
+    {
+      "sertal": "141",
+      "partnerID": "2104",
+      "lv": "21",
+      "EXP": "8964"
+    },
+    {
+      "sertal": "142",
+      "partnerID": "2104",
+      "lv": "22",
+      "EXP": "9024"
+    },
+    {
+      "sertal": "143",
+      "partnerID": "2104",
+      "lv": "23",
+      "EXP": "9084"
+    },
+    {
+      "sertal": "144",
+      "partnerID": "2104",
+      "lv": "24",
+      "EXP": "9144"
+    },
+    {
+      "sertal": "145",
+      "partnerID": "2104",
+      "lv": "25",
+      "EXP": "9204"
+    },
+    {
+      "sertal": "146",
+      "partnerID": "2104",
+      "lv": "26",
+      "EXP": "9264"
+    },
+    {
+      "sertal": "147",
+      "partnerID": "2104",
+      "lv": "27",
+      "EXP": "9324"
+    },
+    {
+      "sertal": "148",
+      "partnerID": "2104",
+      "lv": "28",
+      "EXP": "9384"
+    },
+    {
+      "sertal": "149",
+      "partnerID": "2104",
+      "lv": "29",
+      "EXP": "9444"
+    },
+    {
+      "sertal": "150",
+      "partnerID": "2104",
+      "lv": "30",
+      "EXP": "9504"
+    },
+    {
+      "sertal": "151",
+      "partnerID": "2104",
+      "lv": "31",
+      "EXP": "9564"
+    },
+    {
+      "sertal": "152",
+      "partnerID": "2104",
+      "lv": "32",
+      "EXP": "9624"
+    },
+    {
+      "sertal": "153",
+      "partnerID": "2104",
+      "lv": "33",
+      "EXP": "9684"
+    },
+    {
+      "sertal": "154",
+      "partnerID": "2104",
+      "lv": "34",
+      "EXP": "9744"
+    },
+    {
+      "sertal": "155",
+      "partnerID": "2104",
+      "lv": "35",
+      "EXP": "9804"
+    },
+    {
+      "sertal": "156",
+      "partnerID": "2104",
+      "lv": "36",
+      "EXP": "9864"
+    },
+    {
+      "sertal": "157",
+      "partnerID": "2104",
+      "lv": "37",
+      "EXP": "9924"
+    },
+    {
+      "sertal": "158",
+      "partnerID": "2104",
+      "lv": "38",
+      "EXP": "9984"
+    },
+    {
+      "sertal": "159",
+      "partnerID": "2104",
+      "lv": "39",
+      "EXP": "10044"
+    },
+    {
+      "sertal": "160",
+      "partnerID": "2104",
+      "lv": "40",
+      "EXP": "10104"
+    },
+    {
+      "sertal": "161",
+      "partnerID": "2104",
+      "lv": "41",
+      "EXP": "10164"
+    },
+    {
+      "sertal": "162",
+      "partnerID": "2104",
+      "lv": "42",
+      "EXP": "10224"
+    },
+    {
+      "sertal": "163",
+      "partnerID": "2104",
+      "lv": "43",
+      "EXP": "10284"
+    },
+    {
+      "sertal": "164",
+      "partnerID": "2104",
+      "lv": "44",
+      "EXP": "10344"
+    },
+    {
+      "sertal": "165",
+      "partnerID": "2104",
+      "lv": "45",
+      "EXP": "10404"
+    },
+    {
+      "sertal": "166",
+      "partnerID": "2104",
+      "lv": "46",
+      "EXP": "10464"
+    },
+    {
+      "sertal": "167",
+      "partnerID": "2104",
+      "lv": "47",
+      "EXP": "10524"
+    },
+    {
+      "sertal": "168",
+      "partnerID": "2104",
+      "lv": "48",
+      "EXP": "10584"
+    },
+    {
+      "sertal": "169",
+      "partnerID": "2104",
+      "lv": "49",
+      "EXP": "10644"
+    },
+    {
+      "sertal": "170",
+      "partnerID": "2104",
+      "lv": "50",
+      "EXP": "10704"
+    },
+    {
+      "sertal": "171",
+      "partnerID": "2104",
+      "lv": "51",
+      "EXP": "10764"
+    },
+    {
+      "sertal": "172",
+      "partnerID": "2104",
+      "lv": "52",
+      "EXP": "10824"
+    },
+    {
+      "sertal": "173",
+      "partnerID": "2104",
+      "lv": "53",
+      "EXP": "10884"
+    },
+    {
+      "sertal": "174",
+      "partnerID": "2104",
+      "lv": "54",
+      "EXP": "10944"
+    },
+    {
+      "sertal": "175",
+      "partnerID": "2104",
+      "lv": "55",
+      "EXP": "11004"
+    },
+    {
+      "sertal": "176",
+      "partnerID": "2104",
+      "lv": "56",
+      "EXP": "11064"
+    },
+    {
+      "sertal": "177",
+      "partnerID": "2104",
+      "lv": "57",
+      "EXP": "11124"
+    },
+    {
+      "sertal": "178",
+      "partnerID": "2104",
+      "lv": "58",
+      "EXP": "11184"
+    },
+    {
+      "sertal": "179",
+      "partnerID": "2104",
+      "lv": "59",
+      "EXP": "11244"
+    },
+    {
+      "sertal": "180",
+      "partnerID": "2104",
+      "lv": "60",
+      "EXP": "0"
+    },
+    {
+      "sertal": "181",
+      "partnerID": "2105",
+      "lv": "1",
+      "EXP": "12724"
+    },
+    {
+      "sertal": "182",
+      "partnerID": "2105",
+      "lv": "2",
+      "EXP": "12795"
+    },
+    {
+      "sertal": "183",
+      "partnerID": "2105",
+      "lv": "3",
+      "EXP": "12865"
+    },
+    {
+      "sertal": "184",
+      "partnerID": "2105",
+      "lv": "4",
+      "EXP": "12936"
+    },
+    {
+      "sertal": "185",
+      "partnerID": "2105",
+      "lv": "5",
+      "EXP": "13006"
+    },
+    {
+      "sertal": "186",
+      "partnerID": "2105",
+      "lv": "6",
+      "EXP": "13076"
+    },
+    {
+      "sertal": "187",
+      "partnerID": "2105",
+      "lv": "7",
+      "EXP": "13147"
+    },
+    {
+      "sertal": "188",
+      "partnerID": "2105",
+      "lv": "8",
+      "EXP": "13217"
+    },
+    {
+      "sertal": "189",
+      "partnerID": "2105",
+      "lv": "9",
+      "EXP": "13288"
+    },
+    {
+      "sertal": "190",
+      "partnerID": "2105",
+      "lv": "10",
+      "EXP": "13358"
+    },
+    {
+      "sertal": "191",
+      "partnerID": "2105",
+      "lv": "11",
+      "EXP": "13428"
+    },
+    {
+      "sertal": "192",
+      "partnerID": "2105",
+      "lv": "12",
+      "EXP": "13499"
+    },
+    {
+      "sertal": "193",
+      "partnerID": "2105",
+      "lv": "13",
+      "EXP": "13569"
+    },
+    {
+      "sertal": "194",
+      "partnerID": "2105",
+      "lv": "14",
+      "EXP": "13640"
+    },
+    {
+      "sertal": "195",
+      "partnerID": "2105",
+      "lv": "15",
+      "EXP": "13710"
+    },
+    {
+      "sertal": "196",
+      "partnerID": "2105",
+      "lv": "16",
+      "EXP": "13780"
+    },
+    {
+      "sertal": "197",
+      "partnerID": "2105",
+      "lv": "17",
+      "EXP": "13851"
+    },
+    {
+      "sertal": "198",
+      "partnerID": "2105",
+      "lv": "18",
+      "EXP": "13921"
+    },
+    {
+      "sertal": "199",
+      "partnerID": "2105",
+      "lv": "19",
+      "EXP": "13992"
+    },
+    {
+      "sertal": "200",
+      "partnerID": "2105",
+      "lv": "20",
+      "EXP": "14062"
+    },
+    {
+      "sertal": "201",
+      "partnerID": "2105",
+      "lv": "21",
+      "EXP": "14132"
+    },
+    {
+      "sertal": "202",
+      "partnerID": "2105",
+      "lv": "22",
+      "EXP": "14203"
+    },
+    {
+      "sertal": "203",
+      "partnerID": "2105",
+      "lv": "23",
+      "EXP": "14273"
+    },
+    {
+      "sertal": "204",
+      "partnerID": "2105",
+      "lv": "24",
+      "EXP": "14344"
+    },
+    {
+      "sertal": "205",
+      "partnerID": "2105",
+      "lv": "25",
+      "EXP": "14414"
+    },
+    {
+      "sertal": "206",
+      "partnerID": "2105",
+      "lv": "26",
+      "EXP": "14484"
+    },
+    {
+      "sertal": "207",
+      "partnerID": "2105",
+      "lv": "27",
+      "EXP": "14555"
+    },
+    {
+      "sertal": "208",
+      "partnerID": "2105",
+      "lv": "28",
+      "EXP": "14625"
+    },
+    {
+      "sertal": "209",
+      "partnerID": "2105",
+      "lv": "29",
+      "EXP": "14696"
+    },
+    {
+      "sertal": "210",
+      "partnerID": "2105",
+      "lv": "30",
+      "EXP": "14766"
+    },
+    {
+      "sertal": "211",
+      "partnerID": "2105",
+      "lv": "31",
+      "EXP": "14845"
+    },
+    {
+      "sertal": "212",
+      "partnerID": "2105",
+      "lv": "32",
+      "EXP": "14924"
+    },
+    {
+      "sertal": "213",
+      "partnerID": "2105",
+      "lv": "33",
+      "EXP": "15004"
+    },
+    {
+      "sertal": "214",
+      "partnerID": "2105",
+      "lv": "34",
+      "EXP": "15083"
+    },
+    {
+      "sertal": "215",
+      "partnerID": "2105",
+      "lv": "35",
+      "EXP": "15162"
+    },
+    {
+      "sertal": "216",
+      "partnerID": "2105",
+      "lv": "36",
+      "EXP": "15241"
+    },
+    {
+      "sertal": "217",
+      "partnerID": "2105",
+      "lv": "37",
+      "EXP": "15320"
+    },
+    {
+      "sertal": "218",
+      "partnerID": "2105",
+      "lv": "38",
+      "EXP": "15400"
+    },
+    {
+      "sertal": "219",
+      "partnerID": "2105",
+      "lv": "39",
+      "EXP": "15479"
+    },
+    {
+      "sertal": "220",
+      "partnerID": "2105",
+      "lv": "40",
+      "EXP": "15558"
+    },
+    {
+      "sertal": "221",
+      "partnerID": "2105",
+      "lv": "41",
+      "EXP": "15637"
+    },
+    {
+      "sertal": "222",
+      "partnerID": "2105",
+      "lv": "42",
+      "EXP": "15716"
+    },
+    {
+      "sertal": "223",
+      "partnerID": "2105",
+      "lv": "43",
+      "EXP": "15796"
+    },
+    {
+      "sertal": "224",
+      "partnerID": "2105",
+      "lv": "44",
+      "EXP": "15875"
+    },
+    {
+      "sertal": "225",
+      "partnerID": "2105",
+      "lv": "45",
+      "EXP": "15954"
+    },
+    {
+      "sertal": "226",
+      "partnerID": "2105",
+      "lv": "46",
+      "EXP": "16033"
+    },
+    {
+      "sertal": "227",
+      "partnerID": "2105",
+      "lv": "47",
+      "EXP": "16112"
+    },
+    {
+      "sertal": "228",
+      "partnerID": "2105",
+      "lv": "48",
+      "EXP": "16192"
+    },
+    {
+      "sertal": "229",
+      "partnerID": "2105",
+      "lv": "49",
+      "EXP": "16271"
+    },
+    {
+      "sertal": "230",
+      "partnerID": "2105",
+      "lv": "50",
+      "EXP": "16350"
+    },
+    {
+      "sertal": "231",
+      "partnerID": "2105",
+      "lv": "51",
+      "EXP": "16429"
+    },
+    {
+      "sertal": "232",
+      "partnerID": "2105",
+      "lv": "52",
+      "EXP": "16508"
+    },
+    {
+      "sertal": "233",
+      "partnerID": "2105",
+      "lv": "53",
+      "EXP": "16588"
+    },
+    {
+      "sertal": "234",
+      "partnerID": "2105",
+      "lv": "54",
+      "EXP": "16667"
+    },
+    {
+      "sertal": "235",
+      "partnerID": "2105",
+      "lv": "55",
+      "EXP": "16746"
+    },
+    {
+      "sertal": "236",
+      "partnerID": "2105",
+      "lv": "56",
+      "EXP": "16825"
+    },
+    {
+      "sertal": "237",
+      "partnerID": "2105",
+      "lv": "57",
+      "EXP": "16904"
+    },
+    {
+      "sertal": "238",
+      "partnerID": "2105",
+      "lv": "58",
+      "EXP": "16984"
+    },
+    {
+      "sertal": "239",
+      "partnerID": "2105",
+      "lv": "59",
+      "EXP": "17063"
+    },
+    {
+      "sertal": "240",
+      "partnerID": "2105",
+      "lv": "60",
+      "EXP": "17142"
+    },
+    {
+      "sertal": "241",
+      "partnerID": "2105",
+      "lv": "61",
+      "EXP": "17230"
+    },
+    {
+      "sertal": "242",
+      "partnerID": "2105",
+      "lv": "62",
+      "EXP": "17318"
+    },
+    {
+      "sertal": "243",
+      "partnerID": "2105",
+      "lv": "63",
+      "EXP": "17406"
+    },
+    {
+      "sertal": "244",
+      "partnerID": "2105",
+      "lv": "64",
+      "EXP": "17494"
+    },
+    {
+      "sertal": "245",
+      "partnerID": "2105",
+      "lv": "65",
+      "EXP": "17582"
+    },
+    {
+      "sertal": "246",
+      "partnerID": "2105",
+      "lv": "66",
+      "EXP": "17670"
+    },
+    {
+      "sertal": "247",
+      "partnerID": "2105",
+      "lv": "67",
+      "EXP": "17758"
+    },
+    {
+      "sertal": "248",
+      "partnerID": "2105",
+      "lv": "68",
+      "EXP": "17846"
+    },
+    {
+      "sertal": "249",
+      "partnerID": "2105",
+      "lv": "69",
+      "EXP": "17934"
+    },
+    {
+      "sertal": "250",
+      "partnerID": "2105",
+      "lv": "70",
+      "EXP": "0"
+    },
+    {
+      "sertal": "251",
+      "partnerID": "2106",
+      "lv": "1",
+      "EXP": "20494"
+    },
+    {
+      "sertal": "252",
+      "partnerID": "2106",
+      "lv": "2",
+      "EXP": "20690"
+    },
+    {
+      "sertal": "253",
+      "partnerID": "2106",
+      "lv": "3",
+      "EXP": "20886"
+    },
+    {
+      "sertal": "254",
+      "partnerID": "2106",
+      "lv": "4",
+      "EXP": "21082"
+    },
+    {
+      "sertal": "255",
+      "partnerID": "2106",
+      "lv": "5",
+      "EXP": "21278"
+    },
+    {
+      "sertal": "256",
+      "partnerID": "2106",
+      "lv": "6",
+      "EXP": "21474"
+    },
+    {
+      "sertal": "257",
+      "partnerID": "2106",
+      "lv": "7",
+      "EXP": "21670"
+    },
+    {
+      "sertal": "258",
+      "partnerID": "2106",
+      "lv": "8",
+      "EXP": "21866"
+    },
+    {
+      "sertal": "259",
+      "partnerID": "2106",
+      "lv": "9",
+      "EXP": "22062"
+    },
+    {
+      "sertal": "260",
+      "partnerID": "2106",
+      "lv": "10",
+      "EXP": "22258"
+    },
+    {
+      "sertal": "261",
+      "partnerID": "2106",
+      "lv": "11",
+      "EXP": "22454"
+    },
+    {
+      "sertal": "262",
+      "partnerID": "2106",
+      "lv": "12",
+      "EXP": "22650"
+    },
+    {
+      "sertal": "263",
+      "partnerID": "2106",
+      "lv": "13",
+      "EXP": "22846"
+    },
+    {
+      "sertal": "264",
+      "partnerID": "2106",
+      "lv": "14",
+      "EXP": "23042"
+    },
+    {
+      "sertal": "265",
+      "partnerID": "2106",
+      "lv": "15",
+      "EXP": "23238"
+    },
+    {
+      "sertal": "266",
+      "partnerID": "2106",
+      "lv": "16",
+      "EXP": "23434"
+    },
+    {
+      "sertal": "267",
+      "partnerID": "2106",
+      "lv": "17",
+      "EXP": "23630"
+    },
+    {
+      "sertal": "268",
+      "partnerID": "2106",
+      "lv": "18",
+      "EXP": "23826"
+    },
+    {
+      "sertal": "269",
+      "partnerID": "2106",
+      "lv": "19",
+      "EXP": "24022"
+    },
+    {
+      "sertal": "270",
+      "partnerID": "2106",
+      "lv": "20",
+      "EXP": "24218"
+    },
+    {
+      "sertal": "271",
+      "partnerID": "2106",
+      "lv": "21",
+      "EXP": "24414"
+    },
+    {
+      "sertal": "272",
+      "partnerID": "2106",
+      "lv": "22",
+      "EXP": "24610"
+    },
+    {
+      "sertal": "273",
+      "partnerID": "2106",
+      "lv": "23",
+      "EXP": "24806"
+    },
+    {
+      "sertal": "274",
+      "partnerID": "2106",
+      "lv": "24",
+      "EXP": "25002"
+    },
+    {
+      "sertal": "275",
+      "partnerID": "2106",
+      "lv": "25",
+      "EXP": "25198"
+    },
+    {
+      "sertal": "276",
+      "partnerID": "2106",
+      "lv": "26",
+      "EXP": "25394"
+    },
+    {
+      "sertal": "277",
+      "partnerID": "2106",
+      "lv": "27",
+      "EXP": "25590"
+    },
+    {
+      "sertal": "278",
+      "partnerID": "2106",
+      "lv": "28",
+      "EXP": "25786"
+    },
+    {
+      "sertal": "279",
+      "partnerID": "2106",
+      "lv": "29",
+      "EXP": "25982"
+    },
+    {
+      "sertal": "280",
+      "partnerID": "2106",
+      "lv": "30",
+      "EXP": "26178"
+    },
+    {
+      "sertal": "281",
+      "partnerID": "2106",
+      "lv": "31",
+      "EXP": "26374"
+    },
+    {
+      "sertal": "282",
+      "partnerID": "2106",
+      "lv": "32",
+      "EXP": "26570"
+    },
+    {
+      "sertal": "283",
+      "partnerID": "2106",
+      "lv": "33",
+      "EXP": "26766"
+    },
+    {
+      "sertal": "284",
+      "partnerID": "2106",
+      "lv": "34",
+      "EXP": "26962"
+    },
+    {
+      "sertal": "285",
+      "partnerID": "2106",
+      "lv": "35",
+      "EXP": "27158"
+    },
+    {
+      "sertal": "286",
+      "partnerID": "2106",
+      "lv": "36",
+      "EXP": "27354"
+    },
+    {
+      "sertal": "287",
+      "partnerID": "2106",
+      "lv": "37",
+      "EXP": "27550"
+    },
+    {
+      "sertal": "288",
+      "partnerID": "2106",
+      "lv": "38",
+      "EXP": "27746"
+    },
+    {
+      "sertal": "289",
+      "partnerID": "2106",
+      "lv": "39",
+      "EXP": "27942"
+    },
+    {
+      "sertal": "290",
+      "partnerID": "2106",
+      "lv": "40",
+      "EXP": "28138"
+    },
+    {
+      "sertal": "291",
+      "partnerID": "2106",
+      "lv": "41",
+      "EXP": "28334"
+    },
+    {
+      "sertal": "292",
+      "partnerID": "2106",
+      "lv": "42",
+      "EXP": "28530"
+    },
+    {
+      "sertal": "293",
+      "partnerID": "2106",
+      "lv": "43",
+      "EXP": "28726"
+    },
+    {
+      "sertal": "294",
+      "partnerID": "2106",
+      "lv": "44",
+      "EXP": "28922"
+    },
+    {
+      "sertal": "295",
+      "partnerID": "2106",
+      "lv": "45",
+      "EXP": "29118"
+    },
+    {
+      "sertal": "296",
+      "partnerID": "2106",
+      "lv": "46",
+      "EXP": "29314"
+    },
+    {
+      "sertal": "297",
+      "partnerID": "2106",
+      "lv": "47",
+      "EXP": "29510"
+    },
+    {
+      "sertal": "298",
+      "partnerID": "2106",
+      "lv": "48",
+      "EXP": "29706"
+    },
+    {
+      "sertal": "299",
+      "partnerID": "2106",
+      "lv": "49",
+      "EXP": "29902"
+    },
+    {
+      "sertal": "300",
+      "partnerID": "2106",
+      "lv": "50",
+      "EXP": "30098"
+    },
+    {
+      "sertal": "301",
+      "partnerID": "2106",
+      "lv": "51",
+      "EXP": "30294"
+    },
+    {
+      "sertal": "302",
+      "partnerID": "2106",
+      "lv": "52",
+      "EXP": "30490"
+    },
+    {
+      "sertal": "303",
+      "partnerID": "2106",
+      "lv": "53",
+      "EXP": "30686"
+    },
+    {
+      "sertal": "304",
+      "partnerID": "2106",
+      "lv": "54",
+      "EXP": "30882"
+    },
+    {
+      "sertal": "305",
+      "partnerID": "2106",
+      "lv": "55",
+      "EXP": "31078"
+    },
+    {
+      "sertal": "306",
+      "partnerID": "2106",
+      "lv": "56",
+      "EXP": "31274"
+    },
+    {
+      "sertal": "307",
+      "partnerID": "2106",
+      "lv": "57",
+      "EXP": "31470"
+    },
+    {
+      "sertal": "308",
+      "partnerID": "2106",
+      "lv": "58",
+      "EXP": "31666"
+    },
+    {
+      "sertal": "309",
+      "partnerID": "2106",
+      "lv": "59",
+      "EXP": "31862"
+    },
+    {
+      "sertal": "310",
+      "partnerID": "2106",
+      "lv": "60",
+      "EXP": "32058"
+    },
+    {
+      "sertal": "311",
+      "partnerID": "2106",
+      "lv": "61",
+      "EXP": "32254"
+    },
+    {
+      "sertal": "312",
+      "partnerID": "2106",
+      "lv": "62",
+      "EXP": "32450"
+    },
+    {
+      "sertal": "313",
+      "partnerID": "2106",
+      "lv": "63",
+      "EXP": "32646"
+    },
+    {
+      "sertal": "314",
+      "partnerID": "2106",
+      "lv": "64",
+      "EXP": "32842"
+    },
+    {
+      "sertal": "315",
+      "partnerID": "2106",
+      "lv": "65",
+      "EXP": "33038"
+    },
+    {
+      "sertal": "316",
+      "partnerID": "2106",
+      "lv": "66",
+      "EXP": "33234"
+    },
+    {
+      "sertal": "317",
+      "partnerID": "2106",
+      "lv": "67",
+      "EXP": "33430"
+    },
+    {
+      "sertal": "318",
+      "partnerID": "2106",
+      "lv": "68",
+      "EXP": "33626"
+    },
+    {
+      "sertal": "319",
+      "partnerID": "2106",
+      "lv": "69",
+      "EXP": "33822"
+    },
+    {
+      "sertal": "320",
+      "partnerID": "2106",
+      "lv": "70",
+      "EXP": "34018"
+    },
+    {
+      "sertal": "321",
+      "partnerID": "2106",
+      "lv": "71",
+      "EXP": "34214"
+    },
+    {
+      "sertal": "322",
+      "partnerID": "2106",
+      "lv": "72",
+      "EXP": "34410"
+    },
+    {
+      "sertal": "323",
+      "partnerID": "2106",
+      "lv": "73",
+      "EXP": "34606"
+    },
+    {
+      "sertal": "324",
+      "partnerID": "2106",
+      "lv": "74",
+      "EXP": "34802"
+    },
+    {
+      "sertal": "325",
+      "partnerID": "2106",
+      "lv": "75",
+      "EXP": "34998"
+    },
+    {
+      "sertal": "326",
+      "partnerID": "2106",
+      "lv": "76",
+      "EXP": "35194"
+    },
+    {
+      "sertal": "327",
+      "partnerID": "2106",
+      "lv": "77",
+      "EXP": "35390"
+    },
+    {
+      "sertal": "328",
+      "partnerID": "2106",
+      "lv": "78",
+      "EXP": "35586"
+    },
+    {
+      "sertal": "329",
+      "partnerID": "2106",
+      "lv": "79",
+      "EXP": "35782"
+    },
+    {
+      "sertal": "330",
+      "partnerID": "2106",
+      "lv": "80",
+      "EXP": "0"
+    }
+  ]
+}

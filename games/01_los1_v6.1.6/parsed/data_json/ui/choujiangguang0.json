@@ -1,0 +1,34 @@
+{
+  "frames": {
+    "light002.png": {
+      "width": 500,
+      "height": 500,
+      "originalWidth": 500,
+      "originalHeight": 500,
+      "x": 0,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "light001.png": {
+      "width": 500,
+      "height": 500,
+      "originalWidth": 500,
+      "originalHeight": 500,
+      "x": 500,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    }
+  },
+  "metadata": {
+    "format": 0,
+    "textureFileName": "choujiangguang0.png",
+    "realTextureFileName": "choujiangguang0.png",
+    "size": "{1024,1024}"
+  },
+  "texture": {
+    "width": 1024,
+    "height": 1024
+  }
+}

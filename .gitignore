@@ -1,0 +1,18 @@
+# Never commit raw mobile binaries or machine-local caches
+*.apk
+*.xapk
+*.obb
+*.aab
+*.so
+*.dex
+*.jks
+*.keystore
+*.pem
+*.key
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
+.studio/

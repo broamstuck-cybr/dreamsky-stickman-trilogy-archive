@@ -1,0 +1,625 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity674258192",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg",
+        "position": [
+          82.0,
+          204.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          164.0,
+          410.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroFeatures/BG_3.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Name ",
+        "position": [
+          85.0,
+          375.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          46.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "盖伦 "
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Hero_b",
+        "position": [
+          78.0,
+          203.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          152.0,
+          196.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroFeatures/role_roleBanner.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Hero",
+        "position": [
+          81.0,
+          207.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          164.0,
+          325.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroFeatures/juese1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Node_Star_Hui",
+        "position": [
+          9.0,
+          415.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          0.0,
+          0.0
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_hui_1",
+            "position": [
+              8.0,
+              -95.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_hui_2",
+            "position": [
+              8.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_hui_3",
+            "position": [
+              8.0,
+              -141.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_hui_4",
+            "position": [
+              8.0,
+              -165.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_hui_5",
+            "position": [
+              8.0,
+              -188.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_hui_6",
+            "position": [
+              8.0,
+              -212.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_1.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Node_Star_Cai",
+        "position": [
+          9.0,
+          415.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          6.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": " "
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_cai_1",
+            "position": [
+              11.0,
+              -81.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_cai_2",
+            "position": [
+              11.0,
+              -104.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_cai_3",
+            "position": [
+              11.0,
+              -127.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_cai_4",
+            "position": [
+              11.0,
+              -151.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_cai_5",
+            "position": [
+              11.0,
+              -174.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Star_cai_6",
+            "position": [
+              11.0,
+              -198.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "HeroFeatures/xing_2.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Gem",
+        "position": [
+          74.0,
+          80.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          45.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "1000"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Gem",
+        "position": [
+          57.0,
+          80.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          25.0,
+          25.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_icon_diamond_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_Buy",
+        "position": [
+          85.0,
+          45.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          103.0,
+          37.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "Button_3",
+        "position": [
+          85.0,
+          219.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          120.0,
+          120.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroFeatures/JINYONG.png"
+          },
+          {
+            "field": 2,
+            "path": "HeroFeatures/JINYONG.png"
+          },
+          {
+            "field": 3,
+            "path": "HeroFeatures/JINYONG.png"
+          }
+        ]
+      }
+    ]
+  }
+}

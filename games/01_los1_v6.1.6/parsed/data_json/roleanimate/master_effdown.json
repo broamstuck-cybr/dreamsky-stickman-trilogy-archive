@@ -1,0 +1,18 @@
+{
+  "frames": {
+    "master_effdown/0000": {
+      "frame": "{{2,2},{50,12}}",
+      "offset": "{0,-36}",
+      "rotated": true,
+      "sourceColorRect": "{{100,155},{50,12}}",
+      "sourceSize": "{250,250}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "master_effdown.png",
+    "size": "{16,64}",
+    "smartupdate": "$TexturePacker:SmartUpdate:4b0f14c7c16856ab9a925f84dce40ae6:1/1$",
+    "textureFileName": "master_effdown.png"
+  }
+}

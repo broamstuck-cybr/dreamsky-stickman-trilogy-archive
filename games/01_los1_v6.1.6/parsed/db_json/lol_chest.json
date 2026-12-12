@@ -1,0 +1,150 @@
+{
+  "table": "chest",
+  "row_count": 12,
+  "rows": [
+    {
+      "serial": 1,
+      "id": "宝箱id",
+      "name": "名字",
+      "icon": "图标",
+      "des": "描述",
+      "type": "货币类型",
+      "oneprice": "一次价格",
+      "tenprice": "十次价格",
+      "probability": "概率(依次为品质1234的概率)",
+      "star": "装备星级"
+    },
+    {
+      "serial": 2,
+      "id": "id",
+      "name": "name",
+      "icon": "icon",
+      "des": "des",
+      "type": "type",
+      "oneprice": "oneprice",
+      "tenprice": "tenprice",
+      "probability": "probability",
+      "star": "star"
+    },
+    {
+      "serial": 3,
+      "id": "1",
+      "name": "普通一星宝箱",
+      "icon": "box1.png",
+      "des": "高概率获得一星白色,绿色装备，小概率获得一星蓝色装备，微概率获得一星紫色装备",
+      "type": "1",
+      "oneprice": "4500",
+      "tenprice": "30000",
+      "probability": "49.25;40;10;0.5;0.25",
+      "star": "1"
+    },
+    {
+      "serial": 4,
+      "id": "2",
+      "name": "高级一星宝箱",
+      "icon": "box1_1.png",
+      "des": "高概率获得一星蓝色紫色装备，十连抽必得一星紫色装备",
+      "type": "2",
+      "oneprice": "15",
+      "tenprice": "100",
+      "probability": "37.5;30;20;10;2.5",
+      "star": "1"
+    },
+    {
+      "serial": 5,
+      "id": "3",
+      "name": "普通二星宝箱",
+      "icon": "box2.png",
+      "des": "高概率获得二星白色,绿色装备，小概率获得二星蓝色装备，微概率获得二星紫色装备",
+      "type": "1",
+      "oneprice": "9000",
+      "tenprice": "60000",
+      "probability": "49.25;40;10;0.5;0.25",
+      "star": "2"
+    },
+    {
+      "serial": 6,
+      "id": "4",
+      "name": "高级二星宝箱",
+      "icon": "box2_2.png",
+      "des": "高概率获得二星蓝色紫色装备，十连抽必得二星紫色装备",
+      "type": "2",
+      "oneprice": "30",
+      "tenprice": "200",
+      "probability": "37.5;30;20;10;2.5",
+      "star": "2"
+    },
+    {
+      "serial": 7,
+      "id": "5",
+      "name": "普通三星星宝箱",
+      "icon": "box3.png",
+      "des": "高概率获得三星白色,绿色装备，小概率获得三星蓝色装备，微概率获得三星紫色装备",
+      "type": "1",
+      "oneprice": "15000",
+      "tenprice": "112500",
+      "probability": "49.25;40;10;0.5;0.25",
+      "star": "3"
+    },
+    {
+      "serial": 8,
+      "id": "6",
+      "name": "高级三星宝箱",
+      "icon": "box3_3.png",
+      "des": "高概率获得三星蓝色紫色装备，十连抽必得三星紫色装备",
+      "type": "2",
+      "oneprice": "40",
+      "tenprice": "300",
+      "probability": "37.5;30;20;10;2.5",
+      "star": "3"
+    },
+    {
+      "serial": 9,
+      "id": "7",
+      "name": "普通四星宝箱",
+      "icon": "box4.png",
+      "des": "高概率获得四星白色,绿色装备，小概率获得四星蓝色装备，微概率获得四星紫色装备",
+      "type": "1",
+      "oneprice": "22500",
+      "tenprice": "180000",
+      "probability": "49.25;40;10;0.5;0.25",
+      "star": "4"
+    },
+    {
+      "serial": 10,
+      "id": "8",
+      "name": "高级四星宝箱",
+      "icon": "box4_4.png",
+      "des": "高概率获得四星蓝色紫色装备，十连抽必得四星紫色装备",
+      "type": "2",
+      "oneprice": "50",
+      "tenprice": "400",
+      "probability": "37.5;30;20;10;2.5",
+      "star": "4"
+    },
+    {
+      "serial": 11,
+      "id": "9",
+      "name": "普通五星宝箱",
+      "icon": "box5.png",
+      "des": "高概率获得五星白色,绿色装备，小概率获得五星蓝色装备，微概率获得五星紫色装备",
+      "type": "1",
+      "oneprice": "27000",
+      "tenprice": "225000",
+      "probability": "49.5;40;10;0.5",
+      "star": "5"
+    },
+    {
+      "serial": 12,
+      "id": "10",
+      "name": "高级五星宝箱",
+      "icon": "box5_5.png",
+      "des": "高概率获得五星蓝色紫色装备，十连抽必得五星紫色装备",
+      "type": "2",
+      "oneprice": "60",
+      "tenprice": "500",
+      "probability": "40;30;20;10",
+      "star": "5"
+    }
+  ]
+}

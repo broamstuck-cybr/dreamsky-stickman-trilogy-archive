@@ -1,0 +1,125 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity993571270",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "LAY_DiBanSize",
+        "position": [
+          -3.0,
+          10.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          960.0,
+          640.0
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Light",
+        "position": [
+          481.0,
+          331.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          250.0,
+          250.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/guang.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_wizard",
+        "position": [
+          481.0,
+          331.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          150.0,
+          280.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/em2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_unlock",
+        "position": [
+          479.0,
+          234.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          138.0,
+          33.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/unlock.png"
+          }
+        ]
+      }
+    ]
+  }
+}

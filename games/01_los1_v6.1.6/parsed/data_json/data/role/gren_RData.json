@@ -1,0 +1,910 @@
+{
+  "T": {
+    "animate": [
+      {
+        "framename": "gren_R_role/0000",
+        "framename_up": "gren_R_effup/0000",
+        "framename_down": "gren_R_effdown/0000",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0001",
+        "framename_up": "gren_R_effup/0001",
+        "framename_down": "gren_R_effdown/0001",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0002",
+        "framename_up": "gren_R_effup/0002",
+        "framename_down": "gren_R_effdown/0002",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-68.84999999999997",
+          "y": "-245",
+          "width": "137.9",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0003",
+        "framename_up": "gren_R_effup/0003",
+        "framename_down": "gren_R_effdown/0003",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-68.84999999999997",
+          "y": "-245",
+          "width": "137.9",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0004",
+        "framename_up": "gren_R_effup/0004",
+        "framename_down": "gren_R_effdown/0004",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-68.84999999999997",
+          "y": "-245",
+          "width": "137.9",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0005",
+        "framename_up": "gren_R_effup/0005",
+        "framename_down": "gren_R_effdown/0005",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-68.84999999999997",
+          "y": "-245",
+          "width": "137.9",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0006",
+        "framename_up": "gren_R_effup/0006",
+        "framename_down": "gren_R_effdown/0006",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-68.84999999999997",
+          "y": "-245",
+          "width": "137.9",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0007",
+        "framename_up": "gren_R_effup/0007",
+        "framename_down": "gren_R_effdown/0007",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0008",
+        "framename_up": "gren_R_effup/0008",
+        "framename_down": "gren_R_effdown/0008",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0009",
+        "framename_up": "gren_R_effup/0009",
+        "framename_down": "gren_R_effdown/0009",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0010",
+        "framename_up": "gren_R_effup/0010",
+        "framename_down": "gren_R_effdown/0010",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0011",
+        "framename_up": "gren_R_effup/0011",
+        "framename_down": "gren_R_effdown/0011",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0012",
+        "framename_up": "gren_R_effup/0012",
+        "framename_down": "gren_R_effdown/0012",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0013",
+        "framename_up": "gren_R_effup/0013",
+        "framename_down": "gren_R_effdown/0013",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0014",
+        "framename_up": "gren_R_effup/0014",
+        "framename_down": "gren_R_effdown/0014",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0015",
+        "framename_up": "gren_R_effup/0015",
+        "framename_down": "gren_R_effdown/0015",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0016",
+        "framename_up": "gren_R_effup/0016",
+        "framename_down": "gren_R_effdown/0016",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0017",
+        "framename_up": "gren_R_effup/0017",
+        "framename_down": "gren_R_effdown/0017",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0018",
+        "framename_up": "gren_R_effup/0018",
+        "framename_down": "gren_R_effdown/0018",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0019",
+        "framename_up": "gren_R_effup/0019",
+        "framename_down": "gren_R_effdown/0019",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0020",
+        "framename_up": "gren_R_effup/0020",
+        "framename_down": "gren_R_effdown/0020",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0021",
+        "framename_up": "gren_R_effup/0021",
+        "framename_down": "gren_R_effdown/0021",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0022",
+        "framename_up": "gren_R_effup/0022",
+        "framename_down": "gren_R_effdown/0022",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0023",
+        "framename_up": "gren_R_effup/0023",
+        "framename_down": "gren_R_effdown/0023",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0024",
+        "framename_up": "gren_R_effup/0024",
+        "framename_down": "gren_R_effdown/0024",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0025",
+        "framename_up": "gren_R_effup/0025",
+        "framename_down": "gren_R_effdown/0025",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0026",
+        "framename_up": "gren_R_effup/0026",
+        "framename_down": "gren_R_effdown/0026",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0027",
+        "framename_up": "gren_R_effup/0027",
+        "framename_down": "gren_R_effdown/0027",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0028",
+        "framename_up": "gren_R_effup/0028",
+        "framename_down": "gren_R_effdown/0028",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0029",
+        "framename_up": "gren_R_effup/0029",
+        "framename_down": "gren_R_effdown/0029",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0030",
+        "framename_up": "gren_R_effup/0030",
+        "framename_down": "gren_R_effdown/0030",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0031",
+        "framename_up": "gren_R_effup/0031",
+        "framename_down": "gren_R_effdown/0031",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0032",
+        "framename_up": "gren_R_effup/0032",
+        "framename_down": "gren_R_effdown/0032",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0033",
+        "framename_up": "gren_R_effup/0033",
+        "framename_down": "gren_R_effdown/0033",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0034",
+        "framename_up": "gren_R_effup/0034",
+        "framename_down": "gren_R_effdown/0034",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0035",
+        "framename_up": "gren_R_effup/0035",
+        "framename_down": "gren_R_effdown/0035",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "attackrect": {
+          "x": "-86.79999999999995",
+          "y": "-245",
+          "width": "173.8",
+          "height": "601.7"
+        },
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0036",
+        "framename_up": "gren_R_effup/0036",
+        "framename_down": "gren_R_effdown/0036",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0037",
+        "framename_up": "gren_R_effup/0037",
+        "framename_down": "gren_R_effdown/0037",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0038",
+        "framename_up": "gren_R_effup/0038",
+        "framename_down": "gren_R_effdown/0038",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0039",
+        "framename_up": "gren_R_effup/0039",
+        "framename_down": "gren_R_effdown/0039",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0040",
+        "framename_up": "gren_R_effup/0040",
+        "framename_down": "gren_R_effdown/0040",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0041",
+        "framename_up": "gren_R_effup/0041",
+        "framename_down": "gren_R_effdown/0041",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0042",
+        "framename_up": "gren_R_effup/0042",
+        "framename_down": "gren_R_effdown/0042",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0043",
+        "framename_up": "gren_R_effup/0043",
+        "framename_down": "gren_R_effdown/0043",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0044",
+        "framename_up": "gren_R_effup/0044",
+        "framename_down": "gren_R_effdown/0044",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0045",
+        "framename_up": "gren_R_effup/0045",
+        "framename_down": "gren_R_effdown/0045",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0046",
+        "framename_up": "gren_R_effup/0046",
+        "framename_down": "gren_R_effdown/0046",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0047",
+        "framename_up": "gren_R_effup/0047",
+        "framename_down": "gren_R_effdown/0047",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0048",
+        "framename_up": "gren_R_effup/0048",
+        "framename_down": "gren_R_effdown/0048",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      },
+      {
+        "framename": "gren_R_role/0049",
+        "framename_up": "gren_R_effup/0049",
+        "framename_down": "gren_R_effdown/0049",
+        "hit": "",
+        "sound": "",
+        "thrrow": "",
+        "beattackrect": {
+          "x": "-48.39999999999998",
+          "y": "-292",
+          "width": "97",
+          "height": "94"
+        }
+      }
+    ]
+  }
+}

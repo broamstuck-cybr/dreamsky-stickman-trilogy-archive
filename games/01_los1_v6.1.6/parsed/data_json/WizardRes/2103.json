@@ -1,0 +1,74 @@
+{
+  "frames": {
+    "lanlong cemian0001.png": {
+      "frame": "{{710,0},{128,108}}",
+      "offset": "{-18,-6}",
+      "rotated": false,
+      "sourceColorRect": "{{398,272},{128,108}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong cemian0002.png": {
+      "frame": "{{1096,0},{136,106}}",
+      "offset": "{-14,-7}",
+      "rotated": false,
+      "sourceColorRect": "{{398,274},{136,106}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong cemian0003.png": {
+      "frame": "{{290,0},{144,108}}",
+      "offset": "{-10,-6}",
+      "rotated": false,
+      "sourceColorRect": "{{398,272},{144,108}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong cemian0004.png": {
+      "frame": "{{0,0},{146,108}}",
+      "offset": "{-9,-3}",
+      "rotated": false,
+      "sourceColorRect": "{{398,269},{146,108}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong cemian0005.png": {
+      "frame": "{{434,0},{140,108}}",
+      "offset": "{-6,0}",
+      "rotated": false,
+      "sourceColorRect": "{{404,266},{140,108}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong cemian0006.png": {
+      "frame": "{{574,0},{136,108}}",
+      "offset": "{-4,3}",
+      "rotated": false,
+      "sourceColorRect": "{{408,263},{136,108}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong cemian0007.png": {
+      "frame": "{{956,0},{140,106}}",
+      "offset": "{-6,3}",
+      "rotated": false,
+      "sourceColorRect": "{{404,264},{140,106}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong cemian0008.png": {
+      "frame": "{{146,0},{144,108}}",
+      "offset": "{-9,2}",
+      "rotated": false,
+      "sourceColorRect": "{{399,264},{144,108}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong cemian0009.png": {
+      "frame": "{{838,0},{118,108}}",
+      "offset": "{-23,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{398,267},{118,108}}",
+      "sourceSize": "{960,640}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "2103.png",
+    "size": "{1232,108}",
+    "smartupdate": "$TexturePacker:SmartUpdate:4a44860123bd36ef1d6f7055f69cc68e:fb83d2d39fe1cff18e62fc4bd76c5c7e:6a8d8bcfa8011a243560a9e94c7f724d$",
+    "textureFileName": "2103.png"
+  }
+}

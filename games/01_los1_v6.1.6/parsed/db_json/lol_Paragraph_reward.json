@@ -1,0 +1,90 @@
+{
+  "table": "Paragraph_reward",
+  "row_count": 12,
+  "rows": [
+    {
+      "serial": "ID",
+      "start": "积分值最低",
+      "end": "积分段结束",
+      "reduceValue": "减少值",
+      "paragraphReward": "段位奖励"
+    },
+    {
+      "serial": "serial",
+      "start": "start",
+      "end": "end",
+      "reduceValue": "reduceValue",
+      "paragraphReward": "paragraphReward"
+    },
+    {
+      "serial": "1",
+      "start": "0",
+      "end": "499",
+      "reduceValue": "0",
+      "paragraphReward": "1,9013,50"
+    },
+    {
+      "serial": "2",
+      "start": "500",
+      "end": "999",
+      "reduceValue": "0",
+      "paragraphReward": "1,9013,100"
+    },
+    {
+      "serial": "3",
+      "start": "1000",
+      "end": "1999",
+      "reduceValue": "0",
+      "paragraphReward": "1,9013,150"
+    },
+    {
+      "serial": "4",
+      "start": "2000",
+      "end": "2999",
+      "reduceValue": "0",
+      "paragraphReward": "1,9013,200"
+    },
+    {
+      "serial": "5",
+      "start": "3000",
+      "end": "4499",
+      "reduceValue": "1000",
+      "paragraphReward": "2,1005A,1;1,2,250"
+    },
+    {
+      "serial": "6",
+      "start": "4500",
+      "end": "5999",
+      "reduceValue": "1000",
+      "paragraphReward": "1,9013,300"
+    },
+    {
+      "serial": "7",
+      "start": "6000",
+      "end": "7499",
+      "reduceValue": "1000",
+      "paragraphReward": "1,9013,350"
+    },
+    {
+      "serial": "8",
+      "start": "7500",
+      "end": "8999",
+      "reduceValue": "1000",
+      "paragraphReward": "1,9013,400"
+    },
+    {
+      "serial": "9",
+      "start": "9000",
+      "end": "10499",
+      "reduceValue": "1500",
+      "paragraphReward": "1,9013,450"
+    },
+    {
+      "serial": "10",
+      "start": "10500",
+      "end": "999999",
+      "reduceValue": "1500",
+      "paragraphReward": "1,9013,500"
+    }
+  ]
+}

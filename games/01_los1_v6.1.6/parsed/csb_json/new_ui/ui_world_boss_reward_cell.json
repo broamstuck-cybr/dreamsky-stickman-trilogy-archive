@@ -1,0 +1,403 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_GREEN",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          490.0,
+          99.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_pic_0004.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_rank",
+            "position": [
+              65.0,
+              48.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              27.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "1st"
+              },
+              {
+                "field": 4,
+                "value": "1st"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_box4",
+        "position": [
+          194.134,
+          -1.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          65.0,
+          65.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_item_bg_3.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_box3",
+        "position": [
+          107.134,
+          -1.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          65.0,
+          65.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_item_bg_3.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_box2",
+        "position": [
+          16.135,
+          -1.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          65.0,
+          65.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_item_bg_3.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_box",
+        "position": [
+          -72.865,
+          -1.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          65.0,
+          65.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_item_bg_3.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_RD1",
+        "position": [
+          -72.866,
+          -1.744
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.505
+        ],
+        "size": [
+          50.0,
+          50.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_RD4",
+        "position": [
+          194.134,
+          -1.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          50.0,
+          50.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_RD3",
+        "position": [
+          107.134,
+          -1.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          50.0,
+          50.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_RD2",
+        "position": [
+          16.13,
+          -1.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          50.0,
+          50.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_num4",
+        "position": [
+          194.135,
+          -23.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          59.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "1000000"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_num1",
+        "position": [
+          -73.866,
+          -23.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          59.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "1000000"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_num3",
+        "position": [
+          107.134,
+          -23.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          59.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "1000000"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_num2",
+        "position": [
+          16.135,
+          -23.743
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          59.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "1000000"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity159079233",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_Hui",
+        "position": [
+          479.0,
+          318.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          960.0,
+          640.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/Zong/huidi.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg",
+        "position": [
+          608.0,
+          340.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          548.0,
+          263.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/TanChu/2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_huizhang",
+        "position": [
+          246.0,
+          352.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          450.0,
+          350.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/HuiZhang/4.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Title_0",
+        "position": [
+          750.0,
+          470.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          194.0,
+          57.0
+        ],
+        "visible": true,
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/TanChu/3.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Title",
+        "position": [
+          557.0,
+          469.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          194.0,
+          57.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/TanChu/3.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Title",
+        "position": [
+          461.0,
+          471.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          183.0,
+          45.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Neirong",
+        "position": [
+          454.0,
+          406.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          92.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Kuang",
+        "position": [
+          610.0,
+          303.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          80.0,
+          75.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/TanChu/4.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_ZS",
+        "position": [
+          609.0,
+          305.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          74.0,
+          74.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/ZS.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_ZS",
+        "position": [
+          643.0,
+          284.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          92.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_1",
+        "position": [
+          617.0,
+          216.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          103.0,
+          37.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ]
+      }
+    ]
+  }
+}

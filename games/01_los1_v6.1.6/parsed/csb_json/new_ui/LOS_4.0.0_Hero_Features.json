@@ -1,0 +1,191 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity795270983",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg",
+        "position": [
+          484.0,
+          331.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          891.0,
+          482.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Title",
+        "position": [
+          486.0,
+          547.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          57.0,
+          29.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "英雄 "
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_Colse",
+        "position": [
+          913.0,
+          556.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroFeatures/bt_guan.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ListView",
+        "name": "ListView_1",
+        "position": [
+          50.0,
+          104.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          865.0,
+          420.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 17,
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Left",
+        "position": [
+          36.0,
+          313.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          45.0,
+          45.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroFeatures/you2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Right",
+        "position": [
+          928.0,
+          313.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          45.0,
+          45.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroFeatures/you2.png"
+          }
+        ]
+      }
+    ]
+  }
+}

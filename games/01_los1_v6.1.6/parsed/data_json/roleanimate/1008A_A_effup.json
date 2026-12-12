@@ -1,0 +1,141 @@
+{
+  "frames": {
+    "1008A_A_effup/0000": {
+      "aliases": [],
+      "spriteOffset": "{-238.5,158.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,107},{3,3}}",
+      "textureRotated": false
+    },
+    "1008A_A_effup/0001": {
+      "aliases": [],
+      "spriteOffset": "{-238.5,158.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,107},{3,3}}",
+      "textureRotated": false
+    },
+    "1008A_A_effup/0002": {
+      "aliases": [],
+      "spriteOffset": "{-84,-25}",
+      "spriteSize": "{104,66}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{104,66}}",
+      "textureRotated": true
+    },
+    "1008A_A_effup/0003": {
+      "aliases": [],
+      "spriteOffset": "{-84,-25}",
+      "spriteSize": "{104,66}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{104,66}}",
+      "textureRotated": true
+    },
+    "1008A_A_effup/0004": {
+      "aliases": [],
+      "spriteOffset": "{-66,-39}",
+      "spriteSize": "{76,42}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{203,71},{76,42}}",
+      "textureRotated": false
+    },
+    "1008A_A_effup/0005": {
+      "aliases": [],
+      "spriteOffset": "{-238.5,158.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,107},{3,3}}",
+      "textureRotated": false
+    },
+    "1008A_A_effup/0006": {
+      "aliases": [],
+      "spriteOffset": "{-238.5,158.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,107},{3,3}}",
+      "textureRotated": false
+    },
+    "1008A_A_effup/0007": {
+      "aliases": [],
+      "spriteOffset": "{-86,-20}",
+      "spriteSize": "{64,88}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{137,1},{64,88}}",
+      "textureRotated": false
+    },
+    "1008A_A_effup/0008": {
+      "aliases": [],
+      "spriteOffset": "{-86,-20}",
+      "spriteSize": "{64,88}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{137,1},{64,88}}",
+      "textureRotated": false
+    },
+    "1008A_A_effup/0009": {
+      "aliases": [],
+      "spriteOffset": "{-100,-35}",
+      "spriteSize": "{40,64}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{261,1},{40,64}}",
+      "textureRotated": false
+    },
+    "1008A_A_effup/0010": {
+      "aliases": [],
+      "spriteOffset": "{-238.5,158.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,107},{3,3}}",
+      "textureRotated": false
+    },
+    "1008A_A_effup/0011": {
+      "aliases": [],
+      "spriteOffset": "{-238.5,158.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,107},{3,3}}",
+      "textureRotated": false
+    },
+    "1008A_A_effup/0012": {
+      "aliases": [],
+      "spriteOffset": "{-66,-25}",
+      "spriteSize": "{98,66}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{69,1},{98,66}}",
+      "textureRotated": true
+    },
+    "1008A_A_effup/0013": {
+      "aliases": [],
+      "spriteOffset": "{-66,-25}",
+      "spriteSize": "{98,66}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{69,1},{98,66}}",
+      "textureRotated": true
+    },
+    "1008A_A_effup/0014": {
+      "aliases": [],
+      "spriteOffset": "{-47,-17}",
+      "spriteSize": "{68,56}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{203,1},{68,56}}",
+      "textureRotated": true
+    },
+    "1008A_A_effup/0015": {
+      "aliases": [],
+      "spriteOffset": "{-238.5,158.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,107},{3,3}}",
+      "textureRotated": false
+    }
+  },
+  "metadata": {
+    "format": 3,
+    "pixelFormat": "RGBA8888",
+    "premultiplyAlpha": false,
+    "realTextureFileName": "1008A_A_effup.png",
+    "size": "{302,114}",
+    "smartupdate": "$TexturePacker:SmartUpdate:7bd5b083e7b34608c28d07ab2a8df31f:47c743e4f8da2dd8ab59c90002eccd15:0e2614950c19b9963aee7c8a863a04fb$",
+    "textureFileName": "1008A_A_effup.png"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "frames": {
+    "ryze_E_role/0000": {
+      "aliases": [],
+      "spriteOffset": "{-478.5,318.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{3,3}}",
+      "textureRotated": false
+    },
+    "ryze_E_role/0001": {
+      "aliases": [],
+      "spriteOffset": "{-478.5,318.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{3,3}}",
+      "textureRotated": false
+    },
+    "ryze_E_role/0002": {
+      "aliases": [],
+      "spriteOffset": "{-478.5,318.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{3,3}}",
+      "textureRotated": false
+    },
+    "ryze_E_role/0003": {
+      "aliases": [],
+      "spriteOffset": "{-478.5,318.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{3,3}}",
+      "textureRotated": false
+    },
+    "ryze_E_role/0004": {
+      "aliases": [],
+      "spriteOffset": "{-478.5,318.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{3,3}}",
+      "textureRotated": false
+    },
+    "ryze_E_role/0005": {
+      "aliases": [],
+      "spriteOffset": "{-478.5,318.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{3,3}}",
+      "textureRotated": false
+    },
+    "ryze_E_role/0006": {
+      "aliases": [],
+      "spriteOffset": "{-478.5,318.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{3,3}}",
+      "textureRotated": false
+    },
+    "ryze_E_role/0007": {
+      "aliases": [],
+      "spriteOffset": "{-478.5,318.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{3,3}}",
+      "textureRotated": false
+    }
+  },
+  "metadata": {
+    "format": 3,
+    "pixelFormat": "RGBA8888",
+    "premultiplyAlpha": false,
+    "realTextureFileName": "ryze_E_role.png",
+    "size": "{5,5}",
+    "smartupdate": "$TexturePacker:SmartUpdate:d579859f39a873c69a63af70e63db7f9:eaf9eed45f3158b16a6183fdab166937:92858149d125458f7003e71242c3f82a$",
+    "textureFileName": "ryze_E_role.png"
+  }
+}

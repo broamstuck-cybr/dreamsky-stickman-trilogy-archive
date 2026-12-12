@@ -1,0 +1,217 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity66716254",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "LAY_DiBanSize",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          500.0,
+          350.0
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_setting_bg",
+        "position": [
+          248.0,
+          174.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          74.0,
+          74.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_icon_diamond_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_save",
+        "position": [
+          248.0,
+          150.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          154.0,
+          56.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_2_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_2_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_2_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_line",
+        "position": [
+          249.0,
+          108.0
+        ],
+        "scale": [
+          1.5,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          282.0,
+          11.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "setting/UI_sack_line.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_shuoming",
+        "position": [
+          244.0,
+          73.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          366.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "You can only xxxxxxxsagdgasdgaslhkjalg"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_save",
+        "position": [
+          245.0,
+          149.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          94.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Save Data"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_save",
+        "position": [
+          245.0,
+          240.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          137.0,
+          90.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "setting/Icon_cloudsave.png"
+          }
+        ]
+      }
+    ]
+  }
+}

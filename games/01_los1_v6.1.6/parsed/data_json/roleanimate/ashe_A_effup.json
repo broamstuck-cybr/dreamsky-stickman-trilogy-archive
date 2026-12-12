@@ -1,0 +1,25 @@
+{
+  "frames": {
+    "ashe_A_effup/0000": {
+      "frame": "{{2,2},{52,14}}",
+      "offset": "{4,1}",
+      "rotated": true,
+      "sourceColorRect": "{{218,152},{52,14}}",
+      "sourceSize": "{480,320}"
+    },
+    "ashe_A_effup/0001": {
+      "frame": "{{2,2},{52,14}}",
+      "offset": "{4,1}",
+      "rotated": true,
+      "sourceColorRect": "{{218,152},{52,14}}",
+      "sourceSize": "{480,320}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "ashe_A_effup.png",
+    "size": "{32,64}",
+    "smartupdate": "$TexturePacker:SmartUpdate:636f2beb2fa60b96265a36a58f2ad7cb:1/1$",
+    "textureFileName": "ashe_A_effup.png"
+  }
+}

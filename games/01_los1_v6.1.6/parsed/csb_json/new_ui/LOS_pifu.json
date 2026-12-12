@@ -1,0 +1,929 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity850442638",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg",
+        "position": [
+          482.0,
+          338.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          890.0,
+          490.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Title",
+        "position": [
+          484.0,
+          547.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          100.0,
+          29.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "英雄皮肤"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_Colse",
+        "position": [
+          912.0,
+          558.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Cj",
+        "position": [
+          481.0,
+          313.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          860.0,
+          414.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "skin/beijing2.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Hero_name",
+        "position": [
+          289.0,
+          483.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          80.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "英雄名称"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Node_star_hui",
+        "position": [
+          38.0,
+          584.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          6.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": " "
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "IMG_star_hui_1",
+            "position": [
+              175.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_star_hui_2",
+            "position": [
+              208.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_star_hui_3",
+            "position": [
+              241.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_star_hui_4",
+            "position": [
+              273.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_star_hui_5",
+            "position": [
+              306.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_star_hui_6",
+            "position": [
+              339.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_1.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Node_star_cai",
+        "position": [
+          38.0,
+          584.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          6.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": " "
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "IMG_star_cai_1",
+            "position": [
+              175.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_star_cai_2",
+            "position": [
+              208.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_star_cai_3",
+            "position": [
+              241.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_star_cai_4",
+            "position": [
+              273.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_star_cai_5",
+            "position": [
+              306.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_star_cai_6",
+            "position": [
+              339.0,
+              -118.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "skin/xing_2.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_WEIZHI",
+        "position": [
+          285.0,
+          189.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_Demo",
+        "position": [
+          214.0,
+          133.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          103.0,
+          37.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_Buy",
+        "position": [
+          350.0,
+          133.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          103.0,
+          37.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Gem",
+        "position": [
+          322.0,
+          173.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          30.0,
+          30.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_icon_diamond_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Buy_Num",
+        "position": [
+          340.0,
+          172.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          45.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "1000"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_Left",
+        "position": [
+          33.0,
+          331.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          32.0,
+          49.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "skin/you.png"
+          },
+          {
+            "field": 2,
+            "path": "skin/you.png"
+          },
+          {
+            "field": 3,
+            "path": "skin/you.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_Right",
+        "position": [
+          929.0,
+          331.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          32.0,
+          49.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "skin/you.png"
+          },
+          {
+            "field": 2,
+            "path": "skin/you.png"
+          },
+          {
+            "field": 3,
+            "path": "skin/you.png"
+          }
+        ]
+      },
+      {
+        "class": "ScrollView",
+        "name": "ScrollView_4",
+        "position": [
+          507.0,
+          396.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          400.0,
+          110.0
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "Label_5",
+            "position": [
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              400.0,
+              220.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Xian",
+        "position": [
+          707.0,
+          386.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          396.0,
+          2.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "skin/hexian.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Skin",
+        "position": [
+          559.0,
+          360.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          92.0,
+          34.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "skin/di.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Skin",
+        "position": [
+          517.0,
+          360.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          40.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "皮肤"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_gift",
+        "position": [
+          111.0,
+          407.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          65.0,
+          65.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "skin/bt_libao.png"
+          },
+          {
+            "field": 2,
+            "path": "skin/bt_libao.png"
+          },
+          {
+            "field": 3,
+            "path": "skin/bt_libao.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_libao",
+            "position": [
+              31.0,
+              2.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              92.0,
+              23.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "frames": {
+    "ryze_E_effup/0000": {
+      "aliases": [],
+      "spriteOffset": "{-1,2}",
+      "spriteSize": "{82,82}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,75},{82,82}}",
+      "textureRotated": false
+    },
+    "ryze_E_effup/0001": {
+      "aliases": [],
+      "spriteOffset": "{-1,2}",
+      "spriteSize": "{82,82}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,75},{82,82}}",
+      "textureRotated": false
+    },
+    "ryze_E_effup/0002": {
+      "aliases": [],
+      "spriteOffset": "{-1,3}",
+      "spriteSize": "{82,78}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,159},{82,78}}",
+      "textureRotated": false
+    },
+    "ryze_E_effup/0003": {
+      "aliases": [],
+      "spriteOffset": "{-1,3}",
+      "spriteSize": "{82,78}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,159},{82,78}}",
+      "textureRotated": false
+    },
+    "ryze_E_effup/0004": {
+      "aliases": [],
+      "spriteOffset": "{-1,-1}",
+      "spriteSize": "{84,72}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{84,72}}",
+      "textureRotated": false
+    },
+    "ryze_E_effup/0005": {
+      "aliases": [],
+      "spriteOffset": "{-1,-1}",
+      "spriteSize": "{84,72}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{84,72}}",
+      "textureRotated": false
+    },
+    "ryze_E_effup/0006": {
+      "aliases": [],
+      "spriteOffset": "{-1,0}",
+      "spriteSize": "{82,74}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,239},{82,74}}",
+      "textureRotated": false
+    },
+    "ryze_E_effup/0007": {
+      "aliases": [],
+      "spriteOffset": "{-1,0}",
+      "spriteSize": "{82,74}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,239},{82,74}}",
+      "textureRotated": false
+    }
+  },
+  "metadata": {
+    "format": 3,
+    "pixelFormat": "RGBA8888",
+    "premultiplyAlpha": false,
+    "realTextureFileName": "ryze_E_effup.png",
+    "size": "{86,314}",
+    "smartupdate": "$TexturePacker:SmartUpdate:5aa6d3c86a50991056c97de143934cd8:df95de61bc2aa9aa09ae6f30af60fedd:21bb15f3592daa3bb38011fc3a91c5f7$",
+    "textureFileName": "ryze_E_effup.png"
+  }
+}

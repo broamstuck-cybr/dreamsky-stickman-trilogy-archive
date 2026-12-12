@@ -1,0 +1,205 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity789569260",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "panel_bg_1",
+        "position": [
+          480.0,
+          320.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          770.0,
+          460.0
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title",
+        "position": [
+          480.0,
+          522.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          72.0,
+          42.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "商城"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          847.0,
+          532.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_2",
+        "position": [
+          480.0,
+          300.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          744.0,
+          390.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/img_general_hui.png"
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "panel_tab",
+        "position": [
+          114.0,
+          109.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          730.0,
+          380.0
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "ui_arena_coin_icon_1_1",
+        "position": [
+          631.237,
+          513.7
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          28.0,
+          27.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_coin_icon_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_coin_num",
+        "position": [
+          649.467,
+          514.041
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          34.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "123"
+          }
+        ]
+      }
+    ]
+  }
+}

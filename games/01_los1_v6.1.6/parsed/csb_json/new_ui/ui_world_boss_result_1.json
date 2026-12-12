@@ -1,0 +1,441 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "img_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          800.0,
+          500.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_2",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          820.0,
+          450.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/ui_world_boss_result_bg_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_3",
+        "position": [
+          -308.168,
+          17.315
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          466.0,
+          340.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/ui_world_boss_result_bg_4.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_4_1",
+        "position": [
+          87.074,
+          107.704
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          580.0,
+          60.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/ui_world_boss_result_bg_3.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_4_2",
+        "position": [
+          80.559,
+          182.596
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          580.0,
+          60.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/ui_world_boss_result_bg_3.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_5",
+        "position": [
+          -312.69,
+          93.71
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          366.0,
+          418.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/win.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_6",
+        "position": [
+          114.0,
+          -52.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          517.0,
+          270.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/xiaokuang.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          390.718,
+          238.435
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_rank_title_1",
+        "position": [
+          55.0,
+          210.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          150.0,
+          34.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "我的排名："
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_hurt_title_1",
+        "position": [
+          27.999,
+          135.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          90.0,
+          34.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "伤害："
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_rank_1",
+        "position": [
+          60.5,
+          210.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          117.0,
+          34.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "9999999"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_hurt_1",
+        "position": [
+          41.0,
+          135.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          152.0,
+          34.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "10.25222%"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_sure",
+        "position": [
+          0.0,
+          -210.012
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          150.0,
+          65.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_2_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_2_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_2_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "确定"
+          }
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "img_kill_bg_1",
+        "position": [
+          -133.785,
+          -93.61
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          120.0,
+          98.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/ui_world_boss_result_kill_bg_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_kill_1",
+            "position": [
+              65.713,
+              40.658
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              24.0,
+              23.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "kill"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

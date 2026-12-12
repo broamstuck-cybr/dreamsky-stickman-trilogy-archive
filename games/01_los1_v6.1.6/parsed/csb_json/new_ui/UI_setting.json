@@ -1,0 +1,831 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity32843429",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "LAY_DiBanSize",
+        "position": [
+          -0.002,
+          -0.002
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          600.0,
+          350.0
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_setting_bg",
+        "position": [
+          351.003,
+          174.001
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          498.0,
+          351.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "setting/UI_minibg.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_cdk",
+        "position": [
+          55.0,
+          179.001
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          122.0,
+          71.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "setting/rank_page_bg.png"
+          },
+          {
+            "field": 2,
+            "path": "setting/rank_page_bg1.png"
+          },
+          {
+            "field": 3,
+            "path": "setting/rank_page_bg.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_cloud",
+        "position": [
+          55.999,
+          261.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          122.0,
+          71.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "setting/rank_page_bg.png"
+          },
+          {
+            "field": 2,
+            "path": "setting/rank_page_bg1.png"
+          },
+          {
+            "field": 3,
+            "path": "setting/rank_page_bg.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_services",
+        "position": [
+          55.0,
+          100.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          122.0,
+          71.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "setting/rank_page_bg.png"
+          },
+          {
+            "field": 2,
+            "path": "setting/rank_page_bg1.png"
+          },
+          {
+            "field": 3,
+            "path": "setting/rank_page_bg.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_close",
+        "position": [
+          585.01,
+          336.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_cdk",
+        "position": [
+          58.0,
+          182.001
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          43.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "CDK"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_cloud",
+        "position": [
+          58.0,
+          264.002
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          60.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "云存储"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_services",
+        "position": [
+          58.0,
+          102.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "客服"
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "LAY_CDK",
+        "position": [
+          103.001,
+          -0.002
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          50.0,
+          50.0
+        ],
+        "children": [
+          {
+            "class": "TextField",
+            "name": "TEXTFIELD_cdk",
+            "position": [
+              124.0,
+              182.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.5
+            ],
+            "size": [
+              242.0,
+              39.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "input words here"
+              },
+              {
+                "field": 5,
+                "value": "input words here"
+              },
+              {
+                "field": 7,
+                "value": "*"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_ok",
+            "position": [
+              249.0,
+              102.0
+            ],
+            "scale": [
+              2.0,
+              1.889
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              40.0,
+              23.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "确定"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_sdk_shuru",
+            "position": [
+              243.0,
+              239.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              120.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "请输入兑换码"
+              }
+            ]
+          },
+          {
+            "class": "Button",
+            "name": "BTN_ok",
+            "position": [
+              250.0,
+              98.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              154.0,
+              56.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_btn_2_1.png"
+              },
+              {
+                "field": 2,
+                "path": "common_res/ui_btn_2_2.png"
+              },
+              {
+                "field": 3,
+                "path": "common_res/ui_btn_2_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_kuang",
+            "position": [
+              248.0,
+              181.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              272.0,
+              57.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "setting/UI_sdk_kuang.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "LAY_services",
+        "position": [
+          103.001,
+          -0.002
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          50.0,
+          50.0
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_email",
+            "position": [
+              247.0,
+              218.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              274.0,
+              21.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Email：leagueofstickman@dreamsky.me"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_facebook",
+            "position": [
+              250.0,
+              169.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              300.0,
+              21.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "https://www.facebook.com/leagueofstickman/"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_web",
+            "position": [
+              247.0,
+              116.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              238.0,
+              21.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Official website : www.dreamsky.me"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "LAY_cloud",
+        "position": [
+          103.001,
+          -0.002
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          50.0,
+          50.0
+        ],
+        "children": [
+          {
+            "class": "Button",
+            "name": "BTN_recover",
+            "position": [
+              348.0,
+              144.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              154.0,
+              56.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_btn_2_1.png"
+              },
+              {
+                "field": 2,
+                "path": "common_res/ui_btn_2_2.png"
+              },
+              {
+                "field": 3,
+                "path": "common_res/ui_btn_2_2.png"
+              }
+            ]
+          },
+          {
+            "class": "Button",
+            "name": "BTN_save",
+            "position": [
+              156.0,
+              143.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              154.0,
+              56.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_btn_2_1.png"
+              },
+              {
+                "field": 2,
+                "path": "common_res/ui_btn_2_2.png"
+              },
+              {
+                "field": 3,
+                "path": "common_res/ui_btn_2_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_line",
+            "position": [
+              249.0,
+              100.0
+            ],
+            "scale": [
+              1.5,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              282.0,
+              11.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "setting/UI_sack_line.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_shuoming",
+            "position": [
+              244.0,
+              73.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              366.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "You can only xxxxxxxsagdgasdgaslhkjalg"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_save",
+            "position": [
+              153.0,
+              142.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              94.0,
+              23.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Save Data"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_recover",
+            "position": [
+              347.0,
+              142.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              123.0,
+              23.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Recover Data"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_recover",
+            "position": [
+              346.0,
+              235.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              137.0,
+              90.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "setting/Icon_clouddown.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_save",
+            "position": [
+              153.0,
+              235.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              137.0,
+              90.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "setting/Icon_cloudsave.png"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

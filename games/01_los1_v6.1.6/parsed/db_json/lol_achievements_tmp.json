@@ -1,0 +1,657 @@
+{
+  "table": "achievements_tmp",
+  "row_count": 93,
+  "rows": [
+    {
+      "ID": "ID",
+      "Describe": "描述",
+      "category": "类别",
+      "data": "数据",
+      "achievement_ID": "成就ID"
+    },
+    {
+      "ID": "ID",
+      "Describe": "Describe",
+      "category": "category",
+      "data": "data",
+      "achievement_ID": "achievement_ID"
+    },
+    {
+      "ID": "1",
+      "Describe": "累计解锁第三位英雄",
+      "category": "1",
+      "data": "3",
+      "achievement_ID": "CgkI7u7s0cQVEAIQBA"
+    },
+    {
+      "ID": "2",
+      "Describe": "累计解锁第六位英雄",
+      "category": "1",
+      "data": "6",
+      "achievement_ID": "CgkI7u7s0cQVEAIQBQ"
+    },
+    {
+      "ID": "3",
+      "Describe": "累计解锁第十三位英雄",
+      "category": "1",
+      "data": "13",
+      "achievement_ID": "CgkI7u7s0cQVEAIQBg"
+    },
+    {
+      "ID": "4",
+      "Describe": "通关普通副本第五章",
+      "category": "2",
+      "data": "4025",
+      "achievement_ID": "CgkI7u7s0cQVEAIQBw"
+    },
+    {
+      "ID": "5",
+      "Describe": "通关普通副本第十章",
+      "category": "2",
+      "data": "4050",
+      "achievement_ID": "CgkI7u7s0cQVEAIQCA"
+    },
+    {
+      "ID": "6",
+      "Describe": "通关普通副本第二十章",
+      "category": "2",
+      "data": "4100",
+      "achievement_ID": "CgkI7u7s0cQVEAIQCQ"
+    },
+    {
+      "ID": "7",
+      "Describe": "通关普通副本第三十章",
+      "category": "2",
+      "data": "4150",
+      "achievement_ID": "CgkI7u7s0cQVEAIQCg"
+    },
+    {
+      "ID": "8",
+      "Describe": "通关普通副本第四十章",
+      "category": "2",
+      "data": "4200",
+      "achievement_ID": "CgkI7u7s0cQVEAIQCw"
+    },
+    {
+      "ID": "9",
+      "Describe": "通关普通副本第五十章",
+      "category": "2",
+      "data": "4250",
+      "achievement_ID": "CgkI7u7s0cQVEAIQDA"
+    },
+    {
+      "ID": "10",
+      "Describe": "通关普通副本第六十章",
+      "category": "2",
+      "data": "4300",
+      "achievement_ID": "CgkI7u7s0cQVEAIQDQ"
+    },
+    {
+      "ID": "11",
+      "Describe": "通关普通副本第七十章",
+      "category": "2",
+      "data": "4350",
+      "achievement_ID": "CgkI7u7s0cQVEAIQDg"
+    },
+    {
+      "ID": "12",
+      "Describe": "通关精英关卡1-1",
+      "category": "3",
+      "data": "8001",
+      "achievement_ID": "CgkI7u7s0cQVEAIQDw"
+    },
+    {
+      "ID": "13",
+      "Describe": "通关精英关卡1-2",
+      "category": "3",
+      "data": "8002",
+      "achievement_ID": "CgkI7u7s0cQVEAIQEA"
+    },
+    {
+      "ID": "14",
+      "Describe": "通关精英关卡1-3",
+      "category": "3",
+      "data": "8003",
+      "achievement_ID": "CgkI7u7s0cQVEAIQEQ"
+    },
+    {
+      "ID": "15",
+      "Describe": "通关精英关卡1-4",
+      "category": "3",
+      "data": "8004",
+      "achievement_ID": "CgkI7u7s0cQVEAIQEg"
+    },
+    {
+      "ID": "16",
+      "Describe": "通关精英关卡1-5",
+      "category": "3",
+      "data": "8005",
+      "achievement_ID": "CgkI7u7s0cQVEAIQEw"
+    },
+    {
+      "ID": "17",
+      "Describe": "无尽模式累计获得50000灵魂",
+      "category": "4",
+      "data": "50000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQFA"
+    },
+    {
+      "ID": "18",
+      "Describe": "无尽模式累计获得100000灵魂",
+      "category": "4",
+      "data": "100000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQFQ"
+    },
+    {
+      "ID": "19",
+      "Describe": "无尽模式累计获得300000灵魂",
+      "category": "4",
+      "data": "300000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQFg"
+    },
+    {
+      "ID": "20",
+      "Describe": "无尽模式累计获得500000灵魂",
+      "category": "4",
+      "data": "500000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQFw"
+    },
+    {
+      "ID": "21",
+      "Describe": "无尽模式累计获得1000000灵魂",
+      "category": "4",
+      "data": "1000000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQGA"
+    },
+    {
+      "ID": "22",
+      "Describe": "无尽模式累计获得3000000灵魂",
+      "category": "4",
+      "data": "3000000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQGQ"
+    },
+    {
+      "ID": "23",
+      "Describe": "无尽模式累计获得5000000灵魂",
+      "category": "4",
+      "data": "5000000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQGg"
+    },
+    {
+      "ID": "24",
+      "Describe": "无尽模式累计获得10000000灵魂",
+      "category": "4",
+      "data": "10000000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQGw"
+    },
+    {
+      "ID": "25",
+      "Describe": "累计强化技能180次",
+      "category": "5",
+      "data": "180",
+      "achievement_ID": "CgkI7u7s0cQVEAIQHA"
+    },
+    {
+      "ID": "26",
+      "Describe": "累计强化360次技能",
+      "category": "5",
+      "data": "360",
+      "achievement_ID": "CgkI7u7s0cQVEAIQHQ"
+    },
+    {
+      "ID": "27",
+      "Describe": "累计强化720次技能",
+      "category": "5",
+      "data": "720",
+      "achievement_ID": "CgkI7u7s0cQVEAIQHg"
+    },
+    {
+      "ID": "28",
+      "Describe": "累计强化1080次技能",
+      "category": "5",
+      "data": "1080",
+      "achievement_ID": "CgkI7u7s0cQVEAIQHw"
+    },
+    {
+      "ID": "29",
+      "Describe": "累计强化2160次技能",
+      "category": "5",
+      "data": "2160",
+      "achievement_ID": "CgkI7u7s0cQVEAIQIA"
+    },
+    {
+      "ID": "30",
+      "Describe": "累计强化3600次技能",
+      "category": "5",
+      "data": "3600",
+      "achievement_ID": "CgkI7u7s0cQVEAIQIQ"
+    },
+    {
+      "ID": "31",
+      "Describe": "累计强化4680次技能",
+      "category": "5",
+      "data": "4680",
+      "achievement_ID": "CgkI7u7s0cQVEAIQIg"
+    },
+    {
+      "ID": "32",
+      "Describe": "累计强化装备次数达到120次",
+      "category": "6",
+      "data": "120",
+      "achievement_ID": "CgkI7u7s0cQVEAIQIw"
+    },
+    {
+      "ID": "33",
+      "Describe": "累计强化装备次数达到600次",
+      "category": "6",
+      "data": "600",
+      "achievement_ID": "CgkI7u7s0cQVEAIQJA"
+    },
+    {
+      "ID": "34",
+      "Describe": "累计强化装备次数达到1200次",
+      "category": "6",
+      "data": "1200",
+      "achievement_ID": "CgkI7u7s0cQVEAIQJQ"
+    },
+    {
+      "ID": "35",
+      "Describe": "累计强化装备次数达到2400次",
+      "category": "6",
+      "data": "2400",
+      "achievement_ID": "CgkI7u7s0cQVEAIQJg"
+    },
+    {
+      "ID": "36",
+      "Describe": "累计强化装备次数达到4800次",
+      "category": "6",
+      "data": "4800",
+      "achievement_ID": "CgkI7u7s0cQVEAIQJw"
+    },
+    {
+      "ID": "37",
+      "Describe": "累计强化装备次数达到8000次",
+      "category": "6",
+      "data": "8000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQKA"
+    },
+    {
+      "ID": "38",
+      "Describe": "累计强化装备次数达到10000次",
+      "category": "6",
+      "data": "10000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQKQ"
+    },
+    {
+      "ID": "39",
+      "Describe": "累计铜币抽箱100次",
+      "category": "7",
+      "data": "100",
+      "achievement_ID": "CgkI7u7s0cQVEAIQKg"
+    },
+    {
+      "ID": "40",
+      "Describe": "累计铜币抽箱500次",
+      "category": "7",
+      "data": "500",
+      "achievement_ID": "CgkI7u7s0cQVEAIQKw"
+    },
+    {
+      "ID": "41",
+      "Describe": "累计铜币抽箱100次",
+      "category": "7",
+      "data": "100",
+      "achievement_ID": "CgkI7u7s0cQVEAIQLA"
+    },
+    {
+      "ID": "42",
+      "Describe": "累计铜币抽箱5000次",
+      "category": "7",
+      "data": "5000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQLQ"
+    },
+    {
+      "ID": "43",
+      "Describe": "累计铜币抽箱10000次",
+      "category": "7",
+      "data": "10000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQLg"
+    },
+    {
+      "ID": "44",
+      "Describe": "累计铜币抽箱100000次",
+      "category": "7",
+      "data": "100000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQLw"
+    },
+    {
+      "ID": "45",
+      "Describe": "累计铜币抽箱500000次",
+      "category": "7",
+      "data": "500000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQMA"
+    },
+    {
+      "ID": "46",
+      "Describe": "累计钻石抽箱100次",
+      "category": "8",
+      "data": "100",
+      "achievement_ID": "CgkI7u7s0cQVEAIQMQ"
+    },
+    {
+      "ID": "47",
+      "Describe": "累计钻石抽箱500次",
+      "category": "8",
+      "data": "500",
+      "achievement_ID": "CgkI7u7s0cQVEAIQMg"
+    },
+    {
+      "ID": "48",
+      "Describe": "累计钻石抽箱100次",
+      "category": "8",
+      "data": "100",
+      "achievement_ID": "CgkI7u7s0cQVEAIQMw"
+    },
+    {
+      "ID": "49",
+      "Describe": "累计钻石抽箱5000次",
+      "category": "8",
+      "data": "5000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQNA"
+    },
+    {
+      "ID": "50",
+      "Describe": "累计钻石抽箱10000次",
+      "category": "8",
+      "data": "10000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQNQ"
+    },
+    {
+      "ID": "51",
+      "Describe": "累计钻石抽箱100000次",
+      "category": "8",
+      "data": "100000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQNg"
+    },
+    {
+      "ID": "52",
+      "Describe": "累计钻石抽箱500000次",
+      "category": "8",
+      "data": "500000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQNw"
+    },
+    {
+      "ID": "53",
+      "Describe": "累计观看免费视频广告50次",
+      "category": "9",
+      "data": "50",
+      "achievement_ID": "CgkI7u7s0cQVEAIQOA"
+    },
+    {
+      "ID": "54",
+      "Describe": "累计观看免费视频广告100次",
+      "category": "9",
+      "data": "100",
+      "achievement_ID": "CgkI7u7s0cQVEAIQOQ"
+    },
+    {
+      "ID": "55",
+      "Describe": "累计观看免费视频广告300次",
+      "category": "9",
+      "data": "300",
+      "achievement_ID": "CgkI7u7s0cQVEAIQOg"
+    },
+    {
+      "ID": "56",
+      "Describe": "累计观看免费视频广告500次",
+      "category": "9",
+      "data": "500",
+      "achievement_ID": "CgkI7u7s0cQVEAIQOw"
+    },
+    {
+      "ID": "57",
+      "Describe": "累计观看免费视频广告1000次",
+      "category": "9",
+      "data": "1000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQPA"
+    },
+    {
+      "ID": "58",
+      "Describe": "累计观看免费视频广告3000次",
+      "category": "9",
+      "data": "3000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQPQ"
+    },
+    {
+      "ID": "59",
+      "Describe": "累计观看免费视频广告5000次",
+      "category": "9",
+      "data": "5000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQPg"
+    },
+    {
+      "ID": "60",
+      "Describe": "累计游戏分享次数5次",
+      "category": "10",
+      "data": "5",
+      "achievement_ID": "CgkI7u7s0cQVEAIQPw"
+    },
+    {
+      "ID": "61",
+      "Describe": "累计游戏分享次数10次",
+      "category": "10",
+      "data": "10",
+      "achievement_ID": "CgkI7u7s0cQVEAIQQA"
+    },
+    {
+      "ID": "62",
+      "Describe": "累计游戏分享次数15次",
+      "category": "10",
+      "data": "15",
+      "achievement_ID": "CgkI7u7s0cQVEAIQQQ"
+    },
+    {
+      "ID": "63",
+      "Describe": "累计游戏分享次数20次",
+      "category": "10",
+      "data": "20",
+      "achievement_ID": "CgkI7u7s0cQVEAIQQg"
+    },
+    {
+      "ID": "64",
+      "Describe": "累计游戏分享次数25次",
+      "category": "10",
+      "data": "25",
+      "achievement_ID": "CgkI7u7s0cQVEAIQQw"
+    },
+    {
+      "ID": "65",
+      "Describe": "累计游戏分享次数30次",
+      "category": "10",
+      "data": "30",
+      "achievement_ID": "CgkI7u7s0cQVEAIQRA"
+    },
+    {
+      "ID": "66",
+      "Describe": "累计邀请好友5次",
+      "category": "11",
+      "data": "5",
+      "achievement_ID": "CgkI7u7s0cQVEAIQRQ"
+    },
+    {
+      "ID": "67",
+      "Describe": "累计邀请好友6次",
+      "category": "11",
+      "data": "6",
+      "achievement_ID": "CgkI7u7s0cQVEAIQRg"
+    },
+    {
+      "ID": "68",
+      "Describe": "累计邀请好友7次",
+      "category": "11",
+      "data": "7",
+      "achievement_ID": "CgkI7u7s0cQVEAIQRw"
+    },
+    {
+      "ID": "69",
+      "Describe": "累计邀请好友8次",
+      "category": "11",
+      "data": "8",
+      "achievement_ID": "CgkI7u7s0cQVEAIQSA"
+    },
+    {
+      "ID": "70",
+      "Describe": "累计邀请好友9次",
+      "category": "11",
+      "data": "9",
+      "achievement_ID": "CgkI7u7s0cQVEAIQSQ"
+    },
+    {
+      "ID": "71",
+      "Describe": "累计邀请好友10次",
+      "category": "11",
+      "data": "10",
+      "achievement_ID": "CgkI7u7s0cQVEAIQSg"
+    },
+    {
+      "ID": "72",
+      "Describe": "累计邀请好友20次",
+      "category": "11",
+      "data": "20",
+      "achievement_ID": "CgkI7u7s0cQVEAIQSw"
+    },
+    {
+      "ID": "73",
+      "Describe": "累计邀请好友30次",
+      "category": "11",
+      "data": "30",
+      "achievement_ID": "CgkI7u7s0cQVEAIQTA"
+    },
+    {
+      "ID": "74",
+      "Describe": "累计获得10件紫装",
+      "category": "12",
+      "data": "10",
+      "achievement_ID": "CgkI7u7s0cQVEAIQTQ"
+    },
+    {
+      "ID": "75",
+      "Describe": "累计获得50件紫装",
+      "category": "12",
+      "data": "50",
+      "achievement_ID": "CgkI7u7s0cQVEAIQTg"
+    },
+    {
+      "ID": "76",
+      "Describe": "累计获得100件紫装",
+      "category": "12",
+      "data": "100",
+      "achievement_ID": "CgkI7u7s0cQVEAIQTw"
+    },
+    {
+      "ID": "77",
+      "Describe": "累计获得300件紫装",
+      "category": "12",
+      "data": "300",
+      "achievement_ID": "CgkI7u7s0cQVEAIQUA"
+    },
+    {
+      "ID": "78",
+      "Describe": "累计获得500件紫装",
+      "category": "12",
+      "data": "500",
+      "achievement_ID": "CgkI7u7s0cQVEAIQUQ"
+    },
+    {
+      "ID": "79",
+      "Describe": "累计获得1000件紫装",
+      "category": "12",
+      "data": "1000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQUg"
+    },
+    {
+      "ID": "80",
+      "Describe": "累计获得10件橙装",
+      "category": "13",
+      "data": "10",
+      "achievement_ID": "CgkI7u7s0cQVEAIQUw"
+    },
+    {
+      "ID": "81",
+      "Describe": "累计获得30件橙装",
+      "category": "13",
+      "data": "30",
+      "achievement_ID": "CgkI7u7s0cQVEAIQVA"
+    },
+    {
+      "ID": "82",
+      "Describe": "累计获得50件橙装",
+      "category": "13",
+      "data": "50",
+      "achievement_ID": "CgkI7u7s0cQVEAIQVQ"
+    },
+    {
+      "ID": "83",
+      "Describe": "累计获得100件橙装",
+      "category": "13",
+      "data": "100",
+      "achievement_ID": "CgkI7u7s0cQVEAIQVg"
+    },
+    {
+      "ID": "84",
+      "Describe": "累计获得300件橙装",
+      "category": "13",
+      "data": "300",
+      "achievement_ID": "CgkI7u7s0cQVEAIQVw"
+    },
+    {
+      "ID": "85",
+      "Describe": "累计获得500件橙装",
+      "category": "13",
+      "data": "500",
+      "achievement_ID": "CgkI7u7s0cQVEAIQWA"
+    },
+    {
+      "ID": "86",
+      "Describe": "累计获得100件装备",
+      "category": "14",
+      "data": "100",
+      "achievement_ID": "CgkI7u7s0cQVEAIQWQ"
+    },
+    {
+      "ID": "87",
+      "Describe": "累计获得500件装备",
+      "category": "14",
+      "data": "500",
+      "achievement_ID": "CgkI7u7s0cQVEAIQWg"
+    },
+    {
+      "ID": "88",
+      "Describe": "累计获得1000件装备",
+      "category": "14",
+      "data": "1000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQWw"
+    },
+    {
+      "ID": "89",
+      "Describe": "累计获得2000件装备",
+      "category": "14",
+      "data": "2000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQXA"
+    },
+    {
+      "ID": "90",
+      "Describe": "累计获得3000件装备",
+      "category": "14",
+      "data": "3000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQXQ"
+    },
+    {
+      "ID": "91",
+      "Describe": "累计获得5000件装备",
+      "category": "14",
+      "data": "5000",
+      "achievement_ID": "CgkI7u7s0cQVEAIQXg"
+    }
+  ]
+}

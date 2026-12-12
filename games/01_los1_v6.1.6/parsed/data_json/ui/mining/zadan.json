@@ -1,0 +1,144 @@
+{
+  "frames": {
+    "lei0001.png": {
+      "frame": "{{1782,123},{55,63}}",
+      "offset": "{5,-13}",
+      "rotated": false,
+      "sourceColorRect": "{{105,109},{55,63}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0002.png": {
+      "frame": "{{1782,0},{123,117}}",
+      "offset": "{7,-6}",
+      "rotated": true,
+      "sourceColorRect": "{{73,75},{123,117}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0003.png": {
+      "frame": "{{1782,0},{123,117}}",
+      "offset": "{7,-6}",
+      "rotated": true,
+      "sourceColorRect": "{{73,75},{123,117}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0004.png": {
+      "frame": "{{1603,0},{179,207}}",
+      "offset": "{8,18}",
+      "rotated": false,
+      "sourceColorRect": "{{46,6},{179,207}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0005.png": {
+      "frame": "{{1603,0},{179,207}}",
+      "offset": "{8,18}",
+      "rotated": false,
+      "sourceColorRect": "{{46,6},{179,207}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0006.png": {
+      "frame": "{{241,0},{209,237}}",
+      "offset": "{13,8}",
+      "rotated": false,
+      "sourceColorRect": "{{36,1},{209,237}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0007.png": {
+      "frame": "{{241,0},{209,237}}",
+      "offset": "{13,8}",
+      "rotated": false,
+      "sourceColorRect": "{{36,1},{209,237}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0008.png": {
+      "frame": "{{0,0},{241,237}}",
+      "offset": "{7,3}",
+      "rotated": false,
+      "sourceColorRect": "{{14,6},{241,237}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0009.png": {
+      "frame": "{{0,0},{241,237}}",
+      "offset": "{7,3}",
+      "rotated": false,
+      "sourceColorRect": "{{14,6},{241,237}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0010.png": {
+      "frame": "{{1109,0},{255,225}}",
+      "offset": "{0,-10}",
+      "rotated": false,
+      "sourceColorRect": "{{0,25},{255,225}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0011.png": {
+      "frame": "{{1109,0},{255,225}}",
+      "offset": "{0,-10}",
+      "rotated": false,
+      "sourceColorRect": "{{0,25},{255,225}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0012.png": {
+      "frame": "{{450,0},{235,225}}",
+      "offset": "{10,-8}",
+      "rotated": true,
+      "sourceColorRect": "{{20,23},{235,225}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0013.png": {
+      "frame": "{{450,0},{235,225}}",
+      "offset": "{10,-8}",
+      "rotated": true,
+      "sourceColorRect": "{{20,23},{235,225}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0014.png": {
+      "frame": "{{892,0},{229,217}}",
+      "offset": "{1,-2}",
+      "rotated": true,
+      "sourceColorRect": "{{14,21},{229,217}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0015.png": {
+      "frame": "{{892,0},{229,217}}",
+      "offset": "{1,-2}",
+      "rotated": true,
+      "sourceColorRect": "{{14,21},{229,217}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0016.png": {
+      "frame": "{{675,0},{233,217}}",
+      "offset": "{0,-2}",
+      "rotated": true,
+      "sourceColorRect": "{{11,21},{233,217}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0017.png": {
+      "frame": "{{675,0},{233,217}}",
+      "offset": "{0,-2}",
+      "rotated": true,
+      "sourceColorRect": "{{11,21},{233,217}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0018.png": {
+      "frame": "{{1364,0},{239,225}}",
+      "offset": "{0,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{8,16},{239,225}}",
+      "sourceSize": "{255,255}"
+    },
+    "lei0019.png": {
+      "frame": "{{1364,0},{239,225}}",
+      "offset": "{0,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{8,16},{239,225}}",
+      "sourceSize": "{255,255}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "zadan.png",
+    "size": "{1899,237}",
+    "smartupdate": "$TexturePacker:SmartUpdate:302d9e9d354af7a973e494c8c6704e18:30fa171163ca776de7ed07c07e473d04:293b7c08a16b04c5ddf82d2cb33a13cf$",
+    "textureFileName": "zadan.png"
+  }
+}

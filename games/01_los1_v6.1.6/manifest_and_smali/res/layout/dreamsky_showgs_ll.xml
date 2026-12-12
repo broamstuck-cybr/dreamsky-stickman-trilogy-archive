@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_ad_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:res-auto="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/main_view" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true">
+        <RelativeLayout android:background="@color/black" android:layout_width="fill_parent" android:layout_height="30.0dip">
+            <ImageView android:id="@id/close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dreamsky_gs_button_close" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/ds_icon" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/gs_logo" android:scaleType="centerInside" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <androidx.core.view.ViewPager android:layout_gravity="center" android:id="@id/viewpager" android:background="@android:color/white" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="100.0dip" android:layout_marginTop="4.0dip" />
+        <ImageView android:id="@id/imageView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/gs_ad_banner" />
+        <androidx.core.view.ViewPager android:layout_gravity="center_horizontal" android:id="@id/viewpager_gs2" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="10.0dip" />
+        <ScrollView android:layout_gravity="center_horizontal" android:id="@id/sv_gs2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="10.0dip" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,114 @@
+{
+  "frames": {
+    "zc_tx0001.png": {
+      "width": 350,
+      "height": 350,
+      "originalWidth": 350,
+      "originalHeight": 350,
+      "x": 0,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "zc_tx0007.png": {
+      "width": 350,
+      "height": 350,
+      "originalWidth": 350,
+      "originalHeight": 350,
+      "x": 352,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "zc_tx0013.png": {
+      "width": 350,
+      "height": 350,
+      "originalWidth": 350,
+      "originalHeight": 350,
+      "x": 704,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "zc_tx0019.png": {
+      "width": 350,
+      "height": 350,
+      "originalWidth": 350,
+      "originalHeight": 350,
+      "x": 1056,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "zc_tx0025.png": {
+      "width": 350,
+      "height": 350,
+      "originalWidth": 350,
+      "originalHeight": 350,
+      "x": 1408,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "zc_tx0031.png": {
+      "width": 350,
+      "height": 350,
+      "originalWidth": 350,
+      "originalHeight": 350,
+      "x": 0,
+      "y": 352,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "zc_tx0037.png": {
+      "width": 350,
+      "height": 350,
+      "originalWidth": 350,
+      "originalHeight": 350,
+      "x": 352,
+      "y": 352,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "zc_tx0043.png": {
+      "width": 350,
+      "height": 350,
+      "originalWidth": 350,
+      "originalHeight": 350,
+      "x": 704,
+      "y": 352,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "zc_tx0049.png": {
+      "width": 350,
+      "height": 350,
+      "originalWidth": 350,
+      "originalHeight": 350,
+      "x": 1056,
+      "y": 352,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "zc_tx0055.png": {
+      "width": 350,
+      "height": 350,
+      "originalWidth": 350,
+      "originalHeight": 350,
+      "x": 1408,
+      "y": 352,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    }
+  },
+  "metadata": {
+    "format": 0,
+    "textureFileName": "home_door0.png",
+    "realTextureFileName": "home_door0.png",
+    "size": "{2048,2048}"
+  },
+  "texture": {
+    "width": 2048,
+    "height": 2048
+  }
+}

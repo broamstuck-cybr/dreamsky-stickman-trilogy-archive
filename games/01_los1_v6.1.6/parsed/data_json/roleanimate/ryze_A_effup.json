@@ -1,0 +1,53 @@
+{
+  "frames": {
+    "ryze_A_effup/0000": {
+      "frame": "{{2,2},{50,38}}",
+      "offset": "{1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{216,141},{50,38}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A_effup/0001": {
+      "frame": "{{2,2},{50,38}}",
+      "offset": "{1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{216,141},{50,38}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A_effup/0002": {
+      "frame": "{{2,42},{50,36}}",
+      "offset": "{2,0}",
+      "rotated": false,
+      "sourceColorRect": "{{217,142},{50,36}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A_effup/0003": {
+      "frame": "{{2,42},{50,36}}",
+      "offset": "{2,0}",
+      "rotated": false,
+      "sourceColorRect": "{{217,142},{50,36}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A_effup/0004": {
+      "frame": "{{2,80},{48,36}}",
+      "offset": "{3,0}",
+      "rotated": false,
+      "sourceColorRect": "{{219,142},{48,36}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A_effup/0005": {
+      "frame": "{{2,80},{48,36}}",
+      "offset": "{3,0}",
+      "rotated": false,
+      "sourceColorRect": "{{219,142},{48,36}}",
+      "sourceSize": "{480,320}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "ryze_A_effup.png",
+    "size": "{64,128}",
+    "smartupdate": "$TexturePacker:SmartUpdate:964dd4b71763d4fffb5507a44adc661f:1/1$",
+    "textureFileName": "ryze_A_effup.png"
+  }
+}

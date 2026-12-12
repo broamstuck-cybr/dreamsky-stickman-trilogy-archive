@@ -1,0 +1,60 @@
+{
+  "frames": {
+    "hero_role/0000": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "hero_role/0001": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "hero_role/0002": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "hero_role/0003": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "hero_role/0004": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "hero_role/0005": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "hero_role/0006": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "hero_role.png",
+    "size": "{8,8}",
+    "smartupdate": "$TexturePacker:SmartUpdate:359be25585114efb4fe5fb4e8e3a75b7:1/1$",
+    "textureFileName": "hero_role.png"
+  }
+}

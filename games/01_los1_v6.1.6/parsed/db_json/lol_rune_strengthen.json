@@ -1,0 +1,370 @@
+{
+  "table": "rune_strengthen",
+  "row_count": 52,
+  "rows": [
+    {
+      "ID": "ID",
+      "level": "强化等级",
+      "Probability": "成功概率",
+      "decrease": "失败下降",
+      "Enhanced_protectionTicket": "强化保护券"
+    },
+    {
+      "ID": "ID",
+      "level": "level",
+      "Probability": "Probability",
+      "decrease": "decrease",
+      "Enhanced_protectionTicket": "Enhanced_protectionTicket"
+    },
+    {
+      "ID": "1",
+      "level": "1",
+      "Probability": "1",
+      "decrease": "0",
+      "Enhanced_protectionTicket": "0"
+    },
+    {
+      "ID": "2",
+      "level": "2",
+      "Probability": "1",
+      "decrease": "0",
+      "Enhanced_protectionTicket": "0"
+    },
+    {
+      "ID": "3",
+      "level": "3",
+      "Probability": "1",
+      "decrease": "0",
+      "Enhanced_protectionTicket": "0"
+    },
+    {
+      "ID": "4",
+      "level": "4",
+      "Probability": "1",
+      "decrease": "0",
+      "Enhanced_protectionTicket": "0"
+    },
+    {
+      "ID": "5",
+      "level": "5",
+      "Probability": "1",
+      "decrease": "0",
+      "Enhanced_protectionTicket": "0"
+    },
+    {
+      "ID": "6",
+      "level": "6",
+      "Probability": "1",
+      "decrease": "0",
+      "Enhanced_protectionTicket": "0"
+    },
+    {
+      "ID": "7",
+      "level": "7",
+      "Probability": "1",
+      "decrease": "0",
+      "Enhanced_protectionTicket": "0"
+    },
+    {
+      "ID": "8",
+      "level": "8",
+      "Probability": "1",
+      "decrease": "0",
+      "Enhanced_protectionTicket": "0"
+    },
+    {
+      "ID": "9",
+      "level": "9",
+      "Probability": "1",
+      "decrease": "0",
+      "Enhanced_protectionTicket": "0"
+    },
+    {
+      "ID": "10",
+      "level": "10",
+      "Probability": "1",
+      "decrease": "0",
+      "Enhanced_protectionTicket": "0"
+    },
+    {
+      "ID": "11",
+      "level": "11",
+      "Probability": "0.9",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "1"
+    },
+    {
+      "ID": "12",
+      "level": "12",
+      "Probability": "0.9",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "1"
+    },
+    {
+      "ID": "13",
+      "level": "13",
+      "Probability": "0.9",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "1"
+    },
+    {
+      "ID": "14",
+      "level": "14",
+      "Probability": "0.9",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "1"
+    },
+    {
+      "ID": "15",
+      "level": "15",
+      "Probability": "0.9",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "1"
+    },
+    {
+      "ID": "16",
+      "level": "16",
+      "Probability": "0.8",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "2"
+    },
+    {
+      "ID": "17",
+      "level": "17",
+      "Probability": "0.8",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "2"
+    },
+    {
+      "ID": "18",
+      "level": "18",
+      "Probability": "0.8",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "2"
+    },
+    {
+      "ID": "19",
+      "level": "19",
+      "Probability": "0.8",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "2"
+    },
+    {
+      "ID": "20",
+      "level": "20",
+      "Probability": "0.8",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "2"
+    },
+    {
+      "ID": "21",
+      "level": "21",
+      "Probability": "0.75",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "3"
+    },
+    {
+      "ID": "22",
+      "level": "22",
+      "Probability": "0.75",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "3"
+    },
+    {
+      "ID": "23",
+      "level": "23",
+      "Probability": "0.75",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "3"
+    },
+    {
+      "ID": "24",
+      "level": "24",
+      "Probability": "0.75",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "3"
+    },
+    {
+      "ID": "25",
+      "level": "25",
+      "Probability": "0.75",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "3"
+    },
+    {
+      "ID": "26",
+      "level": "26",
+      "Probability": "0.7",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "4"
+    },
+    {
+      "ID": "27",
+      "level": "27",
+      "Probability": "0.7",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "4"
+    },
+    {
+      "ID": "28",
+      "level": "28",
+      "Probability": "0.7",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "4"
+    },
+    {
+      "ID": "29",
+      "level": "29",
+      "Probability": "0.7",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "4"
+    },
+    {
+      "ID": "30",
+      "level": "30",
+      "Probability": "0.7",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "4"
+    },
+    {
+      "ID": "31",
+      "level": "31",
+      "Probability": "0.65",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "5"
+    },
+    {
+      "ID": "32",
+      "level": "32",
+      "Probability": "0.65",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "5"
+    },
+    {
+      "ID": "33",
+      "level": "33",
+      "Probability": "0.65",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "5"
+    },
+    {
+      "ID": "34",
+      "level": "34",
+      "Probability": "0.65",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "5"
+    },
+    {
+      "ID": "35",
+      "level": "35",
+      "Probability": "0.65",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "5"
+    },
+    {
+      "ID": "36",
+      "level": "36",
+      "Probability": "0.6",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "6"
+    },
+    {
+      "ID": "37",
+      "level": "37",
+      "Probability": "0.6",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "6"
+    },
+    {
+      "ID": "38",
+      "level": "38",
+      "Probability": "0.6",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "6"
+    },
+    {
+      "ID": "39",
+      "level": "39",
+      "Probability": "0.6",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "6"
+    },
+    {
+      "ID": "40",
+      "level": "40",
+      "Probability": "0.6",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "6"
+    },
+    {
+      "ID": "41",
+      "level": "41",
+      "Probability": "0.5",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "7"
+    },
+    {
+      "ID": "42",
+      "level": "42",
+      "Probability": "0.5",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "7"
+    },
+    {
+      "ID": "43",
+      "level": "43",
+      "Probability": "0.5",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "7"
+    },
+    {
+      "ID": "44",
+      "level": "44",
+      "Probability": "0.5",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "7"
+    },
+    {
+      "ID": "45",
+      "level": "45",
+      "Probability": "0.5",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "7"
+    },
+    {
+      "ID": "46",
+      "level": "46",
+      "Probability": "0.4",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "8"
+    },
+    {
+      "ID": "47",
+      "level": "47",
+      "Probability": "0.4",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "8"
+    },
+    {
+      "ID": "48",
+      "level": "48",
+      "Probability": "0.4",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "8"
+    },
+    {
+      "ID": "49",
+      "level": "49",
+      "Probability": "0.4",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "8"
+    },
+    {
+      "ID": "50",
+      "level": "50",
+      "Probability": "0.4",
+      "decrease": "1",
+      "Enhanced_protectionTicket": "8"
+    }
+  ]
+}

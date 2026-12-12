@@ -1,0 +1,57 @@
+.class final Lcom/dreamsky/model/AppUtils$i1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/dreamsky/model/AppUtils;->showGoogleScoreView(Ljava/lang/String;Lcom/dreamsky/model/VoidCallback;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Ljava/lang/String;
+
+.field final synthetic b:Lcom/dreamsky/model/VoidCallback;
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;Lcom/dreamsky/model/VoidCallback;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/dreamsky/model/AppUtils$i1;->a:Ljava/lang/String;
+
+    iput-object p2, p0, Lcom/dreamsky/model/AppUtils$i1;->b:Lcom/dreamsky/model/VoidCallback;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 3
+
+    .line 1
+    invoke-static {}, Lcom/dreamsky/model/AppUtils;->i()Lcom/dreamsky/model/GoogleCalls;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/dreamsky/model/AppUtils$i1;->a:Ljava/lang/String;
+
+    iget-object v2, p0, Lcom/dreamsky/model/AppUtils$i1;->b:Lcom/dreamsky/model/VoidCallback;
+
+    invoke-virtual {v0, v1, v2}, Lcom/dreamsky/model/GoogleCalls;->a(Ljava/lang/String;Lcom/dreamsky/model/VoidCallback;)V
+
+    return-void
+.end method

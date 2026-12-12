@@ -1,0 +1,383 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity700137783",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "panel_bg_1",
+        "position": [
+          480.0,
+          320.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          350.0,
+          300.0
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title",
+        "position": [
+          480.0,
+          445.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          72.0,
+          42.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "购买"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_2",
+        "position": [
+          480.0,
+          300.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          320.0,
+          240.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/img_general_hui.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_turn_icon",
+        "position": [
+          480.0,
+          382.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          32.0,
+          43.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/endless_playnum_icon_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_turn_bg",
+        "position": [
+          480.0,
+          322.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          100.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/endless_playnum_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_turn",
+        "position": [
+          480.0,
+          321.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          27.0,
+          28.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_coin_icon",
+        "position": [
+          448.0,
+          277.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          32.0,
+          32.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/battleEnd_coin.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_cost",
+        "position": [
+          449.0,
+          275.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          74.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "-123567"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_reduce",
+        "position": [
+          390.0,
+          322.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          50.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/endless_btn_sub_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/endless_btn_sub_1.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/endless_btn_sub_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_add",
+        "position": [
+          570.0,
+          322.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          50.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/endless_btn_add_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/endless_btn_add_1.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/endless_btn_add_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          641.0,
+          456.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_buy",
+        "position": [
+          480.0,
+          211.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          103.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "购买"
+          }
+        ]
+      }
+    ]
+  }
+}

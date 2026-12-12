@@ -1,0 +1,365 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "Sprite",
+        "name": "spr_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          530.0,
+          313.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "other/ui_vedio_ad_reward_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title",
+        "position": [
+          0.0,
+          136.467
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          80.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "视频奖励"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          256.0,
+          142.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_again",
+        "position": [
+          0.0,
+          -103.827
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          150.0,
+          56.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_2_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_2_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_2_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "再看一遍"
+          }
+        ]
+      },
+      {
+        "class": "SingleNode",
+        "name": "node_reward_1",
+        "position": [
+          -110.0,
+          5.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          0.0,
+          0.0
+        ],
+        "children": [
+          {
+            "class": "Sprite",
+            "name": "spr_icon_bg_1",
+            "position": [
+              0.0,
+              -21.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              346.0,
+              267.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "other/ui_vedio_ad_reward_icon_bg_1.png"
+              }
+            ]
+          },
+          {
+            "class": "Sprite",
+            "name": "spr_icon_1",
+            "position": [
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              74.0,
+              74.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_icon_diamond_1.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "lab_num_1",
+            "position": [
+              0.0,
+              -50.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              25.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "X2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "SingleNode",
+        "name": "node_reward_2",
+        "position": [
+          110.0,
+          5.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          0.0,
+          0.0
+        ],
+        "children": [
+          {
+            "class": "Sprite",
+            "name": "spr_icon_bg_1",
+            "position": [
+              0.0,
+              -21.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              346.0,
+              267.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "other/ui_vedio_ad_reward_icon_bg_1.png"
+              }
+            ]
+          },
+          {
+            "class": "Sprite",
+            "name": "spr_icon_1",
+            "position": [
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              74.0,
+              74.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_icon_diamond_1.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "lab_num_1",
+            "position": [
+              0.0,
+              -50.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              25.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "X2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

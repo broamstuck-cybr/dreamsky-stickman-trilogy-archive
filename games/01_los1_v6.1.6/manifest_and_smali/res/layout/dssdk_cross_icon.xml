@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@android:color/white" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/cross_app_icon" android:layout_width="80.0dip" android:layout_height="80.0dip" android:src="@drawable/dssdk_cross_icon" android:contentDescription="@android:string/ok" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="4.0">
+        <TextView android:textColor="@android:color/black" android:id="@id/cross_app_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@android:string/ok" />
+        <TextView android:textColor="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/dssdk_download_tips" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_weight="2.0">
+        <TextView android:textColor="@android:color/black" android:layout_gravity="center" android:id="@id/cross_coin_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/ok" android:drawableLeft="@drawable/dssdk_coin" android:drawablePadding="10.0dip" />
+        <Button android:textColor="@android:color/white" android:layout_gravity="center" android:id="@id/cross_app_download" android:layout_width="wrap_content" android:layout_height="25.0dip" android:layout_marginTop="10.0dip" android:text="@string/dssdk_btn_download" style="@style/button.style.center.red.sdk" />
+    </LinearLayout>
+</LinearLayout>

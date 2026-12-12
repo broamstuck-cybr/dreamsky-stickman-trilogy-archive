@@ -1,0 +1,53 @@
+{
+  "frames": {
+    "2003_A_effup/0000": {
+      "frame": "{{2,16},{14,10}}",
+      "offset": "{0,1}",
+      "rotated": false,
+      "sourceColorRect": "{{233,154},{14,10}}",
+      "sourceSize": "{480,320}"
+    },
+    "2003_A_effup/0001": {
+      "frame": "{{2,2},{14,12}}",
+      "offset": "{1,1}",
+      "rotated": false,
+      "sourceColorRect": "{{234,153},{14,12}}",
+      "sourceSize": "{480,320}"
+    },
+    "2003_A_effup/0002": {
+      "frame": "{{18,18},{10,14}}",
+      "offset": "{2,1}",
+      "rotated": false,
+      "sourceColorRect": "{{237,152},{10,14}}",
+      "sourceSize": "{480,320}"
+    },
+    "2003_A_effup/0003": {
+      "frame": "{{18,18},{10,14}}",
+      "offset": "{2,1}",
+      "rotated": false,
+      "sourceColorRect": "{{237,152},{10,14}}",
+      "sourceSize": "{480,320}"
+    },
+    "2003_A_effup/0004": {
+      "frame": "{{18,2},{12,14}}",
+      "offset": "{1,1}",
+      "rotated": false,
+      "sourceColorRect": "{{235,152},{12,14}}",
+      "sourceSize": "{480,320}"
+    },
+    "2003_A_effup/0005": {
+      "frame": "{{2,16},{14,10}}",
+      "offset": "{0,1}",
+      "rotated": false,
+      "sourceColorRect": "{{233,154},{14,10}}",
+      "sourceSize": "{480,320}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "2003_A_effup.png",
+    "size": "{32,64}",
+    "smartupdate": "$TexturePacker:SmartUpdate:02f59f7b80297b7593aece6d91c908ae:1/1$",
+    "textureFileName": "2003_A_effup.png"
+  }
+}

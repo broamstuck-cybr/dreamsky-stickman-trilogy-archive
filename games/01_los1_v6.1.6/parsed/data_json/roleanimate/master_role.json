@@ -1,0 +1,18 @@
+{
+  "frames": {
+    "master_role/0000": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "master_role.png",
+    "size": "{8,8}",
+    "smartupdate": "$TexturePacker:SmartUpdate:bce2d7ca40185e4d80e994a1b40516c3:1/1$",
+    "textureFileName": "master_role.png"
+  }
+}

@@ -1,0 +1,1441 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity44952375",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg",
+        "position": [
+          478.0,
+          323.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          890.0,
+          491.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/BG.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Node_Left",
+        "position": [
+          -1.0,
+          643.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          0.0,
+          0.0
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_Title",
+            "position": [
+              532.0,
+              -97.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              1.0,
+              0.5
+            ],
+            "size": [
+              101.0,
+              26.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "Button",
+            "name": "BTN_1",
+            "position": [
+              552.0,
+              -97.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              32.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/6.png"
+              },
+              {
+                "field": 2,
+                "path": "TimeLimitTask/ZhuGongNeng/6.png"
+              },
+              {
+                "field": 3,
+                "path": "common_res/ui_btn_info_1_1.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Play_Name",
+            "position": [
+              189.0,
+              -188.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              110.0,
+              28.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Huizhang",
+            "position": [
+              190.0,
+              -259.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              198.0,
+              154.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/HuiZhang/1.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Huizhang_Name",
+            "position": [
+              189.0,
+              -348.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              110.0,
+              28.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Jindu_Bg",
+            "position": [
+              192.0,
+              -387.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              171.0,
+              15.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/10.png"
+              }
+            ]
+          },
+          {
+            "class": "LoadingBar",
+            "name": "LOAD_Jindu",
+            "position": [
+              189.0,
+              -387.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              167.0,
+              11.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/9.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Jindu",
+            "position": [
+              187.0,
+              -386.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              55.0,
+              18.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Jifen_Text",
+            "position": [
+              184.0,
+              -415.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              1.0,
+              0.5
+            ],
+            "size": [
+              83.0,
+              21.0
+            ],
+            "color_rgba": [
+              255,
+              252,
+              249,
+              3
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Jifen_Num",
+            "position": [
+              186.0,
+              -415.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.5
+            ],
+            "size": [
+              83.0,
+              21.0
+            ],
+            "color_rgba": [
+              255,
+              252,
+              249,
+              3
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Higt",
+            "position": [
+              344.0,
+              -174.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              34.0,
+              21.0
+            ],
+            "color_rgba": [
+              255,
+              252,
+              249,
+              3
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Higt",
+            "position": [
+              484.0,
+              -162.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              91.0,
+              62.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/hui.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Jili_1",
+            "position": [
+              230.0,
+              -487.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              73.0,
+              18.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "Text Label"
+              },
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Jili_2",
+            "position": [
+              230.0,
+              -492.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              1.0
+            ],
+            "size": [
+              73.0,
+              18.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "Text Label"
+              },
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Right",
+        "position": [
+          958.0,
+          643.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          0.0,
+          0.0
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "IMG_Jifen",
+            "position": [
+              -891.0,
+              -98.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              30.0,
+              30.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/jifen.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_DJi_Title",
+            "position": [
+              -868.0,
+              -98.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.5
+            ],
+            "size": [
+              83.0,
+              21.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Dji_Num",
+            "position": [
+              -777.0,
+              -98.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.5
+            ],
+            "size": [
+              34.0,
+              21.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text"
+              }
+            ]
+          },
+          {
+            "class": "Button",
+            "name": "BTN_Back",
+            "position": [
+              -47.0,
+              -87.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              47.0,
+              47.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/4.png"
+              },
+              {
+                "field": 2,
+                "path": "common_res/ui_btn_close_1_2.png"
+              },
+              {
+                "field": 3,
+                "path": "common_res/ui_btn_close_1_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Rank",
+            "position": [
+              -236.0,
+              -156.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              65.0,
+              53.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/Rank.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Rank",
+            "position": [
+              -236.0,
+              -183.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              83.0,
+              21.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Store",
+            "position": [
+              -111.0,
+              -151.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              65.0,
+              53.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/Mall.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Store",
+            "position": [
+              -112.0,
+              -183.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              83.0,
+              21.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Saiji",
+            "position": [
+              -745.0,
+              -507.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              1.0,
+              0.5
+            ],
+            "size": [
+              101.0,
+              26.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Guang",
+            "position": [
+              -212.0,
+              -566.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              394.0,
+              58.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/7.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Jiangli_Icon_1",
+            "position": [
+              -194.0,
+              -478.0
+            ],
+            "scale": [
+              0.7,
+              0.7
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              74.0,
+              74.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/8.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Jiangli_M",
+            "position": [
+              -194.0,
+              -477.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              74.0,
+              74.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/HB.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Jiangli_Num_0",
+            "position": [
+              -169.0,
+              -491.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              1.0,
+              0.5
+            ],
+            "size": [
+              64.0,
+              20.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "Button",
+            "name": "BTN_Lingqu",
+            "position": [
+              -193.0,
+              -527.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              103.01,
+              34.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_btn_1_1.png"
+              },
+              {
+                "field": 2,
+                "path": "common_res/ui_btn_1_2.png"
+              },
+              {
+                "field": 3,
+                "path": "common_res/ui_btn_1_2.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Yilingqu",
+            "position": [
+              -193.0,
+              -526.0
+            ],
+            "scale": [
+              0.905,
+              1.173
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              73.0,
+              18.0
+            ],
+            "color_rgba": [
+              255,
+              255,
+              232,
+              205
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "Text Label"
+              },
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Jiangli_Icon_2",
+            "position": [
+              -95.0,
+              -479.0
+            ],
+            "scale": [
+              0.7,
+              0.7
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              74.0,
+              74.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/8.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_Jiangli_Z",
+            "position": [
+              -97.0,
+              -478.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              74.0,
+              74.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "TimeLimitTask/ZhuGongNeng/ZS.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Jiangli_Num",
+            "position": [
+              -68.0,
+              -491.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              1.0,
+              0.5
+            ],
+            "size": [
+              64.0,
+              20.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_Kehuoqu",
+            "position": [
+              -98.0,
+              -524.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              73.0,
+              18.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "Text Label"
+              },
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Time_Name",
+        "position": [
+          771.0,
+          544.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Time",
+        "position": [
+          774.0,
+          544.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Icon_1",
+        "position": [
+          407.0,
+          394.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          99.0,
+          78.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/lei_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Icon_2",
+        "position": [
+          537.0,
+          393.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          99.0,
+          78.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/lei_3.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Icon_3",
+        "position": [
+          666.0,
+          393.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          99.0,
+          78.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/lei_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Icon_4",
+        "position": [
+          797.0,
+          394.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          99.0,
+          78.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/lei_7.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Icon_5",
+        "position": [
+          409.0,
+          276.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          99.0,
+          78.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/lei_6.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Icon_6",
+        "position": [
+          538.0,
+          276.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          99.0,
+          78.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/lei_4.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Icon_7",
+        "position": [
+          666.0,
+          276.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          99.0,
+          78.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/lei_5.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Leixing_1",
+        "position": [
+          406.0,
+          343.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Leixing_2",
+        "position": [
+          536.0,
+          342.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Leixing_3",
+        "position": [
+          665.0,
+          341.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Leixing_4",
+        "position": [
+          797.0,
+          342.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Leixing_5",
+        "position": [
+          406.0,
+          225.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Leixing_6",
+        "position": [
+          537.0,
+          225.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Leixing_7",
+        "position": [
+          665.0,
+          225.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "table": "sqlite_sequence",
+  "row_count": 4,
+  "rows": [
+    {
+      "name": "virtualitem",
+      "seq": 6
+    },
+    {
+      "name": "backpack",
+      "seq": 0
+    },
+    {
+      "name": "mission_heros",
+      "seq": 0
+    },
+    {
+      "name": "role",
+      "seq": 14
+    }
+  ]
+}

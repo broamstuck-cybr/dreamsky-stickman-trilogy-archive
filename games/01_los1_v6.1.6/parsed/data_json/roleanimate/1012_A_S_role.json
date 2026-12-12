@@ -1,0 +1,25 @@
+{
+  "frames": {
+    "1012_A_S_role/0000": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-479.5,319.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{960,640}"
+    },
+    "1012_A_S_role/0001": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-479.5,319.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{960,640}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "1012_A_S_role.png",
+    "size": "{8,8}",
+    "smartupdate": "$TexturePacker:SmartUpdate:8f828a6062d94402d0ebf6f708928b0f:1/1$",
+    "textureFileName": "1012_A_S_role.png"
+  }
+}

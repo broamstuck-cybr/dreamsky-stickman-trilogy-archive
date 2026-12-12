@@ -1,0 +1,42 @@
+{
+  "table": "ai",
+  "row_count": 6,
+  "rows": [
+    {
+      "serial": 1,
+      "id": "AIID",
+      "ainode": "AI节点（大类型行为）",
+      "probility": "概率"
+    },
+    {
+      "serial": 2,
+      "id": "id",
+      "ainode": "ainode",
+      "probility": "probility"
+    },
+    {
+      "serial": 3,
+      "id": "1",
+      "ainode": "4",
+      "probility": "100"
+    },
+    {
+      "serial": 4,
+      "id": "2",
+      "ainode": "4",
+      "probility": "100"
+    },
+    {
+      "serial": 5,
+      "id": "3",
+      "ainode": "4;5",
+      "probility": "70;30"
+    },
+    {
+      "serial": 6,
+      "id": "4",
+      "ainode": "4",
+      "probility": "100"
+    }
+  ]
+}

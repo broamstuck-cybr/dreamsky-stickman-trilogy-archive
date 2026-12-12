@@ -1,0 +1,88 @@
+{
+  "frames": {
+    "heidong_00000.png": {
+      "frame": "{{296,0},{71,73}}",
+      "offset": "{1,1}",
+      "rotated": false,
+      "sourceColorRect": "{{3,0},{71,73}}",
+      "sourceSize": "{75,75}"
+    },
+    "heidong_00001.png": {
+      "frame": "{{509,0},{73,71}}",
+      "offset": "{1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{2,1},{73,71}}",
+      "sourceSize": "{75,75}"
+    },
+    "heidong_00002.png": {
+      "frame": "{{438,0},{73,71}}",
+      "offset": "{0,1}",
+      "rotated": true,
+      "sourceColorRect": "{{1,1},{73,71}}",
+      "sourceSize": "{75,75}"
+    },
+    "heidong_00003.png": {
+      "frame": "{{722,0},{71,71}}",
+      "offset": "{-1,2}",
+      "rotated": false,
+      "sourceColorRect": "{{1,0},{71,71}}",
+      "sourceSize": "{75,75}"
+    },
+    "heidong_00004.png": {
+      "frame": "{{223,0},{73,73}}",
+      "offset": "{-1,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{0,2},{73,73}}",
+      "sourceSize": "{75,75}"
+    },
+    "heidong_00005.png": {
+      "frame": "{{75,0},{75,73}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{0,1},{75,73}}",
+      "sourceSize": "{75,75}"
+    },
+    "heidong_00006.png": {
+      "frame": "{{0,0},{75,73}}",
+      "offset": "{0,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{0,2},{75,73}}",
+      "sourceSize": "{75,75}"
+    },
+    "heidong_00007.png": {
+      "frame": "{{367,0},{73,71}}",
+      "offset": "{0,0}",
+      "rotated": true,
+      "sourceColorRect": "{{1,2},{73,71}}",
+      "sourceSize": "{75,75}"
+    },
+    "heidong_00008.png": {
+      "frame": "{{651,0},{71,71}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{2,2},{71,71}}",
+      "sourceSize": "{75,75}"
+    },
+    "heidong_00009.png": {
+      "frame": "{{580,0},{71,71}}",
+      "offset": "{0,1}",
+      "rotated": false,
+      "sourceColorRect": "{{2,1},{71,71}}",
+      "sourceSize": "{75,75}"
+    },
+    "heidong_00010.png": {
+      "frame": "{{150,0},{73,73}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{1,1},{73,73}}",
+      "sourceSize": "{75,75}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "chuansongmen.png",
+    "size": "{793,73}",
+    "smartupdate": "$TexturePacker:SmartUpdate:ee46cc4691c78a015a525f4787298c12:6e2be14cb376daea08db62e9f43d4fa0:7c40943f6cb9fcd6ead7c38dca3535b0$",
+    "textureFileName": "chuansongmen.png"
+  }
+}

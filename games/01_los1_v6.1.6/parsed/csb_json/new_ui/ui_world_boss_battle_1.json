@@ -1,0 +1,777 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "layout_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          767.0,
+          443.0
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "spr_bg_1",
+        "position": [
+          0.0,
+          -15.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          744.0,
+          386.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/battle1.png"
+          }
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "spr_bg_3",
+        "position": [
+          -162.635,
+          -93.743
+        ],
+        "scale": [
+          0.6,
+          0.6
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          517.0,
+          179.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/battle9.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_4",
+        "position": [
+          195.0,
+          10.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          335.0,
+          311.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_6.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title_1",
+        "position": [
+          97.5,
+          199.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          195.0,
+          26.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "BOSS HURT RANK"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_info",
+        "position": [
+          122.818,
+          199.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          32.0,
+          32.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_info_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_info_1_1.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_info_1_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          375.254,
+          212.186
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "spr_loading_boss_hp_bg_1",
+        "position": [
+          -185.0,
+          -180.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          246.0,
+          24.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/battle11.png"
+          }
+        ]
+      },
+      {
+        "class": "LoadingBar",
+        "name": "loading_boss_hp_1",
+        "position": [
+          -185.0,
+          -180.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          246.0,
+          24.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/battle12.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_boss_hp_title_1",
+        "position": [
+          -290.0,
+          -180.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          27.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "HP:"
+          },
+          {
+            "field": 4,
+            "value": "HP:"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_boss_hp_1",
+        "position": [
+          -170.0,
+          -180.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          41.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "100%"
+          },
+          {
+            "field": 4,
+            "value": "100%"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_battle_1",
+        "position": [
+          195.0,
+          -172.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          111.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_2_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_2_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_2_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "立即复活"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_rank_title_1",
+        "position": [
+          69.0,
+          145.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          51.0,
+          21.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "RANK"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_name_title_1",
+        "position": [
+          197.508,
+          145.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          53.0,
+          21.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "NAME"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_hurt_title_1",
+        "position": [
+          309.999,
+          145.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          50.0,
+          21.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "HURT"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_my_rank_title_1",
+        "position": [
+          123.0,
+          -130.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          68.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "My Rank:"
+          },
+          {
+            "field": 4,
+            "value": "My Rank:"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_my_rank_1",
+        "position": [
+          128.0,
+          -130.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          36.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "9999"
+          },
+          {
+            "field": 4,
+            "value": "9999"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_my_hurt_title_1",
+        "position": [
+          289.999,
+          -130.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          61.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "My Hurt:"
+          },
+          {
+            "field": 4,
+            "value": "My Hurt:"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_my_hurt_1",
+        "position": [
+          294.999,
+          -130.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          55.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "0.999%"
+          },
+          {
+            "field": 4,
+            "value": "0.999%"
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "layout_scor_1",
+        "position": [
+          33.0,
+          -110.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          323.0,
+          238.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_5.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_boss_icon_1",
+        "position": [
+          -202.0,
+          61.999
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          319.0,
+          194.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/400011.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_relive_spend_num_1",
+        "position": [
+          180.52,
+          -208.305
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          23.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "20"
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "img_relive_spend_type_1",
+            "position": [
+              41.0,
+              13.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              25.0,
+              25.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_icon_diamond_1.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_relive_time_title_1",
+        "position": [
+          321.0,
+          -173.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          49.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "Relive:"
+          },
+          {
+            "field": 4,
+            "value": "Relive:"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_relive_time_1",
+        "position": [
+          326.0,
+          -172.997
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          26.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "20s"
+          },
+          {
+            "field": 4,
+            "value": "20s"
+          }
+        ]
+      }
+    ]
+  }
+}

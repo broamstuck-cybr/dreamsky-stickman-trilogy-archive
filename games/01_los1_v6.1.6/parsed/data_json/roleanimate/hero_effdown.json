@@ -1,0 +1,60 @@
+{
+  "frames": {
+    "hero_effdown/0000": {
+      "frame": "{{2,2},{54,16}}",
+      "offset": "{0,-37}",
+      "rotated": true,
+      "sourceColorRect": "{{98,154},{54,16}}",
+      "sourceSize": "{250,250}"
+    },
+    "hero_effdown/0001": {
+      "frame": "{{2,2},{54,16}}",
+      "offset": "{0,-37}",
+      "rotated": true,
+      "sourceColorRect": "{{98,154},{54,16}}",
+      "sourceSize": "{250,250}"
+    },
+    "hero_effdown/0002": {
+      "frame": "{{2,2},{54,16}}",
+      "offset": "{0,-37}",
+      "rotated": true,
+      "sourceColorRect": "{{98,154},{54,16}}",
+      "sourceSize": "{250,250}"
+    },
+    "hero_effdown/0003": {
+      "frame": "{{2,2},{54,16}}",
+      "offset": "{0,-37}",
+      "rotated": true,
+      "sourceColorRect": "{{98,154},{54,16}}",
+      "sourceSize": "{250,250}"
+    },
+    "hero_effdown/0004": {
+      "frame": "{{2,2},{54,16}}",
+      "offset": "{0,-37}",
+      "rotated": true,
+      "sourceColorRect": "{{98,154},{54,16}}",
+      "sourceSize": "{250,250}"
+    },
+    "hero_effdown/0005": {
+      "frame": "{{2,2},{54,16}}",
+      "offset": "{0,-37}",
+      "rotated": true,
+      "sourceColorRect": "{{98,154},{54,16}}",
+      "sourceSize": "{250,250}"
+    },
+    "hero_effdown/0006": {
+      "frame": "{{2,2},{54,16}}",
+      "offset": "{0,-37}",
+      "rotated": true,
+      "sourceColorRect": "{{98,154},{54,16}}",
+      "sourceSize": "{250,250}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "hero_effdown.png",
+    "size": "{32,64}",
+    "smartupdate": "$TexturePacker:SmartUpdate:058a8d82d8406350cb0fad78c499263d:1/1$",
+    "textureFileName": "hero_effdown.png"
+  }
+}

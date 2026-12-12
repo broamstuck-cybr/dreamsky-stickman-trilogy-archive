@@ -1,0 +1,214 @@
+{
+  "frames": {
+    "lei_tx0002.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 0,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0004.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 402,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0006.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 804,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0008.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 1206,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0010.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 1608,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0012.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 0,
+      "y": 302,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0014.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 402,
+      "y": 302,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0016.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 804,
+      "y": 302,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0018.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 1206,
+      "y": 302,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0020.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 1608,
+      "y": 302,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0022.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 0,
+      "y": 604,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0024.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 402,
+      "y": 604,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0026.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 804,
+      "y": 604,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0028.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 1206,
+      "y": 604,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0030.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 1608,
+      "y": 604,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0032.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 0,
+      "y": 906,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0034.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 402,
+      "y": 906,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0036.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 804,
+      "y": 906,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0038.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 1206,
+      "y": 906,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "lei_tx0040.png": {
+      "width": 400,
+      "height": 300,
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "x": 1608,
+      "y": 906,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    }
+  },
+  "metadata": {
+    "format": 0,
+    "textureFileName": "home_lightning0.png",
+    "realTextureFileName": "home_lightning0.png",
+    "size": "{2048,2048}"
+  },
+  "texture": {
+    "width": 2048,
+    "height": 2048
+  }
+}

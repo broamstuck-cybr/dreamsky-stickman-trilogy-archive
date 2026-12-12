@@ -1,0 +1,172 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity525236515",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      1650.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_4",
+        "position": [
+          986.0,
+          132.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          552.0,
+          265.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/g_960x640_4.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_4",
+        "position": [
+          926.0,
+          338.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          150.0,
+          30.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ArmatureNode",
+        "name": "arm_1",
+        "position": [
+          918.269,
+          259.287
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          0.0,
+          0.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "",
+            "plist": "MainCity/arenaentrance.ExportJson"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Animation1"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_LAB_4",
+        "position": [
+          926.0,
+          175.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          76.0,
+          27.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/Event.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_4",
+        "position": [
+          931.0,
+          241.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          200.0,
+          200.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/touming.png"
+          },
+          {
+            "field": 2,
+            "path": "MainCity/touming.png"
+          },
+          {
+            "field": 3,
+            "path": "MainCity/touming.png"
+          }
+        ]
+      }
+    ]
+  }
+}

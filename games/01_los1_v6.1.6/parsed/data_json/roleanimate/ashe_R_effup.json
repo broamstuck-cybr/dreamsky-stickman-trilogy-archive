@@ -1,0 +1,144 @@
+{
+  "frames": {
+    "ashe_R_effup/0000": {
+      "frame": "{{126,2},{502,34}}",
+      "offset": "{244,0}",
+      "rotated": true,
+      "sourceColorRect": "{{493,143},{502,34}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0001": {
+      "frame": "{{64,2},{504,60}}",
+      "offset": "{243,-1}",
+      "rotated": true,
+      "sourceColorRect": "{{491,131},{504,60}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0002": {
+      "frame": "{{2,508},{1,1}}",
+      "offset": "{-499.5,159.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0003": {
+      "frame": "{{2,2},{504,60}}",
+      "offset": "{243,-1}",
+      "rotated": true,
+      "sourceColorRect": "{{491,131},{504,60}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0004": {
+      "frame": "{{2,2},{504,60}}",
+      "offset": "{243,-1}",
+      "rotated": true,
+      "sourceColorRect": "{{491,131},{504,60}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0005": {
+      "frame": "{{2,508},{1,1}}",
+      "offset": "{-499.5,159.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0006": {
+      "frame": "{{126,2},{502,34}}",
+      "offset": "{244,0}",
+      "rotated": true,
+      "sourceColorRect": "{{493,143},{502,34}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0007": {
+      "frame": "{{126,2},{502,34}}",
+      "offset": "{244,0}",
+      "rotated": true,
+      "sourceColorRect": "{{493,143},{502,34}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0008": {
+      "frame": "{{162,2},{500,16}}",
+      "offset": "{245,0}",
+      "rotated": true,
+      "sourceColorRect": "{{495,152},{500,16}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0009": {
+      "frame": "{{162,2},{500,16}}",
+      "offset": "{245,0}",
+      "rotated": true,
+      "sourceColorRect": "{{495,152},{500,16}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0010": {
+      "frame": "{{2,508},{1,1}}",
+      "offset": "{-499.5,159.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0011": {
+      "frame": "{{162,2},{500,16}}",
+      "offset": "{245,0}",
+      "rotated": true,
+      "sourceColorRect": "{{495,152},{500,16}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0012": {
+      "frame": "{{162,2},{500,16}}",
+      "offset": "{245,0}",
+      "rotated": true,
+      "sourceColorRect": "{{495,152},{500,16}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0013": {
+      "frame": "{{180,2},{482,12}}",
+      "offset": "{239,0}",
+      "rotated": true,
+      "sourceColorRect": "{{498,154},{482,12}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0014": {
+      "frame": "{{180,2},{482,12}}",
+      "offset": "{239,0}",
+      "rotated": true,
+      "sourceColorRect": "{{498,154},{482,12}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0015": {
+      "frame": "{{2,508},{1,1}}",
+      "offset": "{-499.5,159.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0016": {
+      "frame": "{{2,508},{1,1}}",
+      "offset": "{-499.5,159.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0017": {
+      "frame": "{{180,2},{482,12}}",
+      "offset": "{239,0}",
+      "rotated": true,
+      "sourceColorRect": "{{498,154},{482,12}}",
+      "sourceSize": "{1000,320}"
+    },
+    "ashe_R_effup/0018": {
+      "frame": "{{180,2},{482,12}}",
+      "offset": "{239,0}",
+      "rotated": true,
+      "sourceColorRect": "{{498,154},{482,12}}",
+      "sourceSize": "{1000,320}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "ashe_R_effup.png",
+    "size": "{256,512}",
+    "smartupdate": "$TexturePacker:SmartUpdate:1a2e2ccda832f0dc09d5656b8229edcf:1/1$",
+    "textureFileName": "ashe_R_effup.png"
+  }
+}

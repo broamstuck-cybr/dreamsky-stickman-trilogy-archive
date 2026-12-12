@@ -1,0 +1,125 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity1022606026",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "LAY_DiBanSize",
+        "position": [
+          -3.0,
+          10.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          960.0,
+          640.0
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Light",
+        "position": [
+          499.0,
+          330.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          250.0,
+          250.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/guang.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_wizard",
+        "position": [
+          498.0,
+          330.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          150.0,
+          280.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/em2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_upgrade",
+        "position": [
+          509.0,
+          234.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          200.0,
+          30.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/up.png"
+          }
+        ]
+      }
+    ]
+  }
+}

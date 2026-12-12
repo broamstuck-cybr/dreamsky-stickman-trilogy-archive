@@ -1,0 +1,279 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "layout_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          767.0,
+          443.0
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "spr_bg_2",
+        "position": [
+          0.0,
+          25.0
+        ],
+        "scale": [
+          0.9,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          805.0,
+          307.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "devil_crack/ui_devil_crack_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          375.254,
+          212.186
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_info",
+        "position": [
+          100.0,
+          200.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          32.0,
+          32.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_info_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_info_1_1.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_info_1_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title_1",
+        "position": [
+          0.0,
+          200.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          88.0,
+          26.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "魔界裂缝"
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "layout_page_1",
+        "position": [
+          -350.0,
+          -120.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          700.0,
+          300.0
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_tips_1",
+        "position": [
+          0.0,
+          145.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          160.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "每日重置关卡进度"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_composite_1",
+        "position": [
+          325.708,
+          135.546
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          62.0,
+          57.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "devil_crack/ui_devil_crack_composite_btn_1.png"
+          },
+          {
+            "field": 2,
+            "path": "devil_crack/ui_devil_crack_composite_btn_1.png"
+          },
+          {
+            "field": 3,
+            "path": "devil_crack/ui_devil_crack_composite_btn_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_composite_1",
+            "position": [
+              31.0,
+              5.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              18.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "合成"
+              },
+              {
+                "field": 4,
+                "value": "合成"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

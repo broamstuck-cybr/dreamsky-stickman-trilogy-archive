@@ -1,0 +1,593 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "Sprite",
+        "name": "ui_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          841.0,
+          500.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Share/ui_share_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title_1",
+        "position": [
+          0.0,
+          225.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          44.0,
+          26.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "分享"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title_2",
+        "position": [
+          -372.0,
+          145.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          312.0,
+          31.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "分享专属链接，获得钻石！"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_rule_title_1",
+        "position": [
+          -372.0,
+          100.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          100.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "具体规则："
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_rule_1",
+        "position": [
+          -368.08,
+          -129.68
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          485.0,
+          213.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "resources": [
+          {
+            "field": 4,
+            "path": "",
+            "plist": "Text",
+            "resource_type": -1023300049
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_today_num_title_1",
+        "position": [
+          287.0,
+          102.371
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          102.0,
+          20.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "今日点击次数"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_today_num_1",
+        "position": [
+          287.0,
+          70.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          12.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_touch_reward_title_1",
+        "position": [
+          287.0,
+          5.505
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          119.0,
+          20.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "可领取点击奖励"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_touch_reward_num_1",
+        "position": [
+          274.0,
+          -27.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          23.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "50"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_touch_reward_icon_1",
+        "position": [
+          359.001,
+          -25.005
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          30.0,
+          30.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_icon_diamond_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_down_reward_title_1",
+        "position": [
+          287.0,
+          -90.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          119.0,
+          20.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "可领取下载奖励"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_down_reward_num_1",
+        "position": [
+          225.471,
+          -122.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          12.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_down_reward_icon_1",
+        "position": [
+          260.0,
+          -120.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          30.0,
+          30.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_icon_diamond_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_down_reward_num_2",
+        "position": [
+          320.651,
+          -121.782
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          12.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_down_reward_icon_2",
+        "position": [
+          359.001,
+          -119.289
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          30.0,
+          30.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Share/passport.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          408.0,
+          236.999
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_share",
+        "position": [
+          -140.0,
+          -180.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          144.0,
+          53.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "分享连接"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_recive",
+        "position": [
+          287.0,
+          -180.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          144.0,
+          53.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "领取奖励"
+          }
+        ]
+      }
+    ]
+  }
+}

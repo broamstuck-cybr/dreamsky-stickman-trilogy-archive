@@ -1,0 +1,66 @@
+{
+  "table": "Rank_Rewards",
+  "row_count": 12,
+  "rows": [
+    {
+      "id": "ID",
+      "Ranking": "名次",
+      "reward": "奖励"
+    },
+    {
+      "id": "id",
+      "Ranking": "Ranking",
+      "reward": "reward"
+    },
+    {
+      "id": "1",
+      "Ranking": "1",
+      "reward": "30000"
+    },
+    {
+      "id": "2",
+      "Ranking": "2",
+      "reward": "25000"
+    },
+    {
+      "id": "3",
+      "Ranking": "3",
+      "reward": "20000"
+    },
+    {
+      "id": "4",
+      "Ranking": "4",
+      "reward": "10000"
+    },
+    {
+      "id": "5",
+      "Ranking": "5",
+      "reward": "8000"
+    },
+    {
+      "id": "6",
+      "Ranking": "6",
+      "reward": "6000"
+    },
+    {
+      "id": "7",
+      "Ranking": "7",
+      "reward": "5000"
+    },
+    {
+      "id": "8",
+      "Ranking": "8",
+      "reward": "4000"
+    },
+    {
+      "id": "9",
+      "Ranking": "9",
+      "reward": "3000"
+    },
+    {
+      "id": "10",
+      "Ranking": "10",
+      "reward": "2000"
+    }
+  ]
+}

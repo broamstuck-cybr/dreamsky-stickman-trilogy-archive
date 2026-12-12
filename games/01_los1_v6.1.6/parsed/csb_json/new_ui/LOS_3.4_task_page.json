@@ -1,0 +1,211 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity194216495",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_Hui",
+        "position": [
+          477.0,
+          320.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          960.0,
+          640.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/Zong/huidi.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg",
+        "position": [
+          496.0,
+          306.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          810.0,
+          400.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/Zong/7.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg_1",
+        "position": [
+          495.0,
+          287.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          763.0,
+          340.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/Zong/3.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Title",
+        "position": [
+          117.0,
+          485.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          110.0,
+          28.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Tiao",
+        "position": [
+          470.0,
+          465.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          715.0,
+          3.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/Zong/15.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_1",
+        "position": [
+          860.0,
+          484.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/ZhuGongNeng/4.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ScrollView",
+        "name": "SCR_1",
+        "position": [
+          114.0,
+          117.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          763.0,
+          340.0
+        ]
+      }
+    ]
+  }
+}

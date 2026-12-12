@@ -1,0 +1,95 @@
+.class final Lcom/dreamsky/model/AppUtils$b0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/dreamsky/model/FacebookCalls$LoginCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/dreamsky/model/AppUtils;->a(Lcom/dreamsky/model/ArgCallback;[Ljava/lang/String;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/dreamsky/model/ArgCallback;
+
+
+# direct methods
+.method constructor <init>(Lcom/dreamsky/model/ArgCallback;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/dreamsky/model/AppUtils$b0;->a:Lcom/dreamsky/model/ArgCallback;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/facebook/login/LoginResult;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lcom/dreamsky/model/AppUtils$b0;->a:Lcom/dreamsky/model/ArgCallback;
+
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-interface {p1, v0}, Lcom/dreamsky/model/ArgCallback;->callback(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public onCancel()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/dreamsky/model/AppUtils$b0;->a:Lcom/dreamsky/model/ArgCallback;
+
+    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-interface {v0, v1}, Lcom/dreamsky/model/ArgCallback;->callback(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public onError(Lcom/facebook/FacebookException;)V
+    .locals 2
+
+    .line 1
+    invoke-static {}, Lcom/dreamsky/model/AppUtils;->p()Lorg/slf4j/Logger;
+
+    move-result-object v0
+
+    const-string v1, "Exception"
+
+    invoke-interface {v0, v1, p1}, Lorg/slf4j/Logger;->warn(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 2
+    iget-object p1, p0, Lcom/dreamsky/model/AppUtils$b0;->a:Lcom/dreamsky/model/ArgCallback;
+
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-interface {p1, v0}, Lcom/dreamsky/model/ArgCallback;->callback(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic onSuccess(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/facebook/login/LoginResult;
+
+    invoke-virtual {p0, p1}, Lcom/dreamsky/model/AppUtils$b0;->a(Lcom/facebook/login/LoginResult;)V
+
+    return-void
+.end method

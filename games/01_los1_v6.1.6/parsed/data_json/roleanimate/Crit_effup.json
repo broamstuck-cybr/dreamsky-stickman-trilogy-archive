@@ -1,0 +1,151 @@
+{
+  "frames": {
+    "Crit_effup/0000": {
+      "frame": "{{2,2},{398,224}}",
+      "offset": "{-1,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{0,14},{398,224}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0001": {
+      "frame": "{{2,228},{298,166}}",
+      "offset": "{-2,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{49,43},{298,166}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0002": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0003": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0004": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0005": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0006": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0007": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0008": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0009": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0010": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0011": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0012": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0013": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0014": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0015": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0016": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0017": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0018": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    },
+    "Crit_effup/0019": {
+      "frame": "{{402,2},{1,1}}",
+      "offset": "{-199.5,124.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{400,250}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "Crit_effup.png",
+    "size": "{512,512}",
+    "smartupdate": "$TexturePacker:SmartUpdate:b88be92dcb115fd5814b54b0c65428af:1/1$",
+    "textureFileName": "Crit_effup.png"
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity471824695",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_huidi",
+        "position": [
+          481.0,
+          321.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          960.0,
+          640.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/touming.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg_hei",
+        "position": [
+          480.0,
+          312.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          225.0,
+          288.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/img_general_black.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_Close",
+        "position": [
+          580.0,
+          448.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/btnClose0001.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_hui",
+        "position": [
+          480.0,
+          300.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          220.0,
+          253.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/IMG_hui.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Title",
+        "position": [
+          479.0,
+          439.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          73.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "Text Label"
+          },
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Item_BG",
+        "position": [
+          416.0,
+          366.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          80.0,
+          80.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/item_black_cell.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Item_icon",
+        "position": [
+          416.0,
+          366.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          80.0,
+          80.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/item_black_cell.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_name",
+        "position": [
+          468.0,
+          392.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          64.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "物品名称"
+          },
+          {
+            "field": 4,
+            "value": "物品名称"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Num",
+        "position": [
+          468.0,
+          367.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          57.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "数量：1"
+          },
+          {
+            "field": 4,
+            "value": "数量：1"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Price",
+        "position": [
+          468.0,
+          342.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          48.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "单价："
+          },
+          {
+            "field": 4,
+            "value": "单价："
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Icon",
+        "position": [
+          522.0,
+          342.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          20.0,
+          20.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/battleEnd_coin.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Price_Num",
+        "position": [
+          534.0,
+          342.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          54.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "999999"
+          },
+          {
+            "field": 4,
+            "value": "999999"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Xian",
+        "position": [
+          479.0,
+          314.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          213.0,
+          2.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/IMG_xian.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_1",
+        "position": [
+          379.0,
+          300.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          1.0
+        ],
+        "size": [
+          50.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          120,
+          120,
+          120
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "qwqwe"
+          },
+          {
+            "field": 4,
+            "value": "qwqwe"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_2",
+        "position": [
+          379.0,
+          265.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          35.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          120,
+          120,
+          120
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "text1"
+          },
+          {
+            "field": 4,
+            "value": "text1"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_3",
+        "position": [
+          379.0,
+          240.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          35.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          120,
+          120,
+          120
+        ],
+        "resources": [
+          {
+            "field": 3,
+            "path": "999999"
+          },
+          {
+            "field": 4,
+            "path": "999999"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_4",
+        "position": [
+          379.0,
+          215.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          35.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          120,
+          120,
+          120
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "text3"
+          },
+          {
+            "field": 4,
+            "value": "text3"
+          }
+        ]
+      }
+    ]
+  }
+}

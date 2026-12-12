@@ -1,0 +1,41 @@
+{
+  "table": "virtualitem",
+  "row_count": 7,
+  "rows": [
+    {
+      "serial": 1,
+      "itemid": "1",
+      "num": "440000"
+    },
+    {
+      "serial": 2,
+      "itemid": "2",
+      "num": "8800"
+    },
+    {
+      "serial": 4,
+      "itemid": "4",
+      "num": "0"
+    },
+    {
+      "serial": 5,
+      "itemid": "5454",
+      "num": "0"
+    },
+    {
+      "serial": 6,
+      "itemid": "5455",
+      "num": "0"
+    },
+    {
+      "serial": 7,
+      "itemid": "5456",
+      "num": "0"
+    },
+    {
+      "serial": 8,
+      "itemid": "5453",
+      "num": "0"
+    }
+  ]
+}

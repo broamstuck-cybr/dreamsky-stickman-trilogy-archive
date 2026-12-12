@@ -1,0 +1,44 @@
+{
+  "frames": {
+    "cg01.png": {
+      "width": 124,
+      "height": 74,
+      "originalWidth": 124,
+      "originalHeight": 74,
+      "x": 0,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "guang02.png": {
+      "width": 300,
+      "height": 300,
+      "originalWidth": 300,
+      "originalHeight": 300,
+      "x": 124,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "guang01.png": {
+      "width": 300,
+      "height": 300,
+      "originalWidth": 300,
+      "originalHeight": 300,
+      "x": 424,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    }
+  },
+  "metadata": {
+    "format": 0,
+    "textureFileName": "NewAnimation-guang020.png",
+    "realTextureFileName": "NewAnimation-guang020.png",
+    "size": "{1024,1024}"
+  },
+  "texture": {
+    "width": 1024,
+    "height": 1024
+  }
+}

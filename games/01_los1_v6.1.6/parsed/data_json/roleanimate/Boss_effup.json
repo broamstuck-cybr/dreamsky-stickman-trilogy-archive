@@ -1,0 +1,102 @@
+{
+  "frames": {
+    "Boss_effup/0000": {
+      "frame": "{{2,60},{74,54}}",
+      "offset": "{0,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{88,123},{74,54}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0001": {
+      "frame": "{{2,60},{74,54}}",
+      "offset": "{0,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{88,123},{74,54}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0002": {
+      "frame": "{{2,60},{74,54}}",
+      "offset": "{0,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{88,123},{74,54}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0003": {
+      "frame": "{{2,60},{74,54}}",
+      "offset": "{0,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{88,123},{74,54}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0004": {
+      "frame": "{{2,60},{74,54}}",
+      "offset": "{0,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{88,123},{74,54}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0005": {
+      "frame": "{{2,60},{74,54}}",
+      "offset": "{0,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{88,123},{74,54}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0006": {
+      "frame": "{{2,2},{74,56}}",
+      "offset": "{0,-23}",
+      "rotated": false,
+      "sourceColorRect": "{{88,120},{74,56}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0007": {
+      "frame": "{{2,2},{74,56}}",
+      "offset": "{0,-23}",
+      "rotated": false,
+      "sourceColorRect": "{{88,120},{74,56}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0008": {
+      "frame": "{{2,2},{74,56}}",
+      "offset": "{0,-23}",
+      "rotated": false,
+      "sourceColorRect": "{{88,120},{74,56}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0009": {
+      "frame": "{{2,2},{74,56}}",
+      "offset": "{0,-23}",
+      "rotated": false,
+      "sourceColorRect": "{{88,120},{74,56}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0010": {
+      "frame": "{{2,2},{74,56}}",
+      "offset": "{0,-23}",
+      "rotated": false,
+      "sourceColorRect": "{{88,120},{74,56}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0011": {
+      "frame": "{{2,2},{74,56}}",
+      "offset": "{0,-23}",
+      "rotated": false,
+      "sourceColorRect": "{{88,120},{74,56}}",
+      "sourceSize": "{250,250}"
+    },
+    "Boss_effup/0012": {
+      "frame": "{{2,2},{74,56}}",
+      "offset": "{0,-23}",
+      "rotated": false,
+      "sourceColorRect": "{{88,120},{74,56}}",
+      "sourceSize": "{250,250}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "Boss_effup.png",
+    "size": "{128,128}",
+    "smartupdate": "$TexturePacker:SmartUpdate:d59cab96733054c5a59e419725952431:1/1$",
+    "textureFileName": "Boss_effup.png"
+  }
+}

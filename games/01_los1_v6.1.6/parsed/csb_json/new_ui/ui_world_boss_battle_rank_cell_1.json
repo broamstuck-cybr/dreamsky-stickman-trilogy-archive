@@ -1,0 +1,187 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "img_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          311.0,
+          44.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_pic_0002.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_rank_1",
+        "position": [
+          -132.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          22.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "1st"
+          },
+          {
+            "field": 4,
+            "value": "1st"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_country_1",
+        "position": [
+          -80.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/CN.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_name_1",
+        "position": [
+          -30.0,
+          0.211
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          75.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "DreamSky"
+          },
+          {
+            "field": 4,
+            "value": "DreamSky"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_hurt_1",
+        "position": [
+          150.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          73.0,
+          18.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "100.000%"
+          },
+          {
+            "field": 4,
+            "value": "100.000%"
+          }
+        ]
+      }
+    ]
+  }
+}

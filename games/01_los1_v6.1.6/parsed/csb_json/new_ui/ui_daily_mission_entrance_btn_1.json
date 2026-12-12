@@ -1,0 +1,83 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "Sprite",
+        "name": "spr_bg",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          195.0,
+          281.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "DailyCopy/yingxiongjianzhu.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_name_1",
+        "position": [
+          0.0,
+          120.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          64.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "英雄副本"
+          },
+          {
+            "field": 4,
+            "value": "英雄副本"
+          }
+        ]
+      }
+    ]
+  }
+}

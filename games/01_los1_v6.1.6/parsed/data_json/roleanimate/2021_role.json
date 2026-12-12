@@ -1,0 +1,1525 @@
+{
+  "frames": {
+    "2021_role/0000": {
+      "aliases": [],
+      "spriteOffset": "{1,-62}",
+      "spriteSize": "{92,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1175,93},{92,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0001": {
+      "aliases": [],
+      "spriteOffset": "{1,-62}",
+      "spriteSize": "{92,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1175,93},{92,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0002": {
+      "aliases": [],
+      "spriteOffset": "{1,-62}",
+      "spriteSize": "{92,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1175,93},{92,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0003": {
+      "aliases": [],
+      "spriteOffset": "{4,-65}",
+      "spriteSize": "{90,78}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1523,1},{90,78}}",
+      "textureRotated": true
+    },
+    "2021_role/0004": {
+      "aliases": [],
+      "spriteOffset": "{4,-65}",
+      "spriteSize": "{90,78}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1523,1},{90,78}}",
+      "textureRotated": true
+    },
+    "2021_role/0005": {
+      "aliases": [],
+      "spriteOffset": "{6,-70}",
+      "spriteSize": "{90,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1177,179},{90,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0006": {
+      "aliases": [],
+      "spriteOffset": "{6,-70}",
+      "spriteSize": "{90,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1177,179},{90,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0007": {
+      "aliases": [],
+      "spriteOffset": "{6,-70}",
+      "spriteSize": "{90,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1177,179},{90,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0008": {
+      "aliases": [],
+      "spriteOffset": "{6,-69}",
+      "spriteSize": "{90,80}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1439,93},{90,80}}",
+      "textureRotated": false
+    },
+    "2021_role/0009": {
+      "aliases": [],
+      "spriteOffset": "{6,-69}",
+      "spriteSize": "{90,80}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1439,93},{90,80}}",
+      "textureRotated": false
+    },
+    "2021_role/0010": {
+      "aliases": [],
+      "spriteOffset": "{6,-69}",
+      "spriteSize": "{90,80}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1439,93},{90,80}}",
+      "textureRotated": false
+    },
+    "2021_role/0011": {
+      "aliases": [],
+      "spriteOffset": "{5,-59}",
+      "spriteSize": "{90,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1269,91},{90,84}}",
+      "textureRotated": true
+    },
+    "2021_role/0012": {
+      "aliases": [],
+      "spriteOffset": "{5,-59}",
+      "spriteSize": "{90,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1269,91},{90,84}}",
+      "textureRotated": true
+    },
+    "2021_role/0013": {
+      "aliases": [],
+      "spriteOffset": "{5,-59}",
+      "spriteSize": "{90,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1269,91},{90,84}}",
+      "textureRotated": true
+    },
+    "2021_role/0014": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{92,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1077,1},{92,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0015": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{92,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1077,1},{92,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0016": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{92,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1077,1},{92,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0017": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{92,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1077,1},{92,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0018": {
+      "aliases": [],
+      "spriteOffset": "{1,-54}",
+      "spriteSize": "{96,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{807,89},{96,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0019": {
+      "aliases": [],
+      "spriteOffset": "{1,-54}",
+      "spriteSize": "{96,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{807,89},{96,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0020": {
+      "aliases": [],
+      "spriteOffset": "{1,-54}",
+      "spriteSize": "{96,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{807,89},{96,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0021": {
+      "aliases": [],
+      "spriteOffset": "{1,-58}",
+      "spriteSize": "{94,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{883,1},{94,86}}",
+      "textureRotated": false
+    },
+    "2021_role/0022": {
+      "aliases": [],
+      "spriteOffset": "{1,-58}",
+      "spriteSize": "{94,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{883,1},{94,86}}",
+      "textureRotated": false
+    },
+    "2021_role/0023": {
+      "aliases": [],
+      "spriteOffset": "{1,-58}",
+      "spriteSize": "{94,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{883,1},{94,86}}",
+      "textureRotated": false
+    },
+    "2021_role/0024": {
+      "aliases": [],
+      "spriteOffset": "{-18,-55}",
+      "spriteSize": "{110,92}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{235,1},{110,92}}",
+      "textureRotated": false
+    },
+    "2021_role/0025": {
+      "aliases": [],
+      "spriteOffset": "{-18,-55}",
+      "spriteSize": "{110,92}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{235,1},{110,92}}",
+      "textureRotated": false
+    },
+    "2021_role/0026": {
+      "aliases": [],
+      "spriteOffset": "{-4,-63}",
+      "spriteSize": "{100,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{781,1},{100,86}}",
+      "textureRotated": false
+    },
+    "2021_role/0027": {
+      "aliases": [],
+      "spriteOffset": "{-4,-63}",
+      "spriteSize": "{100,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{781,1},{100,86}}",
+      "textureRotated": false
+    },
+    "2021_role/0028": {
+      "aliases": [],
+      "spriteOffset": "{7,-65}",
+      "spriteSize": "{90,72}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{991,183},{90,72}}",
+      "textureRotated": false
+    },
+    "2021_role/0029": {
+      "aliases": [],
+      "spriteOffset": "{7,-65}",
+      "spriteSize": "{90,72}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{991,183},{90,72}}",
+      "textureRotated": false
+    },
+    "2021_role/0030": {
+      "aliases": [],
+      "spriteOffset": "{9,-66}",
+      "spriteSize": "{90,74}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1451,175},{90,74}}",
+      "textureRotated": false
+    },
+    "2021_role/0031": {
+      "aliases": [],
+      "spriteOffset": "{9,-66}",
+      "spriteSize": "{90,74}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1451,175},{90,74}}",
+      "textureRotated": false
+    },
+    "2021_role/0032": {
+      "aliases": [],
+      "spriteOffset": "{13,-54}",
+      "spriteSize": "{80,82}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1603,1},{80,82}}",
+      "textureRotated": false
+    },
+    "2021_role/0033": {
+      "aliases": [],
+      "spriteOffset": "{13,-54}",
+      "spriteSize": "{80,82}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1603,1},{80,82}}",
+      "textureRotated": false
+    },
+    "2021_role/0034": {
+      "aliases": [],
+      "spriteOffset": "{9,-41}",
+      "spriteSize": "{88,90}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1167,1},{88,90}}",
+      "textureRotated": false
+    },
+    "2021_role/0035": {
+      "aliases": [],
+      "spriteOffset": "{9,-41}",
+      "spriteSize": "{88,90}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1167,1},{88,90}}",
+      "textureRotated": false
+    },
+    "2021_role/0036": {
+      "aliases": [],
+      "spriteOffset": "{-2,-26}",
+      "spriteSize": "{104,100}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{417,93},{104,100}}",
+      "textureRotated": false
+    },
+    "2021_role/0037": {
+      "aliases": [],
+      "spriteOffset": "{-2,-26}",
+      "spriteSize": "{104,100}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{417,93},{104,100}}",
+      "textureRotated": false
+    },
+    "2021_role/0038": {
+      "aliases": [],
+      "spriteOffset": "{-2,-26}",
+      "spriteSize": "{104,100}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{417,93},{104,100}}",
+      "textureRotated": false
+    },
+    "2021_role/0039": {
+      "aliases": [],
+      "spriteOffset": "{-8,-32}",
+      "spriteSize": "{110,100}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{305,95},{110,100}}",
+      "textureRotated": false
+    },
+    "2021_role/0040": {
+      "aliases": [],
+      "spriteOffset": "{-8,-32}",
+      "spriteSize": "{110,100}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{305,95},{110,100}}",
+      "textureRotated": false
+    },
+    "2021_role/0041": {
+      "aliases": [],
+      "spriteOffset": "{-8,-32}",
+      "spriteSize": "{110,100}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{305,95},{110,100}}",
+      "textureRotated": false
+    },
+    "2021_role/0042": {
+      "aliases": [],
+      "spriteOffset": "{-20,-48}",
+      "spriteSize": "{112,90}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{347,1},{112,90}}",
+      "textureRotated": false
+    },
+    "2021_role/0043": {
+      "aliases": [],
+      "spriteOffset": "{-20,-48}",
+      "spriteSize": "{112,90}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{347,1},{112,90}}",
+      "textureRotated": false
+    },
+    "2021_role/0044": {
+      "aliases": [],
+      "spriteOffset": "{-20,-48}",
+      "spriteSize": "{112,90}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{347,1},{112,90}}",
+      "textureRotated": false
+    },
+    "2021_role/0045": {
+      "aliases": [],
+      "spriteOffset": "{1,-62}",
+      "spriteSize": "{92,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1175,93},{92,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0046": {
+      "aliases": [],
+      "spriteOffset": "{1,-62}",
+      "spriteSize": "{92,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1175,93},{92,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0047": {
+      "aliases": [],
+      "spriteOffset": "{1,-62}",
+      "spriteSize": "{92,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1175,93},{92,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0048": {
+      "aliases": [],
+      "spriteOffset": "{4,-67}",
+      "spriteSize": "{88,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1361,179},{88,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0049": {
+      "aliases": [],
+      "spriteOffset": "{4,-67}",
+      "spriteSize": "{88,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1361,179},{88,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0050": {
+      "aliases": [],
+      "spriteOffset": "{6,-72}",
+      "spriteSize": "{90,68}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{715,187},{90,68}}",
+      "textureRotated": false
+    },
+    "2021_role/0051": {
+      "aliases": [],
+      "spriteOffset": "{6,-72}",
+      "spriteSize": "{90,68}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{715,187},{90,68}}",
+      "textureRotated": false
+    },
+    "2021_role/0052": {
+      "aliases": [],
+      "spriteOffset": "{6,-72}",
+      "spriteSize": "{90,68}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{715,187},{90,68}}",
+      "textureRotated": false
+    },
+    "2021_role/0053": {
+      "aliases": [],
+      "spriteOffset": "{7,-47}",
+      "spriteSize": "{90,100}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{623,89},{90,100}}",
+      "textureRotated": false
+    },
+    "2021_role/0054": {
+      "aliases": [],
+      "spriteOffset": "{7,-47}",
+      "spriteSize": "{90,100}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{623,89},{90,100}}",
+      "textureRotated": false
+    },
+    "2021_role/0055": {
+      "aliases": [],
+      "spriteOffset": "{5,-22}",
+      "spriteSize": "{98,118}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{99,117},{98,118}}",
+      "textureRotated": false
+    },
+    "2021_role/0056": {
+      "aliases": [],
+      "spriteOffset": "{5,-22}",
+      "spriteSize": "{98,118}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{99,117},{98,118}}",
+      "textureRotated": false
+    },
+    "2021_role/0057": {
+      "aliases": [],
+      "spriteOffset": "{5,-22}",
+      "spriteSize": "{98,118}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{99,117},{98,118}}",
+      "textureRotated": false
+    },
+    "2021_role/0058": {
+      "aliases": [],
+      "spriteOffset": "{2,-14}",
+      "spriteSize": "{96,122}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,117},{96,122}}",
+      "textureRotated": false
+    },
+    "2021_role/0059": {
+      "aliases": [],
+      "spriteOffset": "{2,-14}",
+      "spriteSize": "{96,122}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,117},{96,122}}",
+      "textureRotated": false
+    },
+    "2021_role/0060": {
+      "aliases": [],
+      "spriteOffset": "{2,-14}",
+      "spriteSize": "{96,122}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,117},{96,122}}",
+      "textureRotated": false
+    },
+    "2021_role/0061": {
+      "aliases": [],
+      "spriteOffset": "{4,-13}",
+      "spriteSize": "{94,122}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{111,1},{94,122}}",
+      "textureRotated": true
+    },
+    "2021_role/0062": {
+      "aliases": [],
+      "spriteOffset": "{4,-13}",
+      "spriteSize": "{94,122}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{111,1},{94,122}}",
+      "textureRotated": true
+    },
+    "2021_role/0063": {
+      "aliases": [],
+      "spriteOffset": "{4,-13}",
+      "spriteSize": "{94,122}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{111,1},{94,122}}",
+      "textureRotated": true
+    },
+    "2021_role/0064": {
+      "aliases": [],
+      "spriteOffset": "{7,-48}",
+      "spriteSize": "{84,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1543,175},{84,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0065": {
+      "aliases": [],
+      "spriteOffset": "{7,-48}",
+      "spriteSize": "{84,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1543,175},{84,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0066": {
+      "aliases": [],
+      "spriteOffset": "{7,-48}",
+      "spriteSize": "{84,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1543,175},{84,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0067": {
+      "aliases": [],
+      "spriteOffset": "{7,-48}",
+      "spriteSize": "{84,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1543,175},{84,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0068": {
+      "aliases": [],
+      "spriteOffset": "{4,-72}",
+      "spriteSize": "{84,68}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1629,153},{84,68}}",
+      "textureRotated": true
+    },
+    "2021_role/0069": {
+      "aliases": [],
+      "spriteOffset": "{4,-72}",
+      "spriteSize": "{84,68}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1629,153},{84,68}}",
+      "textureRotated": true
+    },
+    "2021_role/0070": {
+      "aliases": [],
+      "spriteOffset": "{4,-73}",
+      "spriteSize": "{86,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1699,153},{86,66}}",
+      "textureRotated": true
+    },
+    "2021_role/0071": {
+      "aliases": [],
+      "spriteOffset": "{4,-73}",
+      "spriteSize": "{86,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1699,153},{86,66}}",
+      "textureRotated": true
+    },
+    "2021_role/0072": {
+      "aliases": [],
+      "spriteOffset": "{4,-73}",
+      "spriteSize": "{86,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1699,153},{86,66}}",
+      "textureRotated": true
+    },
+    "2021_role/0073": {
+      "aliases": [],
+      "spriteOffset": "{4,-73}",
+      "spriteSize": "{86,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1699,153},{86,66}}",
+      "textureRotated": true
+    },
+    "2021_role/0074": {
+      "aliases": [],
+      "spriteOffset": "{2,-61}",
+      "spriteSize": "{82,80}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1531,93},{82,80}}",
+      "textureRotated": false
+    },
+    "2021_role/0075": {
+      "aliases": [],
+      "spriteOffset": "{2,-61}",
+      "spriteSize": "{82,80}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1531,93},{82,80}}",
+      "textureRotated": false
+    },
+    "2021_role/0076": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{96,90}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{715,89},{96,90}}",
+      "textureRotated": true
+    },
+    "2021_role/0077": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{96,90}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{715,89},{96,90}}",
+      "textureRotated": true
+    },
+    "2021_role/0078": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{96,90}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{715,89},{96,90}}",
+      "textureRotated": true
+    },
+    "2021_role/0079": {
+      "aliases": [],
+      "spriteOffset": "{1,-54}",
+      "spriteSize": "{96,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{897,89},{96,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0080": {
+      "aliases": [],
+      "spriteOffset": "{1,-54}",
+      "spriteSize": "{96,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{897,89},{96,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0081": {
+      "aliases": [],
+      "spriteOffset": "{1,-54}",
+      "spriteSize": "{96,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{897,89},{96,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0082": {
+      "aliases": [],
+      "spriteOffset": "{5,-61}",
+      "spriteSize": "{90,82}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1355,87},{90,82}}",
+      "textureRotated": true
+    },
+    "2021_role/0083": {
+      "aliases": [],
+      "spriteOffset": "{5,-61}",
+      "spriteSize": "{90,82}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1355,87},{90,82}}",
+      "textureRotated": true
+    },
+    "2021_role/0084": {
+      "aliases": [],
+      "spriteOffset": "{5,-61}",
+      "spriteSize": "{90,82}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1355,87},{90,82}}",
+      "textureRotated": true
+    },
+    "2021_role/0085": {
+      "aliases": [],
+      "spriteOffset": "{8,-70}",
+      "spriteSize": "{90,72}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1269,183},{90,72}}",
+      "textureRotated": false
+    },
+    "2021_role/0086": {
+      "aliases": [],
+      "spriteOffset": "{8,-70}",
+      "spriteSize": "{90,72}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1269,183},{90,72}}",
+      "textureRotated": false
+    },
+    "2021_role/0087": {
+      "aliases": [],
+      "spriteOffset": "{10,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{807,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0088": {
+      "aliases": [],
+      "spriteOffset": "{10,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{807,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0089": {
+      "aliases": [],
+      "spriteOffset": "{10,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{807,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0090": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0091": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0092": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0093": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0094": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0095": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0096": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0097": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0098": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0099": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0100": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0101": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0102": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0103": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0104": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0105": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0106": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0107": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0108": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0109": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0110": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0111": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0112": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0113": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0114": {
+      "aliases": [],
+      "spriteOffset": "{11,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1615,85},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0115": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0116": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0117": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0118": {
+      "aliases": [],
+      "spriteOffset": "{12,-73}",
+      "spriteSize": "{90,66}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{899,187},{90,66}}",
+      "textureRotated": false
+    },
+    "2021_role/0119": {
+      "aliases": [],
+      "spriteOffset": "{-8,-45}",
+      "spriteSize": "{90,104}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{461,1},{90,104}}",
+      "textureRotated": true
+    },
+    "2021_role/0120": {
+      "aliases": [],
+      "spriteOffset": "{-8,-45}",
+      "spriteSize": "{90,104}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{461,1},{90,104}}",
+      "textureRotated": true
+    },
+    "2021_role/0121": {
+      "aliases": [],
+      "spriteOffset": "{0,-32}",
+      "spriteSize": "{108,114}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{108,114}}",
+      "textureRotated": false
+    },
+    "2021_role/0122": {
+      "aliases": [],
+      "spriteOffset": "{0,-32}",
+      "spriteSize": "{108,114}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{108,114}}",
+      "textureRotated": false
+    },
+    "2021_role/0123": {
+      "aliases": [],
+      "spriteOffset": "{0,-32}",
+      "spriteSize": "{108,114}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{108,114}}",
+      "textureRotated": false
+    },
+    "2021_role/0124": {
+      "aliases": [],
+      "spriteOffset": "{0,-32}",
+      "spriteSize": "{108,114}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{108,114}}",
+      "textureRotated": false
+    },
+    "2021_role/0125": {
+      "aliases": [],
+      "spriteOffset": "{0,-32}",
+      "spriteSize": "{108,114}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{108,114}}",
+      "textureRotated": false
+    },
+    "2021_role/0126": {
+      "aliases": [],
+      "spriteOffset": "{0,-32}",
+      "spriteSize": "{108,114}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{108,114}}",
+      "textureRotated": false
+    },
+    "2021_role/0127": {
+      "aliases": [],
+      "spriteOffset": "{1,-32}",
+      "spriteSize": "{108,114}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{108,114}}",
+      "textureRotated": false
+    },
+    "2021_role/0128": {
+      "aliases": [],
+      "spriteOffset": "{1,-32}",
+      "spriteSize": "{108,114}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{108,114}}",
+      "textureRotated": false
+    },
+    "2021_role/0129": {
+      "aliases": [],
+      "spriteOffset": "{1,-32}",
+      "spriteSize": "{108,114}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,1},{108,114}}",
+      "textureRotated": false
+    },
+    "2021_role/0130": {
+      "aliases": [],
+      "spriteOffset": "{-7,-40}",
+      "spriteSize": "{104,106}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{199,97},{104,106}}",
+      "textureRotated": false
+    },
+    "2021_role/0131": {
+      "aliases": [],
+      "spriteOffset": "{-7,-40}",
+      "spriteSize": "{104,106}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{199,97},{104,106}}",
+      "textureRotated": false
+    },
+    "2021_role/0132": {
+      "aliases": [],
+      "spriteOffset": "{-7,-40}",
+      "spriteSize": "{104,106}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{199,97},{104,106}}",
+      "textureRotated": false
+    },
+    "2021_role/0133": {
+      "aliases": [],
+      "spriteOffset": "{-7,-51}",
+      "spriteSize": "{102,98}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{523,93},{102,98}}",
+      "textureRotated": true
+    },
+    "2021_role/0134": {
+      "aliases": [],
+      "spriteOffset": "{-7,-51}",
+      "spriteSize": "{102,98}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{523,93},{102,98}}",
+      "textureRotated": true
+    },
+    "2021_role/0135": {
+      "aliases": [],
+      "spriteOffset": "{-7,-51}",
+      "spriteSize": "{102,98}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{523,93},{102,98}}",
+      "textureRotated": true
+    },
+    "2021_role/0136": {
+      "aliases": [],
+      "spriteOffset": "{-2,-57}",
+      "spriteSize": "{94,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{987,87},{94,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0137": {
+      "aliases": [],
+      "spriteOffset": "{-2,-57}",
+      "spriteSize": "{94,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{987,87},{94,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0138": {
+      "aliases": [],
+      "spriteOffset": "{-6,-62}",
+      "spriteSize": "{96,82}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1077,95},{96,82}}",
+      "textureRotated": false
+    },
+    "2021_role/0139": {
+      "aliases": [],
+      "spriteOffset": "{-16,-61}",
+      "spriteSize": "{102,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{677,1},{102,86}}",
+      "textureRotated": false
+    },
+    "2021_role/0140": {
+      "aliases": [],
+      "spriteOffset": "{-23,-61}",
+      "spriteSize": "{108,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{567,1},{108,86}}",
+      "textureRotated": false
+    },
+    "2021_role/0141": {
+      "aliases": [],
+      "spriteOffset": "{3,-63}",
+      "spriteSize": "{90,82}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1439,1},{90,82}}",
+      "textureRotated": true
+    },
+    "2021_role/0142": {
+      "aliases": [],
+      "spriteOffset": "{8,-68}",
+      "spriteSize": "{90,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1347,1},{90,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0143": {
+      "aliases": [],
+      "spriteOffset": "{12,-67}",
+      "spriteSize": "{92,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1083,179},{92,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0144": {
+      "aliases": [],
+      "spriteOffset": "{-10,-65}",
+      "spriteSize": "{88,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1257,1},{88,88}}",
+      "textureRotated": false
+    },
+    "2021_role/0145": {
+      "aliases": [],
+      "spriteOffset": "{-9,-69}",
+      "spriteSize": "{96,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{979,1},{96,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0146": {
+      "aliases": [],
+      "spriteOffset": "{4,-65}",
+      "spriteSize": "{90,78}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1523,1},{90,78}}",
+      "textureRotated": true
+    },
+    "2021_role/0147": {
+      "aliases": [],
+      "spriteOffset": "{6,-70}",
+      "spriteSize": "{90,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1177,179},{90,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0148": {
+      "aliases": [],
+      "spriteOffset": "{6,-69}",
+      "spriteSize": "{90,80}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1439,93},{90,80}}",
+      "textureRotated": false
+    },
+    "2021_role/0149": {
+      "aliases": [],
+      "spriteOffset": "{5,-59}",
+      "spriteSize": "{90,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1269,91},{90,84}}",
+      "textureRotated": true
+    },
+    "2021_role/0150": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{92,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1077,1},{92,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0151": {
+      "aliases": [],
+      "spriteOffset": "{1,-54}",
+      "spriteSize": "{96,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{807,89},{96,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0152": {
+      "aliases": [],
+      "spriteOffset": "{1,-58}",
+      "spriteSize": "{94,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{883,1},{94,86}}",
+      "textureRotated": false
+    },
+    "2021_role/0153": {
+      "aliases": [],
+      "spriteOffset": "{1,-62}",
+      "spriteSize": "{92,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1175,93},{92,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0154": {
+      "aliases": [],
+      "spriteOffset": "{-478.5,318.5}",
+      "spriteSize": "{3,3}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1,241},{3,3}}",
+      "textureRotated": false
+    },
+    "2021_role/0155": {
+      "aliases": [],
+      "spriteOffset": "{-4,0}",
+      "spriteSize": "{42,62}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{259,205},{42,62}}",
+      "textureRotated": true
+    },
+    "2021_role/0156": {
+      "aliases": [],
+      "spriteOffset": "{-1,3}",
+      "spriteSize": "{24,40}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{433,195},{24,40}}",
+      "textureRotated": false
+    },
+    "2021_role/0157": {
+      "aliases": [],
+      "spriteOffset": "{1,4}",
+      "spriteSize": "{20,20}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{485,195},{20,20}}",
+      "textureRotated": false
+    },
+    "2021_role/0158": {
+      "aliases": [],
+      "spriteOffset": "{-1,2}",
+      "spriteSize": "{36,22}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{459,233},{36,22}}",
+      "textureRotated": false
+    },
+    "2021_role/0159": {
+      "aliases": [],
+      "spriteOffset": "{1,5}",
+      "spriteSize": "{58,46}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{199,205},{58,46}}",
+      "textureRotated": false
+    },
+    "2021_role/0160": {
+      "aliases": [],
+      "spriteOffset": "{-3,4}",
+      "spriteSize": "{44,42}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{323,197},{44,42}}",
+      "textureRotated": true
+    },
+    "2021_role/0161": {
+      "aliases": [],
+      "spriteOffset": "{-2,0}",
+      "spriteSize": "{46,24}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{407,197},{46,24}}",
+      "textureRotated": true
+    },
+    "2021_role/0162": {
+      "aliases": [],
+      "spriteOffset": "{-2,4}",
+      "spriteSize": "{46,38}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{367,197},{46,38}}",
+      "textureRotated": true
+    },
+    "2021_role/0163": {
+      "aliases": [],
+      "spriteOffset": "{-1,2}",
+      "spriteSize": "{24,36}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{459,195},{24,36}}",
+      "textureRotated": false
+    },
+    "2021_role/0164": {
+      "aliases": [],
+      "spriteOffset": "{-1,2}",
+      "spriteSize": "{20,20}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{485,195},{20,20}}",
+      "textureRotated": false
+    },
+    "2021_role/0165": {
+      "aliases": [],
+      "spriteOffset": "{1,-62}",
+      "spriteSize": "{92,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1175,93},{92,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0166": {
+      "aliases": [],
+      "spriteOffset": "{1,-62}",
+      "spriteSize": "{92,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1175,93},{92,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0167": {
+      "aliases": [],
+      "spriteOffset": "{1,-62}",
+      "spriteSize": "{92,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1175,93},{92,84}}",
+      "textureRotated": false
+    },
+    "2021_role/0168": {
+      "aliases": [],
+      "spriteOffset": "{4,-65}",
+      "spriteSize": "{90,78}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1523,1},{90,78}}",
+      "textureRotated": true
+    },
+    "2021_role/0169": {
+      "aliases": [],
+      "spriteOffset": "{4,-65}",
+      "spriteSize": "{90,78}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1523,1},{90,78}}",
+      "textureRotated": true
+    },
+    "2021_role/0170": {
+      "aliases": [],
+      "spriteOffset": "{6,-70}",
+      "spriteSize": "{90,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1177,179},{90,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0171": {
+      "aliases": [],
+      "spriteOffset": "{6,-70}",
+      "spriteSize": "{90,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1177,179},{90,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0172": {
+      "aliases": [],
+      "spriteOffset": "{6,-70}",
+      "spriteSize": "{90,76}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1177,179},{90,76}}",
+      "textureRotated": false
+    },
+    "2021_role/0173": {
+      "aliases": [],
+      "spriteOffset": "{6,-69}",
+      "spriteSize": "{90,80}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1439,93},{90,80}}",
+      "textureRotated": false
+    },
+    "2021_role/0174": {
+      "aliases": [],
+      "spriteOffset": "{6,-69}",
+      "spriteSize": "{90,80}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1439,93},{90,80}}",
+      "textureRotated": false
+    },
+    "2021_role/0175": {
+      "aliases": [],
+      "spriteOffset": "{6,-69}",
+      "spriteSize": "{90,80}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1439,93},{90,80}}",
+      "textureRotated": false
+    },
+    "2021_role/0176": {
+      "aliases": [],
+      "spriteOffset": "{5,-59}",
+      "spriteSize": "{90,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1269,91},{90,84}}",
+      "textureRotated": true
+    },
+    "2021_role/0177": {
+      "aliases": [],
+      "spriteOffset": "{5,-59}",
+      "spriteSize": "{90,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1269,91},{90,84}}",
+      "textureRotated": true
+    },
+    "2021_role/0178": {
+      "aliases": [],
+      "spriteOffset": "{5,-59}",
+      "spriteSize": "{90,84}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1269,91},{90,84}}",
+      "textureRotated": true
+    },
+    "2021_role/0179": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{92,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1077,1},{92,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0180": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{92,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1077,1},{92,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0181": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{92,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1077,1},{92,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0182": {
+      "aliases": [],
+      "spriteOffset": "{3,-52}",
+      "spriteSize": "{92,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{1077,1},{92,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0183": {
+      "aliases": [],
+      "spriteOffset": "{1,-54}",
+      "spriteSize": "{96,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{807,89},{96,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0184": {
+      "aliases": [],
+      "spriteOffset": "{1,-54}",
+      "spriteSize": "{96,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{807,89},{96,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0185": {
+      "aliases": [],
+      "spriteOffset": "{1,-54}",
+      "spriteSize": "{96,88}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{807,89},{96,88}}",
+      "textureRotated": true
+    },
+    "2021_role/0186": {
+      "aliases": [],
+      "spriteOffset": "{1,-58}",
+      "spriteSize": "{94,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{883,1},{94,86}}",
+      "textureRotated": false
+    },
+    "2021_role/0187": {
+      "aliases": [],
+      "spriteOffset": "{1,-58}",
+      "spriteSize": "{94,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{883,1},{94,86}}",
+      "textureRotated": false
+    },
+    "2021_role/0188": {
+      "aliases": [],
+      "spriteOffset": "{1,-58}",
+      "spriteSize": "{94,86}",
+      "spriteSourceSize": "{960,640}",
+      "textureRect": "{{883,1},{94,86}}",
+      "textureRotated": false
+    }
+  },
+  "metadata": {
+    "format": 3,
+    "pixelFormat": "RGBA8888",
+    "premultiplyAlpha": false,
+    "realTextureFileName": "2021_role.png",
+    "size": "{1766,256}",
+    "smartupdate": "$TexturePacker:SmartUpdate:781c18c96c837bae9d31affb7ed4e7a6:b46ac964c060d7760d8e65acb57e0f5f:48f453b623699998ee4a5f93fe99eeaa$",
+    "textureFileName": "2021_role.png"
+  }
+}

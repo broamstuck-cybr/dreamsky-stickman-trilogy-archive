@@ -1,0 +1,29 @@
+{
+  "frames": {
+    "asheA_A2_effup/0000": {
+      "aliases": [],
+      "spriteOffset": "{4,1}",
+      "spriteSize": "{54,16}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{54,16}}",
+      "textureRotated": false
+    },
+    "asheA_A2_effup/0001": {
+      "aliases": [],
+      "spriteOffset": "{4,1}",
+      "spriteSize": "{54,16}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{54,16}}",
+      "textureRotated": false
+    }
+  },
+  "metadata": {
+    "format": 3,
+    "pixelFormat": "RGBA8888",
+    "premultiplyAlpha": false,
+    "realTextureFileName": "asheA_A2_effup.png",
+    "size": "{56,18}",
+    "smartupdate": "$TexturePacker:SmartUpdate:11dfc4a3be46800792a44b5b1fea3a16:5c42b025789976c1785ef6d57c60b557:a22d01d7fc983b42263d1ddc04b4b58d$",
+    "textureFileName": "asheA_A2_effup.png"
+  }
+}

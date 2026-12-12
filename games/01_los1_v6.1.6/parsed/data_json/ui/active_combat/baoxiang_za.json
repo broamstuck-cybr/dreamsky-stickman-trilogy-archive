@@ -1,0 +1,102 @@
+{
+  "frames": {
+    "baoxiang_kai.png": {
+      "frame": "{{113,562},{66,78}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{66,78}}",
+      "sourceSize": "{66,78}"
+    },
+    "guang_00000.png": {
+      "frame": "{{0,518},{113,103}}",
+      "offset": "{-13,-7}",
+      "rotated": false,
+      "sourceColorRect": "{{82,78},{113,103}}",
+      "sourceSize": "{303,245}"
+    },
+    "guang_00001.png": {
+      "frame": "{{0,0},{215,187}}",
+      "offset": "{3,-11}",
+      "rotated": true,
+      "sourceColorRect": "{{47,40},{215,187}}",
+      "sourceSize": "{303,245}"
+    },
+    "guang_00002.png": {
+      "frame": "{{0,215},{177,127}}",
+      "offset": "{-10,7}",
+      "rotated": false,
+      "sourceColorRect": "{{53,52},{177,127}}",
+      "sourceSize": "{303,245}"
+    },
+    "guang_00003.png": {
+      "frame": "{{0,621},{207,111}}",
+      "offset": "{-9,1}",
+      "rotated": true,
+      "sourceColorRect": "{{39,66},{207,111}}",
+      "sourceSize": "{303,245}"
+    },
+    "guang_00004.png": {
+      "frame": "{{0,342},{173,99}}",
+      "offset": "{-9,-6}",
+      "rotated": false,
+      "sourceColorRect": "{{56,79},{173,99}}",
+      "sourceSize": "{303,245}"
+    },
+    "guang_00005.png": {
+      "frame": "{{0,441},{149,77}}",
+      "offset": "{-10,-10}",
+      "rotated": false,
+      "sourceColorRect": "{{67,94},{149,77}}",
+      "sourceSize": "{303,245}"
+    },
+    "jinbi0001.png": {
+      "frame": "{{149,441},{53,38}}",
+      "offset": "{2,5}",
+      "rotated": true,
+      "sourceColorRect": "{{44,18},{53,38}}",
+      "sourceSize": "{137,84}"
+    },
+    "jinbi0002.png": {
+      "frame": "{{113,518},{67,44}}",
+      "offset": "{3,6}",
+      "rotated": false,
+      "sourceColorRect": "{{38,14},{67,44}}",
+      "sourceSize": "{137,84}"
+    },
+    "jinbi0003.png": {
+      "frame": "{{111,640},{91,52}}",
+      "offset": "{0,7}",
+      "rotated": true,
+      "sourceColorRect": "{{23,9},{91,52}}",
+      "sourceSize": "{137,84}"
+    },
+    "jinbi0004.png": {
+      "frame": "{{111,731},{107,48}}",
+      "offset": "{-5,0}",
+      "rotated": true,
+      "sourceColorRect": "{{10,18},{107,48}}",
+      "sourceSize": "{137,84}"
+    },
+    "jinbi0005.png": {
+      "frame": "{{0,828},{89,46}}",
+      "offset": "{6,-7}",
+      "rotated": false,
+      "sourceColorRect": "{{30,26},{89,46}}",
+      "sourceSize": "{137,84}"
+    },
+    "jinbi0006.png": {
+      "frame": "{{177,215},{7,6}}",
+      "offset": "{-39,-32}",
+      "rotated": false,
+      "sourceColorRect": "{{26,71},{7,6}}",
+      "sourceSize": "{137,84}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "baoxiang_za.png",
+    "size": "{187,874}",
+    "smartupdate": "$TexturePacker:SmartUpdate:083244e4728e41fdbebd4e5b838df214:201d842f096b04404003ea7ce5815696:c7c58717afeb9b7a0f20fc0f718dfd89$",
+    "textureFileName": "baoxiang_za.png"
+  }
+}

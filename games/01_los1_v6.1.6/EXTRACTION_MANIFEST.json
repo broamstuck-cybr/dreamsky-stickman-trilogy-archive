@@ -1,0 +1,20 @@
+{
+  "game": "League of Stickman 1 (v6.1.6)",
+  "smali": {
+    "kept_smali": 5479,
+    "skipped_ad_sdk_smali": 15339
+  },
+  "cpp_native": {
+    "libMyGame.so": {
+      "total_syms": 37854,
+      "game_syms": 9481,
+      "classes": 422
+    }
+  },
+  "assets_from_apk": 1439,
+  "assets_from_obb": 2894,
+  "csb_parsed": 60,
+  "ccbi_parsed": 0,
+  "sqlite_tables_exported": 70,
+  "xml_plists_to_json": 886
+}

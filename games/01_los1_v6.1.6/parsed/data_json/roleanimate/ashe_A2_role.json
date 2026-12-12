@@ -1,0 +1,25 @@
+{
+  "frames": {
+    "ashe_A2_role/0000": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-479.5,319.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{960,640}"
+    },
+    "ashe_A2_role/0001": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-479.5,319.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{960,640}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "ashe_A2_role.png",
+    "size": "{8,8}",
+    "smartupdate": "$TexturePacker:SmartUpdate:593766ad5beeee08e6006b7528864dac:1/1$",
+    "textureFileName": "ashe_A2_role.png"
+  }
+}

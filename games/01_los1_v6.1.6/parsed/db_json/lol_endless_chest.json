@@ -1,0 +1,36 @@
+{
+  "table": "endless_chest",
+  "row_count": 3,
+  "rows": [
+    {
+      "A": "1",
+      "id": "宝箱id",
+      "name": "名字",
+      "icon": "图标",
+      "content": "道具内容",
+      "type": "货币类型",
+      "oneprice": "一次价格",
+      "probability": "概率(依次为积分加成，金币爆率增加)"
+    },
+    {
+      "A": "2",
+      "id": "id",
+      "name": "name",
+      "icon": "icon",
+      "content": "content",
+      "type": "type",
+      "oneprice": "oneprice",
+      "probability": "probability"
+    },
+    {
+      "A": "3",
+      "id": "1",
+      "name": "无尽模式随机道具",
+      "icon": "box1.png",
+      "content": "5456;5457;5458;5459;5460;5461;",
+      "type": "1",
+      "oneprice": "2000",
+      "probability": "35;10;5;35;10;5;"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "frames": {
+    "2011_Q_role/0000": {
+      "frame": "{{2,2},{212,336}}",
+      "offset": "{66,152}",
+      "rotated": true,
+      "sourceColorRect": "{{440,0},{212,336}}",
+      "sourceSize": "{960,640}"
+    },
+    "2011_Q_role/0001": {
+      "frame": "{{2,2},{212,336}}",
+      "offset": "{66,152}",
+      "rotated": true,
+      "sourceColorRect": "{{440,0},{212,336}}",
+      "sourceSize": "{960,640}"
+    },
+    "2011_Q_role/0002": {
+      "frame": "{{2,216},{222,334}}",
+      "offset": "{72,153}",
+      "rotated": true,
+      "sourceColorRect": "{{441,0},{222,334}}",
+      "sourceSize": "{960,640}"
+    },
+    "2011_Q_role/0003": {
+      "frame": "{{2,216},{222,334}}",
+      "offset": "{72,153}",
+      "rotated": true,
+      "sourceColorRect": "{{441,0},{222,334}}",
+      "sourceSize": "{960,640}"
+    },
+    "2011_Q_role/0004": {
+      "frame": "{{2,440},{218,330}}",
+      "offset": "{69,152}",
+      "rotated": true,
+      "sourceColorRect": "{{440,3},{218,330}}",
+      "sourceSize": "{960,640}"
+    },
+    "2011_Q_role/0005": {
+      "frame": "{{2,440},{218,330}}",
+      "offset": "{69,152}",
+      "rotated": true,
+      "sourceColorRect": "{{440,3},{218,330}}",
+      "sourceSize": "{960,640}"
+    },
+    "2011_Q_role/0006": {
+      "frame": "{{2,660},{200,306}}",
+      "offset": "{65,149}",
+      "rotated": false,
+      "sourceColorRect": "{{445,18},{200,306}}",
+      "sourceSize": "{960,640}"
+    },
+    "2011_Q_role/0007": {
+      "frame": "{{2,660},{200,306}}",
+      "offset": "{65,149}",
+      "rotated": false,
+      "sourceColorRect": "{{445,18},{200,306}}",
+      "sourceSize": "{960,640}"
+    },
+    "2011_Q_role/0008": {
+      "frame": "{{204,660},{196,252}}",
+      "offset": "{77,144}",
+      "rotated": true,
+      "sourceColorRect": "{{459,50},{196,252}}",
+      "sourceSize": "{960,640}"
+    },
+    "2011_Q_role/0009": {
+      "frame": "{{204,660},{196,252}}",
+      "offset": "{77,144}",
+      "rotated": true,
+      "sourceColorRect": "{{459,50},{196,252}}",
+      "sourceSize": "{960,640}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "2011_Q_role.png",
+    "size": "{512,1024}",
+    "smartupdate": "$TexturePacker:SmartUpdate:2c99d6d53aa271ba36d2a2c198778d7a:1/1$",
+    "textureFileName": "2011_Q_role.png"
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "frames": {
+    "2006_A_effup/0000": {
+      "frame": "{{38,100},{28,22}}",
+      "offset": "{-2,0}",
+      "rotated": false,
+      "sourceColorRect": "{{224,149},{28,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0001": {
+      "frame": "{{38,100},{28,22}}",
+      "offset": "{-2,0}",
+      "rotated": false,
+      "sourceColorRect": "{{224,149},{28,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0002": {
+      "frame": "{{38,100},{28,22}}",
+      "offset": "{-2,0}",
+      "rotated": false,
+      "sourceColorRect": "{{224,149},{28,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0003": {
+      "frame": "{{70,2},{32,22}}",
+      "offset": "{-4,0}",
+      "rotated": true,
+      "sourceColorRect": "{{220,149},{32,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0004": {
+      "frame": "{{70,2},{32,22}}",
+      "offset": "{-4,0}",
+      "rotated": true,
+      "sourceColorRect": "{{220,149},{32,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0005": {
+      "frame": "{{70,2},{32,22}}",
+      "offset": "{-4,0}",
+      "rotated": true,
+      "sourceColorRect": "{{220,149},{32,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0006": {
+      "frame": "{{70,36},{30,22}}",
+      "offset": "{-3,0}",
+      "rotated": false,
+      "sourceColorRect": "{{222,149},{30,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0007": {
+      "frame": "{{70,36},{30,22}}",
+      "offset": "{-3,0}",
+      "rotated": false,
+      "sourceColorRect": "{{222,149},{30,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0008": {
+      "frame": "{{70,36},{30,22}}",
+      "offset": "{-3,0}",
+      "rotated": false,
+      "sourceColorRect": "{{222,149},{30,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0009": {
+      "frame": "{{38,100},{28,22}}",
+      "offset": "{-2,0}",
+      "rotated": false,
+      "sourceColorRect": "{{224,149},{28,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0010": {
+      "frame": "{{38,100},{28,22}}",
+      "offset": "{-2,0}",
+      "rotated": false,
+      "sourceColorRect": "{{224,149},{28,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0011": {
+      "frame": "{{38,100},{28,22}}",
+      "offset": "{-2,0}",
+      "rotated": false,
+      "sourceColorRect": "{{224,149},{28,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0012": {
+      "frame": "{{70,2},{32,22}}",
+      "offset": "{-4,0}",
+      "rotated": true,
+      "sourceColorRect": "{{220,149},{32,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0013": {
+      "frame": "{{70,2},{32,22}}",
+      "offset": "{-4,0}",
+      "rotated": true,
+      "sourceColorRect": "{{220,149},{32,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0014": {
+      "frame": "{{70,2},{32,22}}",
+      "offset": "{-4,0}",
+      "rotated": true,
+      "sourceColorRect": "{{220,149},{32,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0015": {
+      "frame": "{{70,36},{30,22}}",
+      "offset": "{-3,0}",
+      "rotated": false,
+      "sourceColorRect": "{{222,149},{30,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0016": {
+      "frame": "{{70,36},{30,22}}",
+      "offset": "{-3,0}",
+      "rotated": false,
+      "sourceColorRect": "{{222,149},{30,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0017": {
+      "frame": "{{72,90},{28,22}}",
+      "offset": "{-3,0}",
+      "rotated": false,
+      "sourceColorRect": "{{223,149},{28,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0018": {
+      "frame": "{{72,90},{28,22}}",
+      "offset": "{-3,0}",
+      "rotated": false,
+      "sourceColorRect": "{{223,149},{28,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0019": {
+      "frame": "{{72,60},{28,22}}",
+      "offset": "{-3,1}",
+      "rotated": true,
+      "sourceColorRect": "{{223,148},{28,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0020": {
+      "frame": "{{72,60},{28,22}}",
+      "offset": "{-3,1}",
+      "rotated": true,
+      "sourceColorRect": "{{223,148},{28,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0021": {
+      "frame": "{{96,60},{26,24}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{224,146},{26,24}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0022": {
+      "frame": "{{96,60},{26,24}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{224,146},{26,24}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0023": {
+      "frame": "{{102,28},{22,22}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{226,147},{22,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0024": {
+      "frame": "{{102,28},{22,22}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{226,147},{22,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0025": {
+      "frame": "{{102,86},{18,22}}",
+      "offset": "{-3,3}",
+      "rotated": false,
+      "sourceColorRect": "{{228,146},{18,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0026": {
+      "frame": "{{102,86},{18,22}}",
+      "offset": "{-3,3}",
+      "rotated": false,
+      "sourceColorRect": "{{228,146},{18,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0027": {
+      "frame": "{{102,86},{18,22}}",
+      "offset": "{-3,3}",
+      "rotated": false,
+      "sourceColorRect": "{{228,146},{18,22}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0028": {
+      "frame": "{{2,110},{16,20}}",
+      "offset": "{-3,3}",
+      "rotated": true,
+      "sourceColorRect": "{{229,147},{16,20}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0029": {
+      "frame": "{{2,110},{16,20}}",
+      "offset": "{-3,3}",
+      "rotated": true,
+      "sourceColorRect": "{{229,147},{16,20}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0030": {
+      "frame": "{{2,110},{16,20}}",
+      "offset": "{-3,3}",
+      "rotated": true,
+      "sourceColorRect": "{{229,147},{16,20}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0031": {
+      "frame": "{{24,110},{12,16}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{231,150},{12,16}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0032": {
+      "frame": "{{24,110},{12,16}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{231,150},{12,16}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0033": {
+      "frame": "{{24,110},{12,16}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{231,150},{12,16}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0034": {
+      "frame": "{{94,28},{4,6}}",
+      "offset": "{-2,-2}",
+      "rotated": true,
+      "sourceColorRect": "{{236,159},{4,6}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0035": {
+      "frame": "{{94,28},{4,6}}",
+      "offset": "{-2,-2}",
+      "rotated": true,
+      "sourceColorRect": "{{236,159},{4,6}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0036": {
+      "frame": "{{94,28},{4,6}}",
+      "offset": "{-2,-2}",
+      "rotated": true,
+      "sourceColorRect": "{{236,159},{4,6}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0037": {
+      "frame": "{{96,86},{4,2}}",
+      "offset": "{-2,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{236,160},{4,2}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0038": {
+      "frame": "{{96,86},{4,2}}",
+      "offset": "{-2,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{236,160},{4,2}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0039": {
+      "frame": "{{96,86},{4,2}}",
+      "offset": "{-2,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{236,160},{4,2}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0040": {
+      "frame": "{{94,2},{28,24}}",
+      "offset": "{-1,1}",
+      "rotated": false,
+      "sourceColorRect": "{{225,147},{28,24}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0041": {
+      "frame": "{{38,36},{32,30}}",
+      "offset": "{-4,0}",
+      "rotated": true,
+      "sourceColorRect": "{{220,145},{32,30}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0042": {
+      "frame": "{{38,36},{32,30}}",
+      "offset": "{-4,0}",
+      "rotated": true,
+      "sourceColorRect": "{{220,145},{32,30}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0043": {
+      "frame": "{{2,74},{34,34}}",
+      "offset": "{-5,1}",
+      "rotated": false,
+      "sourceColorRect": "{{218,142},{34,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0044": {
+      "frame": "{{2,74},{34,34}}",
+      "offset": "{-5,1}",
+      "rotated": false,
+      "sourceColorRect": "{{218,142},{34,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0045": {
+      "frame": "{{2,38},{34,34}}",
+      "offset": "{-4,1}",
+      "rotated": false,
+      "sourceColorRect": "{{219,142},{34,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0046": {
+      "frame": "{{2,38},{34,34}}",
+      "offset": "{-4,1}",
+      "rotated": false,
+      "sourceColorRect": "{{219,142},{34,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0047": {
+      "frame": "{{2,38},{34,34}}",
+      "offset": "{-4,1}",
+      "rotated": false,
+      "sourceColorRect": "{{219,142},{34,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0048": {
+      "frame": "{{2,2},{34,34}}",
+      "offset": "{-4,1}",
+      "rotated": false,
+      "sourceColorRect": "{{219,142},{34,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0049": {
+      "frame": "{{2,2},{34,34}}",
+      "offset": "{-4,1}",
+      "rotated": false,
+      "sourceColorRect": "{{219,142},{34,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0050": {
+      "frame": "{{2,2},{34,34}}",
+      "offset": "{-4,1}",
+      "rotated": false,
+      "sourceColorRect": "{{219,142},{34,34}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0051": {
+      "frame": "{{38,2},{32,30}}",
+      "offset": "{-4,3}",
+      "rotated": true,
+      "sourceColorRect": "{{220,142},{32,30}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0052": {
+      "frame": "{{38,2},{32,30}}",
+      "offset": "{-4,3}",
+      "rotated": true,
+      "sourceColorRect": "{{220,142},{32,30}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0053": {
+      "frame": "{{38,2},{32,30}}",
+      "offset": "{-4,3}",
+      "rotated": true,
+      "sourceColorRect": "{{220,142},{32,30}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0054": {
+      "frame": "{{38,70},{32,28}}",
+      "offset": "{-5,3}",
+      "rotated": false,
+      "sourceColorRect": "{{219,143},{32,28}}",
+      "sourceSize": "{480,320}"
+    },
+    "2006_A_effup/0055": {
+      "frame": "{{38,70},{32,28}}",
+      "offset": "{-5,3}",
+      "rotated": false,
+      "sourceColorRect": "{{219,143},{32,28}}",
+      "sourceSize": "{480,320}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "2006_A_effup.png",
+    "size": "{128,128}",
+    "smartupdate": "$TexturePacker:SmartUpdate:e82dd7e716a0d4c5ee979091ce0499f2:1/1$",
+    "textureFileName": "2006_A_effup.png"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "img_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          201.0,
+          38.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/battle10.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_rank",
+        "position": [
+          -78.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          30.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "4ST"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_country",
+        "position": [
+          -45.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_icon_diamond_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_name",
+        "position": [
+          -26.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          58.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "dgdfgdff"
+          }
+        ]
+      }
+    ]
+  }
+}

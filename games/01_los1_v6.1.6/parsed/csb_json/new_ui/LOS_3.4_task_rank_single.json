@@ -1,0 +1,235 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity382600",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_Di",
+        "position": [
+          366.0,
+          33.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          720.0,
+          61.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/Zong/pai_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Rank_1",
+        "position": [
+          65.0,
+          33.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          61.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/Zong/6.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Huizhang",
+        "position": [
+          173.0,
+          32.0
+        ],
+        "scale": [
+          0.2,
+          0.2
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          450.0,
+          350.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/HuiZhang/4.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Jifen",
+        "position": [
+          307.0,
+          33.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          92.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Country",
+        "position": [
+          432.0,
+          33.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/Zong/CH.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Name",
+        "position": [
+          563.0,
+          35.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          92.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Rn",
+        "position": [
+          63.0,
+          28.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          92.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_HX",
+        "position": [
+          365.0,
+          33.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          728.0,
+          69.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "TimeLimitTask/Zong/10.png"
+          }
+        ]
+      }
+    ]
+  }
+}

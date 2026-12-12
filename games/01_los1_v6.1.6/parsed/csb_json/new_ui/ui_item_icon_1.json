@@ -1,0 +1,105 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "img_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          90.0,
+          90.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_item_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_icon_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          60.0,
+          60.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_num_1",
+        "position": [
+          0.0,
+          -30.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          76.0,
+          20.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "99999999"
+          }
+        ]
+      }
+    ]
+  }
+}

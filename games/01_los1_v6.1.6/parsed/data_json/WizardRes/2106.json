@@ -1,0 +1,333 @@
+{
+  "frames": {
+    "shandiangou_xiao0001.png": {
+      "frame": "{{392,1008},{184,126}}",
+      "offset": "{-5,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{383,282},{184,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0002.png": {
+      "frame": "{{392,882},{184,126}}",
+      "offset": "{-5,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{383,282},{184,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0003.png": {
+      "frame": "{{392,756},{184,126}}",
+      "offset": "{-5,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{383,282},{184,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0004.png": {
+      "frame": "{{370,1746},{186,126}}",
+      "offset": "{-5,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{382,282},{186,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0005.png": {
+      "frame": "{{244,1702},{186,126}}",
+      "offset": "{-5,-25}",
+      "rotated": true,
+      "sourceColorRect": "{{382,282},{186,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0006.png": {
+      "frame": "{{388,1134},{188,126}}",
+      "offset": "{-5,-26}",
+      "rotated": false,
+      "sourceColorRect": "{{381,283},{188,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0007.png": {
+      "frame": "{{244,1888},{188,122}}",
+      "offset": "{-5,-28}",
+      "rotated": false,
+      "sourceColorRect": "{{381,287},{188,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0008.png": {
+      "frame": "{{122,1820},{190,122}}",
+      "offset": "{-5,-29}",
+      "rotated": true,
+      "sourceColorRect": "{{380,288},{190,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0009.png": {
+      "frame": "{{0,1820},{190,122}}",
+      "offset": "{-5,-29}",
+      "rotated": true,
+      "sourceColorRect": "{{380,288},{190,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0010.png": {
+      "frame": "{{396,566},{190,128}}",
+      "offset": "{-5,-27}",
+      "rotated": true,
+      "sourceColorRect": "{{380,283},{190,128}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0011.png": {
+      "frame": "{{396,376},{190,128}}",
+      "offset": "{-5,-27}",
+      "rotated": true,
+      "sourceColorRect": "{{380,283},{190,128}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0012.png": {
+      "frame": "{{402,0},{192,130}}",
+      "offset": "{-5,-27}",
+      "rotated": true,
+      "sourceColorRect": "{{379,282},{192,130}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0013.png": {
+      "frame": "{{382,1626},{190,120}}",
+      "offset": "{-5,-30}",
+      "rotated": false,
+      "sourceColorRect": "{{380,290},{190,120}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0014.png": {
+      "frame": "{{388,1382},{188,122}}",
+      "offset": "{-3,-30}",
+      "rotated": false,
+      "sourceColorRect": "{{383,289},{188,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0015.png": {
+      "frame": "{{388,1260},{188,122}}",
+      "offset": "{-3,-30}",
+      "rotated": false,
+      "sourceColorRect": "{{383,289},{188,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0016.png": {
+      "frame": "{{192,1578},{190,124}}",
+      "offset": "{-3,-31}",
+      "rotated": false,
+      "sourceColorRect": "{{382,289},{190,124}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0017.png": {
+      "frame": "{{0,1698},{190,122}}",
+      "offset": "{-3,-31}",
+      "rotated": false,
+      "sourceColorRect": "{{382,290},{190,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0018.png": {
+      "frame": "{{192,1454},{192,124}}",
+      "offset": "{-3,-31}",
+      "rotated": false,
+      "sourceColorRect": "{{381,289},{192,124}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0019.png": {
+      "frame": "{{0,1454},{192,124}}",
+      "offset": "{-4,-31}",
+      "rotated": false,
+      "sourceColorRect": "{{380,289},{192,124}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0020.png": {
+      "frame": "{{0,1088},{194,126}}",
+      "offset": "{-4,-31}",
+      "rotated": false,
+      "sourceColorRect": "{{379,288},{194,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0021.png": {
+      "frame": "{{194,1334},{194,120}}",
+      "offset": "{-4,-28}",
+      "rotated": false,
+      "sourceColorRect": "{{379,288},{194,120}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0022.png": {
+      "frame": "{{194,1214},{194,120}}",
+      "offset": "{-4,-29}",
+      "rotated": false,
+      "sourceColorRect": "{{379,289},{194,120}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0023.png": {
+      "frame": "{{0,1336},{194,118}}",
+      "offset": "{-5,-29}",
+      "rotated": false,
+      "sourceColorRect": "{{378,290},{194,118}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0024.png": {
+      "frame": "{{384,1504},{192,122}}",
+      "offset": "{-7,-28}",
+      "rotated": false,
+      "sourceColorRect": "{{377,287},{192,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0025.png": {
+      "frame": "{{0,1578},{192,120}}",
+      "offset": "{-7,-28}",
+      "rotated": false,
+      "sourceColorRect": "{{377,288},{192,120}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0026.png": {
+      "frame": "{{0,1214},{194,122}}",
+      "offset": "{-7,-28}",
+      "rotated": false,
+      "sourceColorRect": "{{376,287},{194,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0027.png": {
+      "frame": "{{194,1092},{194,122}}",
+      "offset": "{-7,-28}",
+      "rotated": false,
+      "sourceColorRect": "{{376,287},{194,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0028.png": {
+      "frame": "{{196,978},{196,114}}",
+      "offset": "{-7,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{375,288},{196,114}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0029.png": {
+      "frame": "{{0,974},{196,114}}",
+      "offset": "{-7,-25}",
+      "rotated": false,
+      "sourceColorRect": "{{375,288},{196,114}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0030.png": {
+      "frame": "{{0,498},{198,122}}",
+      "offset": "{-7,-22}",
+      "rotated": false,
+      "sourceColorRect": "{{374,281},{198,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0031.png": {
+      "frame": "{{196,738},{196,122}}",
+      "offset": "{-7,-22}",
+      "rotated": false,
+      "sourceColorRect": "{{375,281},{196,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0032.png": {
+      "frame": "{{198,376},{198,122}}",
+      "offset": "{-7,-22}",
+      "rotated": false,
+      "sourceColorRect": "{{374,281},{198,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0033.png": {
+      "frame": "{{0,734},{196,122}}",
+      "offset": "{-7,-22}",
+      "rotated": false,
+      "sourceColorRect": "{{375,281},{196,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0034.png": {
+      "frame": "{{0,376},{198,122}}",
+      "offset": "{-7,-23}",
+      "rotated": false,
+      "sourceColorRect": "{{374,282},{198,122}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0035.png": {
+      "frame": "{{0,620},{198,114}}",
+      "offset": "{-7,-18}",
+      "rotated": false,
+      "sourceColorRect": "{{374,281},{198,114}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0036.png": {
+      "frame": "{{196,860},{196,118}}",
+      "offset": "{-6,-16}",
+      "rotated": false,
+      "sourceColorRect": "{{376,277},{196,118}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0037.png": {
+      "frame": "{{0,856},{196,118}}",
+      "offset": "{-7,-16}",
+      "rotated": false,
+      "sourceColorRect": "{{375,277},{196,118}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0038.png": {
+      "frame": "{{198,618},{198,120}}",
+      "offset": "{-7,-17}",
+      "rotated": false,
+      "sourceColorRect": "{{374,277},{198,120}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0039.png": {
+      "frame": "{{198,498},{198,120}}",
+      "offset": "{-7,-16}",
+      "rotated": false,
+      "sourceColorRect": "{{374,276},{198,120}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0040.png": {
+      "frame": "{{200,126},{200,126}}",
+      "offset": "{-7,-19}",
+      "rotated": false,
+      "sourceColorRect": "{{373,276},{200,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0041.png": {
+      "frame": "{{0,126},{200,126}}",
+      "offset": "{-7,-19}",
+      "rotated": false,
+      "sourceColorRect": "{{373,276},{200,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0042.png": {
+      "frame": "{{200,252},{200,124}}",
+      "offset": "{-7,-21}",
+      "rotated": false,
+      "sourceColorRect": "{{373,279},{200,124}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0043.png": {
+      "frame": "{{0,252},{200,124}}",
+      "offset": "{-7,-21}",
+      "rotated": false,
+      "sourceColorRect": "{{373,279},{200,124}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0044.png": {
+      "frame": "{{0,0},{202,126}}",
+      "offset": "{-7,-21}",
+      "rotated": false,
+      "sourceColorRect": "{{372,278},{202,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0045.png": {
+      "frame": "{{202,0},{200,126}}",
+      "offset": "{-7,-21}",
+      "rotated": false,
+      "sourceColorRect": "{{373,278},{200,126}}",
+      "sourceSize": "{960,640}"
+    },
+    "shandiangou_xiao0046.png": {
+      "frame": "{{400,192},{184,130}}",
+      "offset": "{-5,-23}",
+      "rotated": true,
+      "sourceColorRect": "{{383,278},{184,130}}",
+      "sourceSize": "{960,640}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "2106.png",
+    "size": "{576,2010}",
+    "smartupdate": "$TexturePacker:SmartUpdate:86ee028eea176631dee64425e745b195:698cba21e106a3c06bc9d1bc4f6aa7ff:b803619c49a81477979673faa2ec9d03$",
+    "textureFileName": "2106.png"
+  }
+}

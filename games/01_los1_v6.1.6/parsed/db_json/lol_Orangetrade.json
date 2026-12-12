@@ -1,0 +1,406 @@
+{
+  "table": "Orangetrade",
+  "row_count": 50,
+  "rows": [
+    {
+      "serial": "ID",
+      "DebrisID": "道具ID",
+      "Debrisnum": "道具数量",
+      "OrangeID": "可兑换道具ID",
+      "Orangenum": "可兑换道具数量",
+      "rarity": "道具稀有度"
+    },
+    {
+      "serial": "serial",
+      "DebrisID": "DebrisID",
+      "Debrisnum": "Debrisnum",
+      "OrangeID": "OrangeID",
+      "Orangenum": "Orangenum",
+      "rarity": "rarity"
+    },
+    {
+      "serial": "1",
+      "DebrisID": "9014",
+      "Debrisnum": "180",
+      "OrangeID": "6028",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "2",
+      "DebrisID": "9015",
+      "Debrisnum": "200",
+      "OrangeID": "6029",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "3",
+      "DebrisID": "9016",
+      "Debrisnum": "180",
+      "OrangeID": "6025",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "4",
+      "DebrisID": "9017",
+      "Debrisnum": "210",
+      "OrangeID": "6026",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "5",
+      "DebrisID": "9018",
+      "Debrisnum": "180",
+      "OrangeID": "6027",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "6",
+      "DebrisID": "9019",
+      "Debrisnum": "190",
+      "OrangeID": "6030",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "7",
+      "DebrisID": "9020",
+      "Debrisnum": "190",
+      "OrangeID": "6031",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "8",
+      "DebrisID": "9021",
+      "Debrisnum": "240",
+      "OrangeID": "6032",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "9",
+      "DebrisID": "9001",
+      "Debrisnum": "80",
+      "OrangeID": "6111",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "10",
+      "DebrisID": "9001",
+      "Debrisnum": "80",
+      "OrangeID": "6113",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "11",
+      "DebrisID": "9001",
+      "Debrisnum": "80",
+      "OrangeID": "6112",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "12",
+      "DebrisID": "9001",
+      "Debrisnum": "80",
+      "OrangeID": "6114",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "13",
+      "DebrisID": "9001",
+      "Debrisnum": "80",
+      "OrangeID": "6116",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "14",
+      "DebrisID": "9001",
+      "Debrisnum": "80",
+      "OrangeID": "6115",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "15",
+      "DebrisID": "9001",
+      "Debrisnum": "80",
+      "OrangeID": "6117",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "16",
+      "DebrisID": "9001",
+      "Debrisnum": "80",
+      "OrangeID": "6119",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "17",
+      "DebrisID": "9001",
+      "Debrisnum": "80",
+      "OrangeID": "6118",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "18",
+      "DebrisID": "9001",
+      "Debrisnum": "100",
+      "OrangeID": "6120",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "19",
+      "DebrisID": "9002",
+      "Debrisnum": "90",
+      "OrangeID": "6421",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "20",
+      "DebrisID": "9002",
+      "Debrisnum": "90",
+      "OrangeID": "6423",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "21",
+      "DebrisID": "9002",
+      "Debrisnum": "90",
+      "OrangeID": "6422",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "22",
+      "DebrisID": "9002",
+      "Debrisnum": "90",
+      "OrangeID": "6424",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "23",
+      "DebrisID": "9002",
+      "Debrisnum": "90",
+      "OrangeID": "6426",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "24",
+      "DebrisID": "9002",
+      "Debrisnum": "90",
+      "OrangeID": "6425",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "25",
+      "DebrisID": "9002",
+      "Debrisnum": "90",
+      "OrangeID": "6427",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "26",
+      "DebrisID": "9002",
+      "Debrisnum": "90",
+      "OrangeID": "6429",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "27",
+      "DebrisID": "9002",
+      "Debrisnum": "90",
+      "OrangeID": "6428",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "28",
+      "DebrisID": "9002",
+      "Debrisnum": "110",
+      "OrangeID": "6430",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "29",
+      "DebrisID": "9003",
+      "Debrisnum": "100",
+      "OrangeID": "6431",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "30",
+      "DebrisID": "9003",
+      "Debrisnum": "100",
+      "OrangeID": "6433",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "31",
+      "DebrisID": "9003",
+      "Debrisnum": "100",
+      "OrangeID": "6432",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "32",
+      "DebrisID": "9003",
+      "Debrisnum": "100",
+      "OrangeID": "6434",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "33",
+      "DebrisID": "9003",
+      "Debrisnum": "100",
+      "OrangeID": "6436",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "34",
+      "DebrisID": "9003",
+      "Debrisnum": "100",
+      "OrangeID": "6435",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "35",
+      "DebrisID": "9003",
+      "Debrisnum": "100",
+      "OrangeID": "6437",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "36",
+      "DebrisID": "9003",
+      "Debrisnum": "100",
+      "OrangeID": "6439",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "37",
+      "DebrisID": "9003",
+      "Debrisnum": "100",
+      "OrangeID": "6438",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "38",
+      "DebrisID": "9003",
+      "Debrisnum": "120",
+      "OrangeID": "6440",
+      "Orangenum": "1",
+      "rarity": "1"
+    },
+    {
+      "serial": "39",
+      "DebrisID": "9004",
+      "Debrisnum": "110",
+      "OrangeID": "6441",
+      "Orangenum": "1",
+      "rarity": "2"
+    },
+    {
+      "serial": "40",
+      "DebrisID": "9004",
+      "Debrisnum": "110",
+      "OrangeID": "6443",
+      "Orangenum": "1",
+      "rarity": "2"
+    },
+    {
+      "serial": "41",
+      "DebrisID": "9004",
+      "Debrisnum": "110",
+      "OrangeID": "6442",
+      "Orangenum": "1",
+      "rarity": "2"
+    },
+    {
+      "serial": "42",
+      "DebrisID": "9004",
+      "Debrisnum": "110",
+      "OrangeID": "6444",
+      "Orangenum": "1",
+      "rarity": "2"
+    },
+    {
+      "serial": "43",
+      "DebrisID": "9004",
+      "Debrisnum": "110",
+      "OrangeID": "6446",
+      "Orangenum": "1",
+      "rarity": "2"
+    },
+    {
+      "serial": "44",
+      "DebrisID": "9004",
+      "Debrisnum": "110",
+      "OrangeID": "6445",
+      "Orangenum": "1",
+      "rarity": "2"
+    },
+    {
+      "serial": "45",
+      "DebrisID": "9004",
+      "Debrisnum": "110",
+      "OrangeID": "6447",
+      "Orangenum": "1",
+      "rarity": "2"
+    },
+    {
+      "serial": "46",
+      "DebrisID": "9004",
+      "Debrisnum": "110",
+      "OrangeID": "6449",
+      "Orangenum": "1",
+      "rarity": "2"
+    },
+    {
+      "serial": "47",
+      "DebrisID": "9004",
+      "Debrisnum": "110",
+      "OrangeID": "6448",
+      "Orangenum": "1",
+      "rarity": "2"
+    },
+    {
+      "serial": "48",
+      "DebrisID": "9004",
+      "Debrisnum": "130",
+      "OrangeID": "6450",
+      "Orangenum": "1",
+      "rarity": "2"
+    }
+  ]
+}

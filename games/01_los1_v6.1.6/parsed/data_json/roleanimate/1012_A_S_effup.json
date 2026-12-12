@@ -1,0 +1,25 @@
+{
+  "frames": {
+    "1012_A_S_effup/0000": {
+      "frame": "{{2,2},{34,8}}",
+      "offset": "{4,12}",
+      "rotated": true,
+      "sourceColorRect": "{{227,144},{34,8}}",
+      "sourceSize": "{480,320}"
+    },
+    "1012_A_S_effup/0001": {
+      "frame": "{{2,2},{34,8}}",
+      "offset": "{4,12}",
+      "rotated": true,
+      "sourceColorRect": "{{227,144},{34,8}}",
+      "sourceSize": "{480,320}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "1012_A_S_effup.png",
+    "size": "{16,64}",
+    "smartupdate": "$TexturePacker:SmartUpdate:6e49c071339cb5645a69a2bb3a983a42:1/1$",
+    "textureFileName": "1012_A_S_effup.png"
+  }
+}

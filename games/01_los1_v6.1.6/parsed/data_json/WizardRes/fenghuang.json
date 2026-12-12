@@ -1,0 +1,67 @@
+{
+  "frames": {
+    "fenghuang0001.png": {
+      "frame": "{{262,904},{242,292}}",
+      "offset": "{-24,10}",
+      "rotated": false,
+      "sourceColorRect": "{{335,164},{242,292}}",
+      "sourceSize": "{960,640}"
+    },
+    "fenghuang0002.png": {
+      "frame": "{{270,572},{232,258}}",
+      "offset": "{-21,30}",
+      "rotated": false,
+      "sourceColorRect": "{{343,161},{232,258}}",
+      "sourceSize": "{960,640}"
+    },
+    "fenghuang0003.png": {
+      "frame": "{{0,278},{322,256}}",
+      "offset": "{-17,34}",
+      "rotated": true,
+      "sourceColorRect": "{{302,158},{322,256}}",
+      "sourceSize": "{960,640}"
+    },
+    "fenghuang0004.png": {
+      "frame": "{{0,904},{262,286}}",
+      "offset": "{7,-7}",
+      "rotated": false,
+      "sourceColorRect": "{{356,184},{262,286}}",
+      "sourceSize": "{960,640}"
+    },
+    "fenghuang0005.png": {
+      "frame": "{{0,1190},{260,288}}",
+      "offset": "{6,-6}",
+      "rotated": false,
+      "sourceColorRect": "{{356,182},{260,288}}",
+      "sourceSize": "{960,640}"
+    },
+    "fenghuang0006.png": {
+      "frame": "{{256,278},{254,294}}",
+      "offset": "{3,-10}",
+      "rotated": false,
+      "sourceColorRect": "{{356,183},{254,294}}",
+      "sourceSize": "{960,640}"
+    },
+    "fenghuang0007.png": {
+      "frame": "{{0,0},{306,278}}",
+      "offset": "{8,-18}",
+      "rotated": false,
+      "sourceColorRect": "{{335,199},{306,278}}",
+      "sourceSize": "{960,640}"
+    },
+    "fenghuang0008.png": {
+      "frame": "{{0,600},{270,304}}",
+      "offset": "{-27,-5}",
+      "rotated": false,
+      "sourceColorRect": "{{318,173},{270,304}}",
+      "sourceSize": "{960,640}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "fenghuang.png",
+    "size": "{510,1478}",
+    "smartupdate": "$TexturePacker:SmartUpdate:28ce30efa1ff09cd5e8c3325147017f3:c8defe09611a44fe0004883ea1329565:c523ca4b977ce6f523f85ef4e1dcaf32$",
+    "textureFileName": "fenghuang.png"
+  }
+}

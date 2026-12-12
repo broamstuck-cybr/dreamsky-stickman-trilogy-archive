@@ -1,0 +1,214 @@
+{
+  "frames": {
+    "400011.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 0,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000110.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 491,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000111.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 0,
+      "y": 331,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000112.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 491,
+      "y": 331,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000113.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 0,
+      "y": 662,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000114.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 491,
+      "y": 662,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000115.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 0,
+      "y": 993,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000116.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 491,
+      "y": 993,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000117.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 0,
+      "y": 1324,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000118.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 491,
+      "y": 1324,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000119.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 0,
+      "y": 1655,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "400012.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 491,
+      "y": 1655,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "4000120.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 0,
+      "y": 1986,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "400013.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 491,
+      "y": 1986,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "400014.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 0,
+      "y": 2317,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "400015.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 491,
+      "y": 2317,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "400016.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 0,
+      "y": 2648,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "400017.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 491,
+      "y": 2648,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "400018.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 0,
+      "y": 2979,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "400019.png": {
+      "width": 490,
+      "height": 330,
+      "originalWidth": 490,
+      "originalHeight": 330,
+      "x": 491,
+      "y": 2979,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    }
+  },
+  "metadata": {
+    "format": 0,
+    "textureFileName": "worldboss0.png",
+    "realTextureFileName": "worldboss0.png",
+    "size": "{1024,4096}"
+  },
+  "texture": {
+    "width": 1024,
+    "height": 4096
+  }
+}

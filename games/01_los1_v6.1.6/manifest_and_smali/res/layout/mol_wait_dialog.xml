@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="@dimen/mol_padding_dialog_width" android:layout_width="@dimen/mol_dialog_width" android:layout_height="@dimen/mol_pb_wait_height">
+        <ProgressBar android:id="@id/mol_progress" android:paddingTop="@dimen/mold_padding" android:layout_width="@dimen/mol_pb_size" android:layout_height="@dimen/mol_pb_size" />
+        <TextView android:textSize="@dimen/mol_item_text2" android:textColor="@color/mol_gray_1" android:id="@id/mol_wait_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mol_line_padding" android:text="@string/mol_wati_dialog_info" />
+        <LinearLayout android:gravity="bottom" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/mol_loading_dialog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/mol_logo" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,523 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity438884329",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "panel_bg",
+        "position": [
+          480.0,
+          320.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          770.0,
+          500.0
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_home",
+        "position": [
+          211.0,
+          482.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          132.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_rank_btn_title_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/ui_arena_rank_btn_title_2.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/ui_arena_rank_btn_title_1.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "本国排行"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_country",
+        "position": [
+          498.0,
+          482.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          132.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_rank_btn_title_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/ui_arena_rank_btn_title_2.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/ui_arena_rank_btn_title_1.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "国家排行"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_world",
+        "position": [
+          354.0,
+          482.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          132.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_rank_btn_title_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/ui_arena_rank_btn_title_2.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/ui_arena_rank_btn_title_1.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "世界排行"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg2",
+        "position": [
+          480.0,
+          273.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          750.0,
+          380.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_4.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "img_bg3",
+            "position": [
+              375.0,
+              150.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              710.0,
+              260.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/ui_arena_bg_4.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "img_country_icon",
+            "position": [
+              55.0,
+              329.0
+            ],
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              40.0,
+              40.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/CN.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "lab_date",
+            "position": [
+              103.0,
+              350.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.5
+            ],
+            "size": [
+              269.0,
+              31.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "2017年第50期本国排行"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "lab_count_down",
+            "position": [
+              101.0,
+              311.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.5
+            ],
+            "size": [
+              233.0,
+              28.0
+            ],
+            "color_rgba": [
+              255,
+              46,
+              128,
+              31
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "距离结束：1天16小时"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "img_home_icon",
+            "position": [
+              443.0,
+              306.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              40.0,
+              40.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/CN.png"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "lab_old_date",
+                "position": [
+                  1.0,
+                  64.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.5
+                ],
+                "size": [
+                  165.0,
+                  31.0
+                ],
+                "color_rgba": [
+                  255,
+                  0,
+                  0,
+                  0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "2017年第49期"
+                  }
+                ]
+              },
+              {
+                "class": "Text",
+                "name": "lab_home_rank",
+                "position": [
+                  55.0,
+                  20.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.5
+                ],
+                "size": [
+                  97.0,
+                  23.0
+                ],
+                "color_rgba": [
+                  255,
+                  0,
+                  0,
+                  0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "本国排行:2"
+                  }
+                ]
+              },
+              {
+                "class": "Button",
+                "name": "btn_receive",
+                "position": [
+                  239.0,
+                  20.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.5,
+                  0.5
+                ],
+                "size": [
+                  103.0,
+                  37.0
+                ],
+                "resources": [
+                  {
+                    "field": 1,
+                    "path": "common_res/ui_btn_1_1.png"
+                  },
+                  {
+                    "field": 2,
+                    "path": "common_res/ui_btn_1_2.png"
+                  },
+                  {
+                    "field": 3,
+                    "path": "common_res/ui_btn_1_2.png"
+                  }
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 5,
+                    "value": "领取奖励"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title",
+        "position": [
+          480.0,
+          537.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          108.0,
+          42.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "排行榜"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          846.0,
+          553.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "panel_tab_size",
+        "position": [
+          130.0,
+          105.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          700.0,
+          257.0
+        ]
+      }
+    ]
+  }
+}

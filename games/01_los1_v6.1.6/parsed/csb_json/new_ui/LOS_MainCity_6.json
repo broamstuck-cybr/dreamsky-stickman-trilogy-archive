@@ -1,0 +1,159 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity200292633",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      1650.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_6",
+        "position": [
+          859.0,
+          160.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          1719.0,
+          321.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/g_960x640_6.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_6",
+        "position": [
+          301.0,
+          293.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          150.0,
+          30.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "SingleNode",
+        "name": "node_role",
+        "position": [
+          223.0,
+          84.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_LAB_6",
+        "position": [
+          229.0,
+          64.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          137.0,
+          29.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/HeroAltar.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_6",
+        "position": [
+          227.0,
+          140.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          200.0,
+          200.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/touming.png"
+          },
+          {
+            "field": 2,
+            "path": "MainCity/touming.png"
+          },
+          {
+            "field": 3,
+            "path": "MainCity/touming.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "frames": {
+    "shaco_E2_role/0000": {
+      "frame": "{{2,2},{68,12}}",
+      "offset": "{18,0}",
+      "rotated": true,
+      "sourceColorRect": "{{259,194},{68,12}}",
+      "sourceSize": "{550,400}"
+    },
+    "shaco_E2_role/0001": {
+      "frame": "{{2,2},{68,12}}",
+      "offset": "{18,0}",
+      "rotated": true,
+      "sourceColorRect": "{{259,194},{68,12}}",
+      "sourceSize": "{550,400}"
+    },
+    "shaco_E2_role/0002": {
+      "frame": "{{2,2},{68,12}}",
+      "offset": "{18,0}",
+      "rotated": true,
+      "sourceColorRect": "{{259,194},{68,12}}",
+      "sourceSize": "{550,400}"
+    },
+    "shaco_E2_role/0003": {
+      "frame": "{{2,2},{68,12}}",
+      "offset": "{18,0}",
+      "rotated": true,
+      "sourceColorRect": "{{259,194},{68,12}}",
+      "sourceSize": "{550,400}"
+    },
+    "shaco_E2_role/0004": {
+      "frame": "{{2,2},{68,12}}",
+      "offset": "{18,0}",
+      "rotated": true,
+      "sourceColorRect": "{{259,194},{68,12}}",
+      "sourceSize": "{550,400}"
+    },
+    "shaco_E2_role/0005": {
+      "frame": "{{2,2},{68,12}}",
+      "offset": "{18,0}",
+      "rotated": true,
+      "sourceColorRect": "{{259,194},{68,12}}",
+      "sourceSize": "{550,400}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "shaco_E2_role.png",
+    "size": "{16,128}",
+    "smartupdate": "$TexturePacker:SmartUpdate:b2b97dc032af3a53460ec4344ef18318:1/1$",
+    "textureFileName": "shaco_E2_role.png"
+  }
+}

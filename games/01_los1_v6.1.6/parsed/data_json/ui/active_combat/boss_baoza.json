@@ -1,0 +1,81 @@
+{
+  "frames": {
+    "bao0002.png": {
+      "frame": "{{0,900},{195,176}}",
+      "offset": "{-9,-6}",
+      "rotated": false,
+      "sourceColorRect": "{{30,40},{195,176}}",
+      "sourceSize": "{273,244}"
+    },
+    "bao0003.png": {
+      "frame": "{{0,677},{223,196}}",
+      "offset": "{-6,-8}",
+      "rotated": true,
+      "sourceColorRect": "{{19,32},{223,196}}",
+      "sourceSize": "{273,244}"
+    },
+    "bao0004.png": {
+      "frame": "{{0,454},{223,196}}",
+      "offset": "{-6,-8}",
+      "rotated": true,
+      "sourceColorRect": "{{19,32},{223,196}}",
+      "sourceSize": "{273,244}"
+    },
+    "bao0005.png": {
+      "frame": "{{0,227},{227,202}}",
+      "offset": "{-6,-7}",
+      "rotated": true,
+      "sourceColorRect": "{{17,28},{227,202}}",
+      "sourceSize": "{273,244}"
+    },
+    "bao0006.png": {
+      "frame": "{{0,0},{227,202}}",
+      "offset": "{-6,-7}",
+      "rotated": true,
+      "sourceColorRect": "{{17,28},{227,202}}",
+      "sourceSize": "{273,244}"
+    },
+    "bao0007.png": {
+      "frame": "{{0,1289},{213,194}}",
+      "offset": "{-12,-8}",
+      "rotated": true,
+      "sourceColorRect": "{{18,33},{213,194}}",
+      "sourceSize": "{273,244}"
+    },
+    "bao0008.png": {
+      "frame": "{{0,1076},{213,194}}",
+      "offset": "{-12,-8}",
+      "rotated": true,
+      "sourceColorRect": "{{18,33},{213,194}}",
+      "sourceSize": "{273,244}"
+    },
+    "bao0009.png": {
+      "frame": "{{0,1711},{205,170}}",
+      "offset": "{-15,5}",
+      "rotated": true,
+      "sourceColorRect": "{{19,32},{205,170}}",
+      "sourceSize": "{273,244}"
+    },
+    "bao0010.png": {
+      "frame": "{{0,1502},{209,170}}",
+      "offset": "{-17,5}",
+      "rotated": true,
+      "sourceColorRect": "{{15,32},{209,170}}",
+      "sourceSize": "{273,244}"
+    },
+    "bao0011.png": {
+      "frame": "{{0,1916},{57,40}}",
+      "offset": "{-78,-52}",
+      "rotated": false,
+      "sourceColorRect": "{{30,154},{57,40}}",
+      "sourceSize": "{273,244}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "boss_baoza.png",
+    "size": "{202,1956}",
+    "smartupdate": "$TexturePacker:SmartUpdate:1376fe4d2e270aecfd4f84e84f2bac8a:4106e54ec9e54276fafa0d405df11cb5:042258d8baf9e04f56a715287603eae0$",
+    "textureFileName": "boss_baoza.png"
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity648286225",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "panel_bg",
+        "position": [
+          480.0,
+          320.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          520.0,
+          460.0
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg",
+        "position": [
+          481.0,
+          301.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          500.0,
+          400.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/img_general_hui.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_title_bg",
+        "position": [
+          480.0,
+          515.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          244.0,
+          59.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_result_title_bg_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_title",
+            "position": [
+              122.0,
+              38.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              132.0,
+              34.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "YOU WIN"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_rank_title",
+        "position": [
+          325.0,
+          387.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          78.0,
+          32.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "RANK"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_rank",
+        "position": [
+          622.0,
+          386.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          64.0,
+          32.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "+964"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_time_title",
+        "position": [
+          325.0,
+          447.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          112.0,
+          32.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "战斗用时"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_time",
+        "position": [
+          622.0,
+          446.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          50.0,
+          32.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "26S"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_reward_bg",
+        "position": [
+          480.0,
+          330.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          168.0,
+          33.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_bg_6.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_reward",
+            "position": [
+              84.0,
+              16.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              52.0,
+              31.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "奖励"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_share",
+        "position": [
+          578.0,
+          144.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          103.0,
+          45.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "分享"
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "panel_drop",
+        "position": [
+          255.0,
+          170.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          450.0,
+          140.0
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_sure",
+        "position": [
+          374.0,
+          142.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          103.0,
+          45.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "确定"
+          }
+        ]
+      }
+    ]
+  }
+}

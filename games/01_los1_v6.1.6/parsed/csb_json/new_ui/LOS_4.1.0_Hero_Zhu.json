@@ -1,0 +1,679 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity629187029",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg_hei",
+        "position": [
+          314.0,
+          233.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          624.0,
+          435.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Bg_hui",
+        "position": [
+          316.0,
+          213.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          600.0,
+          360.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_3.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_TITLE",
+        "position": [
+          322.0,
+          424.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          101.0,
+          26.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_colse",
+        "position": [
+          599.0,
+          421.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_DT",
+        "position": [
+          314.0,
+          280.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          580.0,
+          209.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/IMG_beijing_3.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_DAY",
+        "position": [
+          22.0,
+          409.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          92.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ScrollView",
+        "name": "SCRO_1",
+        "position": [
+          24.0,
+          176.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          580.0,
+          200.0
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_WEEK",
+        "position": [
+          564.0,
+          353.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          50.0,
+          53.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/button_3.png"
+          },
+          {
+            "field": 2,
+            "path": "HeroCopy/button_3.png"
+          },
+          {
+            "field": 3,
+            "path": "HeroCopy/button_3.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_WEEK",
+        "position": [
+          563.0,
+          339.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          46.0,
+          14.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Copy_n",
+        "position": [
+          22.0,
+          159.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_ICON_1",
+        "position": [
+          59.0,
+          112.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          60.0,
+          61.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/IMG_zhuangbeidi_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_ICON_2",
+        "position": [
+          143.0,
+          112.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          60.0,
+          61.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/IMG_zhuangbeidi_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "Image_item1",
+        "position": [
+          59.0,
+          112.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          60.0,
+          61.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/IMG_zhuangbeidi_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "Image_item2",
+        "position": [
+          143.0,
+          112.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          60.0,
+          61.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/IMG_zhuangbeidi_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Help",
+        "position": [
+          41.0,
+          55.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          22.0,
+          22.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_info_2_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Help",
+        "position": [
+          55.0,
+          59.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Help_xian",
+        "position": [
+          73.0,
+          45.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          32.0,
+          2.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/IMG_hengtiao_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_BOSS",
+        "position": [
+          332.0,
+          84.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          149.0,
+          78.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/IMG_boss_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Time",
+        "position": [
+          516.0,
+          143.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          14.0,
+          21.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/IMG_loudou_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Time",
+        "position": [
+          527.0,
+          143.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          92.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_Star",
+        "position": [
+          545.0,
+          92.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          103.0,
+          37.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_NUM_T",
+        "position": [
+          555.0,
+          53.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_NUM",
+        "position": [
+          564.0,
+          53.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          83.0,
+          21.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      }
+    ]
+  }
+}

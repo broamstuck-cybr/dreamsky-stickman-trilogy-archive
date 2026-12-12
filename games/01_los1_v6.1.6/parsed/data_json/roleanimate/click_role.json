@@ -1,0 +1,95 @@
+{
+  "frames": {
+    "click_role/0000": {
+      "frame": "{{102,222},{80,80}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{60,60},{80,80}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0001": {
+      "frame": "{{102,222},{80,80}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{60,60},{80,80}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0002": {
+      "frame": "{{2,222},{98,98}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{51,51},{98,98}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0003": {
+      "frame": "{{2,222},{98,98}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{51,51},{98,98}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0004": {
+      "frame": "{{112,112},{108,108}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{46,46},{108,108}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0005": {
+      "frame": "{{112,112},{108,108}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{46,46},{108,108}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0006": {
+      "frame": "{{2,112},{108,108}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{46,46},{108,108}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0007": {
+      "frame": "{{2,112},{108,108}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{46,46},{108,108}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0008": {
+      "frame": "{{112,2},{108,108}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{46,46},{108,108}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0009": {
+      "frame": "{{112,2},{108,108}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{46,46},{108,108}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0010": {
+      "frame": "{{2,2},{108,108}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{46,46},{108,108}}",
+      "sourceSize": "{200,200}"
+    },
+    "click_role/0011": {
+      "frame": "{{2,2},{108,108}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{46,46},{108,108}}",
+      "sourceSize": "{200,200}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "click_role.png",
+    "size": "{256,512}",
+    "smartupdate": "$TexturePacker:SmartUpdate:22ee7b99da4c7be8357949e1a96eae66:1/1$",
+    "textureFileName": "click_role.png"
+  }
+}

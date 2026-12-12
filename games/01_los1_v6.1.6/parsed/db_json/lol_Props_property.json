@@ -1,0 +1,61 @@
+{
+  "table": "Props_property",
+  "row_count": 11,
+  "rows": [
+    {
+      "id": "道具ID",
+      "name": "道具名称",
+      "addition": "属性加成"
+    },
+    {
+      "id": "id",
+      "name": "name",
+      "addition": "addition"
+    },
+    {
+      "id": "5453",
+      "name": "增加攻击100%",
+      "addition": "130"
+    },
+    {
+      "id": "5454",
+      "name": "增加防御100%",
+      "addition": "130"
+    },
+    {
+      "id": "5455",
+      "name": "增加生命100%",
+      "addition": "130"
+    },
+    {
+      "id": "5456",
+      "name": "积分加成5%",
+      "addition": "105"
+    },
+    {
+      "id": "5457",
+      "name": "积分加成10%",
+      "addition": "110"
+    },
+    {
+      "id": "5458",
+      "name": "积分加成15%",
+      "addition": "115"
+    },
+    {
+      "id": "5459",
+      "name": "金币爆率增加10%",
+      "addition": "110"
+    },
+    {
+      "id": "5460",
+      "name": "金币爆率增加15%",
+      "addition": "115"
+    },
+    {
+      "id": "5461",
+      "name": "金币爆率增加20%",
+      "addition": "120"
+    }
+  ]
+}

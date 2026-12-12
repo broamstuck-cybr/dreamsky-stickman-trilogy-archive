@@ -1,0 +1,517 @@
+{
+  "table": "effect",
+  "row_count": 73,
+  "rows": [
+    {
+      "serial": 0,
+      "id": "������Ч",
+      "res": "��ЧID",
+      "sound": "��ЧID",
+      "random": "�Ƕ�������"
+    },
+    {
+      "serial": 1,
+      "id": "1",
+      "res": "1",
+      "sound": "1",
+      "random": "1"
+    },
+    {
+      "serial": 2,
+      "id": "2",
+      "res": "2",
+      "sound": "2",
+      "random": "0"
+    },
+    {
+      "serial": 3,
+      "id": "/步骤ID",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 4,
+      "id": "id",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 5,
+      "id": "101",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 6,
+      "id": "102",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 7,
+      "id": "103",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 8,
+      "id": "104",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 9,
+      "id": "105",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 10,
+      "id": "201",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 11,
+      "id": "202",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 12,
+      "id": "203",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 13,
+      "id": "204",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 14,
+      "id": "205",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 15,
+      "id": "206",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 16,
+      "id": "207",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 17,
+      "id": "301",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 18,
+      "id": "302",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 19,
+      "id": "303",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 20,
+      "id": "401",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 21,
+      "id": "402",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 22,
+      "id": "403",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 23,
+      "id": "501",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 24,
+      "id": "502",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 25,
+      "id": "503",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 26,
+      "id": "601",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 27,
+      "id": "602",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 28,
+      "id": "603",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 29,
+      "id": "701",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 30,
+      "id": "702",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 31,
+      "id": "703",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 32,
+      "id": "801",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 33,
+      "id": "802",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 34,
+      "id": "803",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 35,
+      "id": "804",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 36,
+      "id": "901",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 37,
+      "id": "1001",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 38,
+      "id": "/步骤ID",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 39,
+      "id": "id",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 40,
+      "id": "101",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 41,
+      "id": "102",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 42,
+      "id": "103",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 43,
+      "id": "104",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 44,
+      "id": "105",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 45,
+      "id": "201",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 46,
+      "id": "202",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 47,
+      "id": "203",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 48,
+      "id": "204",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 49,
+      "id": "205",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 50,
+      "id": "206",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 51,
+      "id": "207",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 52,
+      "id": "301",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 53,
+      "id": "302",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 54,
+      "id": "303",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 55,
+      "id": "401",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 56,
+      "id": "402",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 57,
+      "id": "403",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 58,
+      "id": "501",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 59,
+      "id": "502",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 60,
+      "id": "503",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 61,
+      "id": "601",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 62,
+      "id": "602",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 63,
+      "id": "603",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 64,
+      "id": "701",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 65,
+      "id": "702",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 66,
+      "id": "703",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 67,
+      "id": "801",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 68,
+      "id": "802",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 69,
+      "id": "803",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 70,
+      "id": "804",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 71,
+      "id": "901",
+      "res": null,
+      "sound": null,
+      "random": null
+    },
+    {
+      "serial": 72,
+      "id": "1001",
+      "res": null,
+      "sound": null,
+      "random": null
+    }
+  ]
+}

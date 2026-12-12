@@ -1,0 +1,172 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity25048295",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      1650.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_1",
+        "position": [
+          733.0,
+          319.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          1650.0,
+          640.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/g_960x640_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_1",
+        "position": [
+          948.0,
+          434.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          150.0,
+          30.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ArmatureNode",
+        "name": "arm_1",
+        "position": [
+          995.943,
+          376.961
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          0.0,
+          0.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "",
+            "plist": "MainCity/home_lightning.ExportJson"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Animation1"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_LAB_1",
+        "position": [
+          988.0,
+          393.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          129.0,
+          27.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/Challenge.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_1",
+        "position": [
+          988.0,
+          348.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          200.0,
+          210.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/touming.png"
+          },
+          {
+            "field": 2,
+            "path": "MainCity/touming.png"
+          },
+          {
+            "field": 3,
+            "path": "MainCity/touming.png"
+          }
+        ]
+      }
+    ]
+  }
+}

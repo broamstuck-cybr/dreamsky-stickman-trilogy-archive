@@ -1,0 +1,146 @@
+{
+  "table": "hitLevel",
+  "row_count": 14,
+  "rows": [
+    {
+      "serial": "0",
+      "id": "击打效果",
+      "shark": "震动级别",
+      "frame": "停顿帧数",
+      "fps": "fps",
+      "fpstime": "持续时间",
+      "object": "对象",
+      "hited": "是否击中生效"
+    },
+    {
+      "serial": "1",
+      "id": "0",
+      "shark": "0",
+      "frame": "0",
+      "fps": "30",
+      "fpstime": "0",
+      "object": "0",
+      "hited": "1"
+    },
+    {
+      "serial": "2",
+      "id": "1",
+      "shark": "1",
+      "frame": "0",
+      "fps": "30",
+      "fpstime": "0",
+      "object": "1",
+      "hited": "1"
+    },
+    {
+      "serial": "3",
+      "id": "2",
+      "shark": "2",
+      "frame": "2",
+      "fps": "25",
+      "fpstime": "0.2",
+      "object": "1",
+      "hited": "1"
+    },
+    {
+      "serial": "4",
+      "id": "3",
+      "shark": "3",
+      "frame": "3",
+      "fps": "20",
+      "fpstime": "0.3",
+      "object": "1",
+      "hited": "1"
+    },
+    {
+      "serial": "5",
+      "id": "4",
+      "shark": "4",
+      "frame": "4",
+      "fps": "15",
+      "fpstime": "0.4",
+      "object": "1",
+      "hited": "1"
+    },
+    {
+      "serial": "6",
+      "id": "5",
+      "shark": "5",
+      "frame": "4",
+      "fps": "5",
+      "fpstime": "0.5",
+      "object": "1",
+      "hited": "1"
+    },
+    {
+      "serial": "7",
+      "id": "6",
+      "shark": "5",
+      "frame": "0",
+      "fps": "30",
+      "fpstime": "0",
+      "object": "2",
+      "hited": "0"
+    },
+    {
+      "serial": "8",
+      "id": "7",
+      "shark": "0",
+      "frame": "0",
+      "fps": "15",
+      "fpstime": "1",
+      "object": "2",
+      "hited": "0"
+    },
+    {
+      "serial": "9",
+      "id": "8",
+      "shark": "1",
+      "frame": "0",
+      "fps": "30",
+      "fpstime": "0",
+      "object": "2",
+      "hited": "0"
+    },
+    {
+      "serial": "10",
+      "id": "9",
+      "shark": "3",
+      "frame": "3",
+      "fps": "20",
+      "fpstime": "0.3",
+      "object": "1",
+      "hited": "1"
+    },
+    {
+      "serial": "11",
+      "id": "10",
+      "shark": "3",
+      "frame": "5",
+      "fps": "20",
+      "fpstime": "0.3",
+      "object": "1",
+      "hited": "1"
+    },
+    {
+      "serial": "12",
+      "id": "11",
+      "shark": "4",
+      "frame": "7",
+      "fps": "15",
+      "fpstime": "0.4",
+      "object": "1",
+      "hited": "1"
+    },
+    {
+      "serial": "13",
+      "id": "12",
+      "shark": "4",
+      "frame": "6",
+      "fps": "10",
+      "fpstime": "0.4",
+      "object": "1",
+      "hited": "1"
+    }
+  ]
+}

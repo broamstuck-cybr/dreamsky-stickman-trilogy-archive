@@ -1,0 +1,102 @@
+{
+  "frames": {
+    "Boss_role/0000": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0001": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0002": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0003": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0004": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0005": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0006": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0007": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0008": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0009": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0010": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0011": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    },
+    "Boss_role/0012": {
+      "frame": "{{2,2},{1,1}}",
+      "offset": "{-249.5,249.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{500,500}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "Boss_role.png",
+    "size": "{8,8}",
+    "smartupdate": "$TexturePacker:SmartUpdate:60df3f32e4b5931447b6eb763722b650:1/1$",
+    "textureFileName": "Boss_role.png"
+  }
+}

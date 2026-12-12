@@ -1,0 +1,77 @@
+{
+  "frames": {
+    "1012A_A_S_effup/0000": {
+      "aliases": [],
+      "spriteOffset": "{2,11}",
+      "spriteSize": "{70,8}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{365,1},{70,8}}",
+      "textureRotated": false
+    },
+    "1012A_A_S_effup/0001": {
+      "aliases": [],
+      "spriteOffset": "{2,11}",
+      "spriteSize": "{70,8}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{437,1},{70,8}}",
+      "textureRotated": false
+    },
+    "1012A_A_S_effup/0002": {
+      "aliases": [],
+      "spriteOffset": "{1,11}",
+      "spriteSize": "{70,10}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{231,1},{70,10}}",
+      "textureRotated": false
+    },
+    "1012A_A_S_effup/0003": {
+      "aliases": [],
+      "spriteOffset": "{1,11}",
+      "spriteSize": "{70,10}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{231,1},{70,10}}",
+      "textureRotated": false
+    },
+    "1012A_A_S_effup/0004": {
+      "aliases": [],
+      "spriteOffset": "{-2,12}",
+      "spriteSize": "{78,10}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{78,10}}",
+      "textureRotated": false
+    },
+    "1012A_A_S_effup/0005": {
+      "aliases": [],
+      "spriteOffset": "{0,12}",
+      "spriteSize": "{74,10}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{81,1},{74,10}}",
+      "textureRotated": false
+    },
+    "1012A_A_S_effup/0006": {
+      "aliases": [],
+      "spriteOffset": "{0,11}",
+      "spriteSize": "{72,10}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{157,1},{72,10}}",
+      "textureRotated": false
+    },
+    "1012A_A_S_effup/0007": {
+      "aliases": [],
+      "spriteOffset": "{6,11}",
+      "spriteSize": "{60,10}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{303,1},{60,10}}",
+      "textureRotated": false
+    }
+  },
+  "metadata": {
+    "format": 3,
+    "pixelFormat": "RGBA8888",
+    "premultiplyAlpha": false,
+    "realTextureFileName": "1012A_A_S_effup.png",
+    "size": "{508,12}",
+    "smartupdate": "$TexturePacker:SmartUpdate:48bca61f4421858d0e9c010c9e3c35bd:e92445d124fb829a8fd710d386a944d2:b6f4c2606856396ad49038b28111a323$",
+    "textureFileName": "1012A_A_S_effup.png"
+  }
+}

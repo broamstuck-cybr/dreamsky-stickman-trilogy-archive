@@ -1,0 +1,509 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity127177943",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "panel_bg_1",
+        "position": [
+          480.0,
+          320.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          770.0,
+          460.0
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title",
+        "position": [
+          479.0,
+          522.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          108.0,
+          42.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "竞技场"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_1",
+        "position": [
+          480.0,
+          300.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          744.0,
+          389.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_bg_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "img_bg_2",
+            "position": [
+              372.0,
+              194.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              744.0,
+              389.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/ui_arena_bg_2.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          847.0,
+          532.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_promition",
+        "position": [
+          295.0,
+          278.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          222.0,
+          299.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_main_btn_jinji_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/ui_arena_main_btn_jinji_1.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/ui_arena_main_btn_jinji_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_promition_day",
+            "position": [
+              111.0,
+              70.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              101.0,
+              26.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "周一~周五"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "lab_promition_title",
+            "position": [
+              111.0,
+              35.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              88.0,
+              26.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "晋级比赛"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_world",
+        "position": [
+          666.0,
+          278.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          229.0,
+          299.0
+        ],
+        "color_rgba": [
+          255,
+          76,
+          76,
+          78
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_main_btn_shijie_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/ui_arena_main_btn_shijie_1.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/ui_arena_main_btn_shijie_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_world_day",
+            "position": [
+              114.0,
+              74.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              101.0,
+              26.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "周六~周日"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "lab_world_title",
+            "position": [
+              114.0,
+              39.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              88.0,
+              26.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "世界比赛"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_rank",
+        "position": [
+          810.0,
+          465.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          55.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_btn_rank_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/ui_arena_btn_rank_1.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/ui_arena_btn_rank_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_rank",
+            "position": [
+              27.0,
+              3.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              48.0,
+              18.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "排行榜"
+              },
+              {
+                "field": 4,
+                "value": "排行榜"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_shop",
+        "position": [
+          742.0,
+          465.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          55.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_btn_shop_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/ui_arena_btn_shop_1.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/ui_arena_btn_shop_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_shop",
+            "position": [
+              27.0,
+              2.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              18.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "商城"
+              },
+              {
+                "field": 4,
+                "value": "商城"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_info",
+        "position": [
+          560.0,
+          521.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          32.0,
+          32.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_info_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_info_1_1.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_info_1_1.png"
+          }
+        ]
+      }
+    ]
+  }
+}

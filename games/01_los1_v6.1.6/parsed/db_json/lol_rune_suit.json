@@ -1,0 +1,171 @@
+{
+  "table": "rune_suit",
+  "row_count": 15,
+  "rows": [
+    {
+      "ID": "ID",
+      "name": "套装名称",
+      "runeID": "符文ID",
+      "suitaddition1": "套装加成1",
+      "suitaddition2": "套装加成2",
+      "suitaddition3": "套装加成3",
+      "suitaddition4": "套装加成4",
+      "suitaddition5": "套装加成5",
+      "suitaddition6": "套装加成6"
+    },
+    {
+      "ID": "ID",
+      "name": "name",
+      "runeID": "runeID",
+      "suitaddition1": "suitaddition1",
+      "suitaddition2": "suitaddition2",
+      "suitaddition3": "suitaddition3",
+      "suitaddition4": "suitaddition4",
+      "suitaddition5": "suitaddition5",
+      "suitaddition6": "suitaddition6"
+    },
+    {
+      "ID": "1",
+      "name": "光辉套装",
+      "runeID": "20001,20002,20003,20004,20005",
+      "suitaddition1": "2,30000",
+      "suitaddition2": "0",
+      "suitaddition3": "0",
+      "suitaddition4": "0",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "2",
+      "name": "暴力套装",
+      "runeID": "20006,20007,20008,20009,20010",
+      "suitaddition1": "0,10000",
+      "suitaddition2": "0",
+      "suitaddition3": "0",
+      "suitaddition4": "0",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "3",
+      "name": "磐石套装",
+      "runeID": "20011,20012,20013,20014,20015",
+      "suitaddition1": "1,1000",
+      "suitaddition2": "0",
+      "suitaddition3": "0",
+      "suitaddition4": "0",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "4",
+      "name": "光辉套装",
+      "runeID": "30001,30002,30003,30004,30005",
+      "suitaddition1": "2,80000",
+      "suitaddition2": "0,1000",
+      "suitaddition3": "0",
+      "suitaddition4": "0",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "5",
+      "name": "暴力套装",
+      "runeID": "30006,30007,30008,30009,30010",
+      "suitaddition1": "0,18000",
+      "suitaddition2": "1,500",
+      "suitaddition3": "0",
+      "suitaddition4": "0",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "6",
+      "name": "磐石套装",
+      "runeID": "30011,30012,30013,30014,30015",
+      "suitaddition1": "1,3000",
+      "suitaddition2": "2,3500",
+      "suitaddition3": "0",
+      "suitaddition4": "0",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "7",
+      "name": "光辉套装",
+      "runeID": "40001,40002,40003,40004,40005",
+      "suitaddition1": "2,120000",
+      "suitaddition2": "0,1000",
+      "suitaddition3": "1,3500",
+      "suitaddition4": "0",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "8",
+      "name": "暴力套装",
+      "runeID": "40006,40007,40008,40009,40010",
+      "suitaddition1": "0,30000",
+      "suitaddition2": "1,1000",
+      "suitaddition3": "2,3500",
+      "suitaddition4": "0",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "9",
+      "name": "磐石套装",
+      "runeID": "40011,40012,40013,40014,40015",
+      "suitaddition1": "1,7500",
+      "suitaddition2": "2,5000",
+      "suitaddition3": "0,3500",
+      "suitaddition4": "0",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "10",
+      "name": "狂舞套装",
+      "runeID": "50001,50002,50003,50004,50005",
+      "suitaddition1": "0,45000",
+      "suitaddition2": "1,5250",
+      "suitaddition3": "2,180000",
+      "suitaddition4": "3,0.3",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "11",
+      "name": "光辉套装",
+      "runeID": "50006,50007,50008,50009,50010",
+      "suitaddition1": "2,200000",
+      "suitaddition2": "0,1500",
+      "suitaddition3": "1,4000",
+      "suitaddition4": "2,100000",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "12",
+      "name": "暴力套装",
+      "runeID": "50011,50012,50013,50014,50015",
+      "suitaddition1": "0,60000",
+      "suitaddition2": "1,6000",
+      "suitaddition3": "3,0.30",
+      "suitaddition4": "0,15000",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    },
+    {
+      "ID": "13",
+      "name": "磐石套装",
+      "runeID": "50016,50017,50018,50019,50020",
+      "suitaddition1": "1,15000",
+      "suitaddition2": "2,10000",
+      "suitaddition3": "0,5000",
+      "suitaddition4": "1,10000",
+      "suitaddition5": "0",
+      "suitaddition6": "0"
+    }
+  ]
+}

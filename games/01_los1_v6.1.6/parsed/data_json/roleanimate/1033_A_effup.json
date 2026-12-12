@@ -1,0 +1,45 @@
+{
+  "frames": {
+    "1033_A_effup/0000": {
+      "aliases": [],
+      "spriteOffset": "{-3,1}",
+      "spriteSize": "{26,12}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,17},{26,12}}",
+      "textureRotated": false
+    },
+    "1033_A_effup/0001": {
+      "aliases": [],
+      "spriteOffset": "{-3,1}",
+      "spriteSize": "{26,12}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,17},{26,12}}",
+      "textureRotated": false
+    },
+    "1033_A_effup/0002": {
+      "aliases": [],
+      "spriteOffset": "{-3,1}",
+      "spriteSize": "{26,14}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{26,14}}",
+      "textureRotated": false
+    },
+    "1033_A_effup/0003": {
+      "aliases": [],
+      "spriteOffset": "{-3,1}",
+      "spriteSize": "{26,14}",
+      "spriteSourceSize": "{480,320}",
+      "textureRect": "{{1,1},{26,14}}",
+      "textureRotated": false
+    }
+  },
+  "metadata": {
+    "format": 3,
+    "pixelFormat": "RGBA8888",
+    "premultiplyAlpha": false,
+    "realTextureFileName": "1033_A_effup.png",
+    "size": "{28,30}",
+    "smartupdate": "$TexturePacker:SmartUpdate:b18ebb367f9eca314bd165a06161b63b:89b2cf0e3c2f129a43f0ea82794bef79:5107f2c4da015025728b62ea46954db8$",
+    "textureFileName": "1033_A_effup.png"
+  }
+}

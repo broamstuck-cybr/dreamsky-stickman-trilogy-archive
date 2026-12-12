@@ -1,0 +1,114 @@
+{
+  "frames": {
+    "csm_tx0001.png": {
+      "width": 120,
+      "height": 120,
+      "originalWidth": 120,
+      "originalHeight": 120,
+      "x": 0,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "csm_tx0005.png": {
+      "width": 120,
+      "height": 120,
+      "originalWidth": 120,
+      "originalHeight": 120,
+      "x": 122,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "csm_tx0009.png": {
+      "width": 120,
+      "height": 120,
+      "originalWidth": 120,
+      "originalHeight": 120,
+      "x": 244,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "csm_tx0013.png": {
+      "width": 120,
+      "height": 120,
+      "originalWidth": 120,
+      "originalHeight": 120,
+      "x": 366,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "csm_tx0017.png": {
+      "width": 120,
+      "height": 120,
+      "originalWidth": 120,
+      "originalHeight": 120,
+      "x": 488,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "csm_tx0021.png": {
+      "width": 120,
+      "height": 120,
+      "originalWidth": 120,
+      "originalHeight": 120,
+      "x": 610,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "csm_tx0025.png": {
+      "width": 120,
+      "height": 120,
+      "originalWidth": 120,
+      "originalHeight": 120,
+      "x": 732,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "csm_tx0029.png": {
+      "width": 120,
+      "height": 120,
+      "originalWidth": 120,
+      "originalHeight": 120,
+      "x": 854,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "csm_tx0033.png": {
+      "width": 120,
+      "height": 120,
+      "originalWidth": 120,
+      "originalHeight": 120,
+      "x": 976,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "csm_tx0037.png": {
+      "width": 120,
+      "height": 120,
+      "originalWidth": 120,
+      "originalHeight": 120,
+      "x": 1098,
+      "y": 0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    }
+  },
+  "metadata": {
+    "format": 0,
+    "textureFileName": "home_vortex0.png",
+    "realTextureFileName": "home_vortex0.png",
+    "size": "{2048,2048}"
+  },
+  "texture": {
+    "width": 2048,
+    "height": 2048
+  }
+}

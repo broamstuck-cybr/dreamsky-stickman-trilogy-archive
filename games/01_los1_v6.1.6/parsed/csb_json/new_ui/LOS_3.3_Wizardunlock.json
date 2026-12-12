@@ -1,0 +1,531 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity291201906",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "LAY_DiBanSize",
+        "position": [
+          120.0,
+          67.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          700.0,
+          507.0
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_black",
+        "position": [
+          481.0,
+          331.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          452.0,
+          363.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_name",
+        "position": [
+          480.0,
+          490.0
+        ],
+        "scale": [
+          0.9,
+          1.1
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          220.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          252,
+          251,
+          251
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "经验值满后解锁下一精灵"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_white",
+        "position": [
+          481.0,
+          315.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          432.0,
+          303.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/jianglibai2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_blue",
+        "position": [
+          480.0,
+          361.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          209.0,
+          209.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/rongqi.png"
+          }
+        ]
+      },
+      {
+        "class": "LoadingBar",
+        "name": "LOAD_experience",
+        "position": [
+          481.0,
+          362.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          209.0,
+          209.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/shui.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_exp",
+        "position": [
+          482.0,
+          273.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          52.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          5,
+          5,
+          5
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "100%"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_wxperience",
+        "position": [
+          403.0,
+          191.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          86.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_2_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_2_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_2_2.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_wxperience",
+            "position": [
+              41.0,
+              21.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              36.0,
+              21.0
+            ],
+            "color_rgba": [
+              255,
+              255,
+              232,
+              205
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "突破"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_wxperience2",
+        "position": [
+          570.0,
+          191.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          86.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_2_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_2_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_2_2.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_wxperience2",
+            "position": [
+              41.0,
+              21.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              36.0,
+              21.0
+            ],
+            "color_rgba": [
+              255,
+              255,
+              232,
+              205
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "突破"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_coin",
+        "position": [
+          370.0,
+          227.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          25.0,
+          25.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/coin.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_crystal",
+            "position": [
+              30.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              67.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              10,
+              10,
+              10
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "100000"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_gem",
+        "position": [
+          539.0,
+          227.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          25.0,
+          25.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_icon_diamond_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_crystal2",
+            "position": [
+              30.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              34.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              10,
+              10,
+              10
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "100"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_close",
+        "position": [
+          695.0,
+          497.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_chibang",
+        "position": [
+          479.0,
+          368.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          263.0,
+          153.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/img_chibang.png"
+          }
+        ]
+      }
+    ]
+  }
+}

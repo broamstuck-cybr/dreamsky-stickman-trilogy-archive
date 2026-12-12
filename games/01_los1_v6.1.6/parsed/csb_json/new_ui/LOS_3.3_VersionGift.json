@@ -1,0 +1,567 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity643653264",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "LAY_DiBanSize",
+        "position": [
+          -1.0,
+          7.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          960.0,
+          640.0
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_black",
+        "position": [
+          455.0,
+          317.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          450.0,
+          300.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_white",
+        "position": [
+          456.0,
+          319.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          435.0,
+          285.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "VersionGift/jianglibai2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_close",
+        "position": [
+          659.0,
+          447.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_2_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_RD1",
+        "position": [
+          287.0,
+          374.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_RD2",
+        "position": [
+          368.0,
+          374.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_RD3",
+        "position": [
+          451.0,
+          374.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_RD4",
+        "position": [
+          287.0,
+          291.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_RD5",
+        "position": [
+          368.0,
+          291.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_RD6",
+        "position": [
+          451.0,
+          291.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_num1",
+        "position": [
+          288.0,
+          336.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          63.0,
+          20.0
+        ],
+        "color_rgba": [
+          255,
+          5,
+          5,
+          5
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "100000"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_num2",
+        "position": [
+          369.0,
+          337.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          63.0,
+          20.0
+        ],
+        "color_rgba": [
+          255,
+          10,
+          10,
+          10
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "100000"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_num3",
+        "position": [
+          450.0,
+          336.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          63.0,
+          20.0
+        ],
+        "color_rgba": [
+          255,
+          8,
+          8,
+          8
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "100000"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_num4",
+        "position": [
+          289.0,
+          252.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          63.0,
+          20.0
+        ],
+        "color_rgba": [
+          255,
+          3,
+          3,
+          3
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "100000"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_num5",
+        "position": [
+          368.0,
+          251.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          63.0,
+          20.0
+        ],
+        "color_rgba": [
+          255,
+          3,
+          3,
+          3
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "100000"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_num6",
+        "position": [
+          450.0,
+          252.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          63.0,
+          20.0
+        ],
+        "color_rgba": [
+          255,
+          3,
+          2,
+          2
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "100000"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_VersionGift",
+        "position": [
+          246.0,
+          434.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          80.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          232,
+          232,
+          232
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "版本礼包"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_reward",
+        "position": [
+          448.0,
+          210.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          98.0,
+          36.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "VersionGift/BTN_buy.png"
+          },
+          {
+            "field": 2,
+            "path": "VersionGift/BTN_buy.png"
+          },
+          {
+            "field": 3,
+            "path": "VersionGift/BTN_skinclose.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_reward",
+            "position": [
+              48.0,
+              20.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              92.0,
+              26.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "领取"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

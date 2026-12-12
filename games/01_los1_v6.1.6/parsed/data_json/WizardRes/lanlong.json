@@ -1,0 +1,74 @@
+{
+  "frames": {
+    "lanlong0001.png": {
+      "frame": "{{1130,0},{280,242}}",
+      "offset": "{10,-5}",
+      "rotated": false,
+      "sourceColorRect": "{{350,204},{280,242}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong0002.png": {
+      "frame": "{{280,0},{262,242}}",
+      "offset": "{10,-5}",
+      "rotated": false,
+      "sourceColorRect": "{{359,204},{262,242}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong0003.png": {
+      "frame": "{{542,0},{280,242}}",
+      "offset": "{10,-4}",
+      "rotated": false,
+      "sourceColorRect": "{{350,203},{280,242}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong0004.png": {
+      "frame": "{{976,242},{308,242}}",
+      "offset": "{10,2}",
+      "rotated": false,
+      "sourceColorRect": "{{336,197},{308,242}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong0005.png": {
+      "frame": "{{652,242},{324,242}}",
+      "offset": "{10,9}",
+      "rotated": false,
+      "sourceColorRect": "{{328,190},{324,242}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong0006.png": {
+      "frame": "{{324,242},{328,242}}",
+      "offset": "{10,16}",
+      "rotated": false,
+      "sourceColorRect": "{{326,183},{328,242}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong0007.png": {
+      "frame": "{{0,242},{324,242}}",
+      "offset": "{10,18}",
+      "rotated": false,
+      "sourceColorRect": "{{328,181},{324,242}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong0008.png": {
+      "frame": "{{822,0},{308,242}}",
+      "offset": "{10,14}",
+      "rotated": false,
+      "sourceColorRect": "{{336,185},{308,242}}",
+      "sourceSize": "{960,640}"
+    },
+    "lanlong0009.png": {
+      "frame": "{{0,0},{280,242}}",
+      "offset": "{10,8}",
+      "rotated": false,
+      "sourceColorRect": "{{350,191},{280,242}}",
+      "sourceSize": "{960,640}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "lanlong.png",
+    "size": "{1410,484}",
+    "smartupdate": "$TexturePacker:SmartUpdate:c8051015f43b75e6a1c6ec370b2489e6:8010e6d83de8af81d92e327f2910a29f:1395e77202a82a2e2295bddb5e7abdd7$",
+    "textureFileName": "lanlong.png"
+  }
+}

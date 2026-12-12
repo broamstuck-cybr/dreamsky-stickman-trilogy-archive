@@ -1,0 +1,216 @@
+{
+  "table": "guide",
+  "row_count": 21,
+  "rows": [
+    {
+      "serial": "1",
+      "id": "/新手引导ID",
+      "triggerType": "触发类型",
+      "triggerValue": "触发值",
+      "isMainUi": "是否需要到主ui",
+      "isClose": "是否关闭所有ui",
+      "completIndex": "第几个步骤算结束",
+      "stepList": "引导完成的步奏"
+    },
+    {
+      "serial": "2",
+      "id": "id",
+      "triggerType": "triggerType",
+      "triggerValue": "triggerValue",
+      "isMainUi": "isMainUi",
+      "isClose": "isClose",
+      "completIndex": "completIndex",
+      "stepList": "stepList"
+    },
+    {
+      "serial": "3",
+      "id": "10",
+      "triggerType": "0",
+      "triggerValue": "1",
+      "isMainUi": "1",
+      "isClose": "1",
+      "completIndex": "1",
+      "stepList": "101;102;103;104;105"
+    },
+    {
+      "serial": "4",
+      "id": "20",
+      "triggerType": "10",
+      "triggerValue": "4001",
+      "isMainUi": "0",
+      "isClose": "0",
+      "completIndex": "1",
+      "stepList": "201;202;203;204;205;206;207"
+    },
+    {
+      "serial": "5",
+      "id": "90",
+      "triggerType": "11",
+      "triggerValue": "4003",
+      "isMainUi": "0",
+      "isClose": "0",
+      "completIndex": "1",
+      "stepList": "901"
+    },
+    {
+      "serial": "6",
+      "id": "100",
+      "triggerType": "11",
+      "triggerValue": "4004",
+      "isMainUi": "0",
+      "isClose": "0",
+      "completIndex": "1",
+      "stepList": "901"
+    },
+    {
+      "serial": "7",
+      "id": "110",
+      "triggerType": "11",
+      "triggerValue": "4007",
+      "isMainUi": "0",
+      "isClose": "0",
+      "completIndex": "1",
+      "stepList": "901"
+    },
+    {
+      "serial": "8",
+      "id": "120",
+      "triggerType": "11",
+      "triggerValue": "4011",
+      "isMainUi": "0",
+      "isClose": "0",
+      "completIndex": "1",
+      "stepList": "901"
+    },
+    {
+      "serial": "9",
+      "id": "130",
+      "triggerType": "11",
+      "triggerValue": "4006",
+      "isMainUi": "0",
+      "isClose": "0",
+      "completIndex": "1",
+      "stepList": "901"
+    },
+    {
+      "serial": "10",
+      "id": "30",
+      "triggerType": "1",
+      "triggerValue": "4003",
+      "isMainUi": "1",
+      "isClose": "1",
+      "completIndex": "1",
+      "stepList": "301;302;303"
+    },
+    {
+      "serial": "11",
+      "id": "40",
+      "triggerType": "1",
+      "triggerValue": "4004",
+      "isMainUi": "1",
+      "isClose": "1",
+      "completIndex": "1",
+      "stepList": "401;302;402;403"
+    },
+    {
+      "serial": "12",
+      "id": "50",
+      "triggerType": "1",
+      "triggerValue": "4007",
+      "isMainUi": "1",
+      "isClose": "1",
+      "completIndex": "1",
+      "stepList": "501;302;502;503"
+    },
+    {
+      "serial": "13",
+      "id": "60",
+      "triggerType": "1",
+      "triggerValue": "4011",
+      "isMainUi": "1",
+      "isClose": "1",
+      "completIndex": "1",
+      "stepList": "601;602;603"
+    },
+    {
+      "serial": "14",
+      "id": "70",
+      "triggerType": "0",
+      "triggerValue": "10",
+      "isMainUi": "1",
+      "isClose": "1",
+      "completIndex": "1",
+      "stepList": "701;702;703"
+    },
+    {
+      "serial": "15",
+      "id": "80",
+      "triggerType": "1",
+      "triggerValue": "4006",
+      "isMainUi": "1",
+      "isClose": "1",
+      "completIndex": "1",
+      "stepList": "801;802;803;804;805"
+    },
+    {
+      "serial": "16",
+      "id": "140",
+      "triggerType": "11",
+      "triggerValue": "4016",
+      "isMainUi": "0",
+      "isClose": "0",
+      "completIndex": "1",
+      "stepList": "901"
+    },
+    {
+      "serial": "17",
+      "id": "150",
+      "triggerType": "1",
+      "triggerValue": "4016",
+      "isMainUi": "1",
+      "isClose": "1",
+      "completIndex": "1",
+      "stepList": "102;1001"
+    },
+    {
+      "serial": "18",
+      "id": "160",
+      "triggerType": "11",
+      "triggerValue": "4026",
+      "isMainUi": "0",
+      "isClose": "0",
+      "completIndex": "1",
+      "stepList": "901"
+    },
+    {
+      "serial": "19",
+      "id": "170",
+      "triggerType": "1",
+      "triggerValue": "4026",
+      "isMainUi": "1",
+      "isClose": "1",
+      "completIndex": "1",
+      "stepList": "2001;2002"
+    },
+    {
+      "serial": "20",
+      "id": "180",
+      "triggerType": "11",
+      "triggerValue": "4031",
+      "isMainUi": "0",
+      "isClose": "0",
+      "completIndex": "1",
+      "stepList": "901"
+    },
+    {
+      "serial": "21",
+      "id": "190",
+      "triggerType": "1",
+      "triggerValue": "4031",
+      "isMainUi": "1",
+      "isClose": "1",
+      "completIndex": "1",
+      "stepList": "3001;3002"
+    }
+  ]
+}

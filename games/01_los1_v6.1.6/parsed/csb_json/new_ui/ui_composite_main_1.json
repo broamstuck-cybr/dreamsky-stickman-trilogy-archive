@@ -1,0 +1,347 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "layout_bg_1",
+        "position": [
+          40.001,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          680.0,
+          443.0
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_2",
+        "position": [
+          40.001,
+          -15.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          650.0,
+          380.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_6.png"
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "layout_page_1",
+        "position": [
+          -280.0,
+          -205.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          640.0,
+          380.0
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title_1",
+        "position": [
+          40.001,
+          200.001
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          44.0,
+          26.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "合成"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_info",
+        "position": [
+          139.999,
+          200.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          32.0,
+          32.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_info_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_info_1_1.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_info_1_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          370.255,
+          212.187
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_star3",
+        "position": [
+          -340.0,
+          120.999
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          100.0,
+          66.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/item_black_cell.png"
+          },
+          {
+            "field": 2,
+            "path": "ItemDetails/item_black_cell.png"
+          },
+          {
+            "field": 3,
+            "path": "ItemDetails/item_black_cell.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "3星"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_star4",
+        "position": [
+          -340.0,
+          50.666
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          100.0,
+          66.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/item_black_cell.png"
+          },
+          {
+            "field": 2,
+            "path": "ItemDetails/item_black_cell.png"
+          },
+          {
+            "field": 3,
+            "path": "ItemDetails/item_black_cell.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "4星"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_star5",
+        "position": [
+          -340.0,
+          -19.668
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          100.0,
+          66.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/item_black_cell.png"
+          },
+          {
+            "field": 2,
+            "path": "ItemDetails/item_black_cell.png"
+          },
+          {
+            "field": 3,
+            "path": "ItemDetails/item_black_cell.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "5星"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_design",
+        "position": [
+          -340.003,
+          -90.001
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          100.0,
+          66.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "ItemDetails/item_black_cell.png"
+          },
+          {
+            "field": 2,
+            "path": "ItemDetails/item_black_cell.png"
+          },
+          {
+            "field": 3,
+            "path": "ItemDetails/item_black_cell.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "设计图"
+          }
+        ]
+      }
+    ]
+  }
+}

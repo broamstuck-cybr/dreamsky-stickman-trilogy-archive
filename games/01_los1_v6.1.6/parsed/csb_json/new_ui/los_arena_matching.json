@@ -1,0 +1,1424 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity387982789",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "panel_bg_1",
+        "position": [
+          480.0,
+          320.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          770.0,
+          460.0
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title",
+        "position": [
+          480.0,
+          522.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          144.0,
+          42.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "晋级比赛"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_1",
+        "position": [
+          480.0,
+          300.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          744.0,
+          389.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_bg_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "img_bg_2",
+            "position": [
+              372.0,
+              194.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              744.0,
+              389.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/ui_arena_bg_2.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "img_bg_3",
+            "position": [
+              372.0,
+              50.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              744.0,
+              98.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/ui_arena_bg_3.png"
+              }
+            ],
+            "children": [
+              {
+                "class": "ImageView",
+                "name": "img_country",
+                "position": [
+                  45.0,
+                  46.0
+                ],
+                "scale": [
+                  2.0,
+                  2.0
+                ],
+                "anchor": [
+                  0.5,
+                  0.5
+                ],
+                "size": [
+                  40.0,
+                  40.0
+                ],
+                "resources": [
+                  {
+                    "field": 1,
+                    "path": "arena/CN.png"
+                  }
+                ]
+              },
+              {
+                "class": "Text",
+                "name": "lab_me_country_rank_title",
+                "position": [
+                  92.0,
+                  79.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.5
+                ],
+                "size": [
+                  95.0,
+                  26.0
+                ],
+                "color_rgba": [
+                  255,
+                  63,
+                  35,
+                  11
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "国家排行:"
+                  }
+                ],
+                "children": [
+                  {
+                    "class": "Text",
+                    "name": "lab_me_country_rank",
+                    "position": [
+                      93.0,
+                      15.0
+                    ],
+                    "scale": [
+                      1.0,
+                      1.0
+                    ],
+                    "anchor": [
+                      0.0,
+                      0.5
+                    ],
+                    "size": [
+                      25.0,
+                      26.0
+                    ],
+                    "color_rgba": [
+                      255,
+                      63,
+                      35,
+                      11
+                    ],
+                    "texts_or_props": [
+                      {
+                        "field": 4,
+                        "value": "32"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "class": "Text",
+                "name": "lab_me_rank_title",
+                "position": [
+                  92.0,
+                  49.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.5
+                ],
+                "size": [
+                  95.0,
+                  26.0
+                ],
+                "color_rgba": [
+                  255,
+                  63,
+                  35,
+                  11
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "我的排行:"
+                  }
+                ],
+                "children": [
+                  {
+                    "class": "Text",
+                    "name": "lab_me_rank",
+                    "position": [
+                      93.0,
+                      15.0
+                    ],
+                    "scale": [
+                      1.0,
+                      1.0
+                    ],
+                    "anchor": [
+                      0.0,
+                      0.5
+                    ],
+                    "size": [
+                      25.0,
+                      26.0
+                    ],
+                    "color_rgba": [
+                      255,
+                      63,
+                      35,
+                      11
+                    ],
+                    "texts_or_props": [
+                      {
+                        "field": 4,
+                        "value": "32"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "class": "Text",
+                "name": "lab_me_integral_title",
+                "position": [
+                  92.0,
+                  19.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.5
+                ],
+                "size": [
+                  95.0,
+                  26.0
+                ],
+                "color_rgba": [
+                  255,
+                  63,
+                  35,
+                  11
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "我的积分:"
+                  }
+                ],
+                "children": [
+                  {
+                    "class": "Text",
+                    "name": "lab_me_integral",
+                    "position": [
+                      93.0,
+                      15.0
+                    ],
+                    "scale": [
+                      1.0,
+                      1.0
+                    ],
+                    "anchor": [
+                      0.0,
+                      0.5
+                    ],
+                    "size": [
+                      62.0,
+                      26.0
+                    ],
+                    "color_rgba": [
+                      255,
+                      63,
+                      35,
+                      11
+                    ],
+                    "texts_or_props": [
+                      {
+                        "field": 4,
+                        "value": "18666"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "class": "Text",
+                "name": "lab_reward_title",
+                "position": [
+                  280.0,
+                  99.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  1.0
+                ],
+                "size": [
+                  460.0,
+                  100.0
+                ],
+                "color_rgba": [
+                  255,
+                  126,
+                  38,
+                  17
+                ],
+                "resources": [
+                  {
+                    "field": 4,
+                    "path": "",
+                    "plist": "\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0005\u0000\u0000\u0000Panel\u0000\u0006\u0000\b\u0000\u0004\u0000\u0006\u0000\u0000\u0000"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          847.0,
+          532.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_rank",
+        "position": [
+          811.0,
+          462.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          55.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_btn_rank_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/ui_arena_btn_rank_1.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/ui_arena_btn_rank_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_rank",
+            "position": [
+              27.0,
+              -1.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              48.0,
+              18.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "排行榜"
+              },
+              {
+                "field": 4,
+                "value": "排行榜"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_shop",
+        "position": [
+          742.0,
+          462.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          55.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_btn_shop_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/ui_arena_btn_shop_1.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/ui_arena_btn_shop_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_shop",
+            "position": [
+              27.0,
+              -1.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              18.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "商城"
+              },
+              {
+                "field": 4,
+                "value": "商城"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_surplus_time",
+        "position": [
+          480.0,
+          465.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          234.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "距离比赛结束：1天36小时"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_vs",
+        "position": [
+          483.0,
+          341.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          106.0,
+          89.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_matching_vs_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_me_name",
+        "position": [
+          256.0,
+          410.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          88.0,
+          26.0
+        ],
+        "color_rgba": [
+          255,
+          255,
+          232,
+          206
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "玩家名称"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_me_power",
+            "position": [
+              44.0,
+              -18.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              124.0,
+              26.0
+            ],
+            "color_rgba": [
+              255,
+              255,
+              232,
+              206
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "战力:123456"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "img_me_hero1_bg",
+            "position": [
+              -56.0,
+              -151.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              86.0,
+              45.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/ui_arena_matching_hero_bg_1.png"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "lab_order",
+                "position": [
+                  42.0,
+                  -5.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.5,
+                  0.5
+                ],
+                "size": [
+                  12.0,
+                  27.0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "1"
+                  }
+                ]
+              },
+              {
+                "class": "Panel",
+                "name": "panel_touch",
+                "position": [
+                  3.0,
+                  -7.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.0
+                ],
+                "size": [
+                  80.0,
+                  140.0
+                ]
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "img_me_hero2_bg",
+            "position": [
+              44.0,
+              -151.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              86.0,
+              45.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/ui_arena_matching_hero_bg_1.png"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "lab_order",
+                "position": [
+                  42.0,
+                  -5.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.5,
+                  0.5
+                ],
+                "size": [
+                  12.0,
+                  23.0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "2"
+                  }
+                ]
+              },
+              {
+                "class": "Panel",
+                "name": "panel_touch",
+                "position": [
+                  3.0,
+                  -7.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.0
+                ],
+                "size": [
+                  80.0,
+                  140.0
+                ]
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "img_me_hero3_bg",
+            "position": [
+              144.0,
+              -151.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              86.0,
+              45.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/ui_arena_matching_hero_bg_1.png"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "lab_order",
+                "position": [
+                  42.0,
+                  -5.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.5,
+                  0.5
+                ],
+                "size": [
+                  12.0,
+                  23.0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "3"
+                  }
+                ]
+              },
+              {
+                "class": "Panel",
+                "name": "panel_touch",
+                "position": [
+                  3.0,
+                  -7.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.0
+                ],
+                "size": [
+                  80.0,
+                  140.0
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_enemy_name",
+        "position": [
+          698.0,
+          410.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          88.0,
+          26.0
+        ],
+        "color_rgba": [
+          255,
+          255,
+          232,
+          206
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "玩家名称"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_enemy_power",
+            "position": [
+              44.0,
+              -18.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              124.0,
+              26.0
+            ],
+            "color_rgba": [
+              255,
+              255,
+              232,
+              206
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "战力:123456"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "img_enemy_hero1_bg",
+            "position": [
+              -56.0,
+              -151.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              86.0,
+              45.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/ui_arena_matching_hero_bg_1.png"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "lab_order",
+                "position": [
+                  42.0,
+                  -5.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.5,
+                  0.5
+                ],
+                "size": [
+                  12.0,
+                  23.0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "img_enemy_hero2_bg",
+            "position": [
+              44.0,
+              -151.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              86.0,
+              45.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/ui_arena_matching_hero_bg_1.png"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "lab_order",
+                "position": [
+                  42.0,
+                  -5.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.5,
+                  0.5
+                ],
+                "size": [
+                  12.0,
+                  23.0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "img_enemy_hero3_bg",
+            "position": [
+              144.0,
+              -151.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              86.0,
+              45.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/ui_arena_matching_hero_bg_1.png"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "lab_order",
+                "position": [
+                  42.0,
+                  -5.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.5,
+                  0.5
+                ],
+                "size": [
+                  12.0,
+                  23.0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 4,
+                    "value": "3"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_enemy_mark",
+        "position": [
+          691.0,
+          327.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          75.0,
+          112.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_matching_wenhao_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_matching",
+        "position": [
+          480.0,
+          260.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          120.0,
+          50.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_1_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "匹配选手"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_coin_icon_1",
+        "position": [
+          681.0,
+          520.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          28.0,
+          27.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/ui_arena_coin_icon_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_coin_num",
+            "position": [
+              34.0,
+              13.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.5
+            ],
+            "size": [
+              77.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              246,
+              143,
+              36
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "1126646"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_matching",
+        "position": [
+          604.0,
+          331.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          196.0,
+          58.0
+        ],
+        "color_rgba": [
+          255,
+          246,
+          143,
+          36
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "匹配中..."
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_add_turn",
+        "position": [
+          173.0,
+          463.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          103.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "arena/endless_playnum_bg_1.png"
+          },
+          {
+            "field": 2,
+            "path": "arena/endless_playnum_bg_1.png"
+          },
+          {
+            "field": 3,
+            "path": "arena/endless_playnum_bg_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "img_turn_icon",
+            "position": [
+              14.0,
+              20.0
+            ],
+            "scale": [
+              0.6,
+              0.6
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              43.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/endless_playnum_icon_1.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "lab_turn",
+            "position": [
+              41.0,
+              20.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              23.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "13"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "img_add_turn",
+            "position": [
+              84.0,
+              20.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              40.0,
+              40.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "arena/endless_playnum_add_1.png"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

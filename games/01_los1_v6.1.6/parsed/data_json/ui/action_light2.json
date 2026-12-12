@@ -1,0 +1,53 @@
+{
+  "frames": {
+    "light_2_00000.png": {
+      "frame": "{{82,82},{80,78}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{7,8},{80,78}}",
+      "sourceSize": "{94,94}"
+    },
+    "light_2_00001.png": {
+      "frame": "{{2,164},{80,78}}",
+      "offset": "{0,0}",
+      "rotated": true,
+      "sourceColorRect": "{{7,8},{80,78}}",
+      "sourceSize": "{94,94}"
+    },
+    "light_2_00002.png": {
+      "frame": "{{2,82},{80,78}}",
+      "offset": "{0,0}",
+      "rotated": true,
+      "sourceColorRect": "{{7,8},{80,78}}",
+      "sourceSize": "{94,94}"
+    },
+    "light_2_00003.png": {
+      "frame": "{{166,2},{80,78}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{7,8},{80,78}}",
+      "sourceSize": "{94,94}"
+    },
+    "light_2_00004.png": {
+      "frame": "{{84,2},{80,78}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{7,8},{80,78}}",
+      "sourceSize": "{94,94}"
+    },
+    "light_2_00005.png": {
+      "frame": "{{2,2},{80,78}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{7,8},{80,78}}",
+      "sourceSize": "{94,94}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "action_light2.png",
+    "size": "{256,256}",
+    "smartupdate": "$TexturePacker:SmartUpdate:5dd79a3ee15aad3a6b06c58b04dc6b56:1/1$",
+    "textureFileName": "action_light2.png"
+  }
+}

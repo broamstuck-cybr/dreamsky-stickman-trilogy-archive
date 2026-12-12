@@ -1,0 +1,1329 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity1030478277",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "LAY_DiBanSize",
+        "position": [
+          0.0,
+          7.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          960.0,
+          640.0
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_Wizard",
+        "position": [
+          60.0,
+          554.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          40.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "精灵"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_help",
+        "position": [
+          531.0,
+          546.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          32.0,
+          32.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_info_1_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_Pack",
+        "position": [
+          778.0,
+          546.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          50.0,
+          61.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/libao.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_black",
+        "position": [
+          478.0,
+          328.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          860.0,
+          495.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_white",
+        "position": [
+          478.0,
+          306.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          832.0,
+          426.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/beijing2.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "IMG_chibang",
+            "position": [
+              525.0,
+              299.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              263.0,
+              153.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "Wizard/img_chibang.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_close",
+        "position": [
+          895.0,
+          559.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_train",
+        "position": [
+          505.0,
+          547.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          1.0,
+          0.5
+        ],
+        "size": [
+          54.0,
+          31.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "精灵"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_total",
+        "position": [
+          317.0,
+          154.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          60.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "当前："
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_atk",
+            "position": [
+              92.0,
+              13.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              46.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "攻击:"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "LAB_attack",
+                "position": [
+                  47.0,
+                  0.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.0
+                ],
+                "size": [
+                  56.0,
+                  23.0
+                ],
+                "color_rgba": [
+                  255,
+                  0,
+                  0,
+                  0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 3,
+                    "value": "99999"
+                  },
+                  {
+                    "field": 4,
+                    "value": "99999"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_hp",
+            "position": [
+              347.0,
+              13.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              46.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "生命:"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "LAB_blood",
+                "position": [
+                  46.0,
+                  0.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.0
+                ],
+                "size": [
+                  56.0,
+                  23.0
+                ],
+                "color_rgba": [
+                  255,
+                  0,
+                  0,
+                  0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 3,
+                    "value": "99999"
+                  },
+                  {
+                    "field": 4,
+                    "value": "99999"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_def",
+            "position": [
+              218.0,
+              13.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              46.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "防御:"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "LAB_defense",
+                "position": [
+                  46.0,
+                  0.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.0
+                ],
+                "size": [
+                  56.0,
+                  23.0
+                ],
+                "color_rgba": [
+                  255,
+                  0,
+                  0,
+                  0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 3,
+                    "value": "99999"
+                  },
+                  {
+                    "field": 4,
+                    "value": "99999"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_cri",
+            "position": [
+              474.0,
+              13.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              46.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "暴击:"
+              }
+            ],
+            "children": [
+              {
+                "class": "Text",
+                "name": "LAB_crit",
+                "position": [
+                  47.0,
+                  0.0
+                ],
+                "scale": [
+                  1.0,
+                  1.0
+                ],
+                "anchor": [
+                  0.0,
+                  0.0
+                ],
+                "size": [
+                  56.0,
+                  23.0
+                ],
+                "color_rgba": [
+                  255,
+                  0,
+                  0,
+                  0
+                ],
+                "texts_or_props": [
+                  {
+                    "field": 3,
+                    "value": "99999"
+                  },
+                  {
+                    "field": 4,
+                    "value": "99999"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_wizardname",
+        "position": [
+          205.0,
+          412.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          41.0,
+          29.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "asd"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_nexttotal",
+        "position": [
+          316.0,
+          113.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          60.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "升级："
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_attack2",
+            "position": [
+              105.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              34.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              128,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "+30"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_defense2",
+            "position": [
+              232.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              34.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              128,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "+25"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_blood2",
+            "position": [
+              362.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              34.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              128,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "+40"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_crit2",
+            "position": [
+              487.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              34.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              0,
+              128,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "+15"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_level",
+        "position": [
+          583.0,
+          492.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          82.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "LV：1/30"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_blue",
+        "position": [
+          589.0,
+          390.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          209.0,
+          209.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/rongqi.png"
+          }
+        ]
+      },
+      {
+        "class": "LoadingBar",
+        "name": "LOAD_experience",
+        "position": [
+          589.0,
+          390.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          209.0,
+          209.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/shui.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_exp",
+        "position": [
+          591.0,
+          298.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          62.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          5,
+          5,
+          5
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "50/100"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_wxperience",
+        "position": [
+          485.0,
+          241.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          183.0,
+          96.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/batten_dan.png"
+          },
+          {
+            "field": 3,
+            "path": "Wizard/BTN_skinclose.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_wxperience",
+            "position": [
+              90.0,
+              37.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              72.0,
+              21.0
+            ],
+            "color_rgba": [
+              255,
+              255,
+              232,
+              205
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "培养一次"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_wxperience2",
+        "position": [
+          691.0,
+          241.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          183.0,
+          96.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/batten_shi.png"
+          },
+          {
+            "field": 3,
+            "path": "Wizard/BTN_skinclose.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_wxperience2",
+            "position": [
+              96.0,
+              36.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              72.0,
+              21.0
+            ],
+            "color_rgba": [
+              255,
+              255,
+              232,
+              205
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "培养十次"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_crystal",
+        "position": [
+          463.0,
+          255.0
+        ],
+        "scale": [
+          1.2,
+          1.2
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          16.0,
+          20.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/shuijing.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_crystal",
+            "position": [
+              21.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              27.0,
+              18.0
+            ],
+            "color_rgba": [
+              255,
+              3,
+              3,
+              3
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "1000"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_crystal2",
+        "position": [
+          669.0,
+          254.0
+        ],
+        "scale": [
+          1.2,
+          1.2
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          16.0,
+          20.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/shuijing.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_crystal2",
+            "position": [
+              20.0,
+              2.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              34.0,
+              18.0
+            ],
+            "color_rgba": [
+              255,
+              3,
+              2,
+              2
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "10000"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "LAY_full",
+        "position": [
+          332.0,
+          74.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          500.0,
+          150.0
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_full",
+            "position": [
+              255.0,
+              87.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              320.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              15,
+              15,
+              15
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "此精灵已经满级，新的精灵已经解锁"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_crystal3",
+        "position": [
+          139.0,
+          523.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          50.0,
+          50.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "Wizard/shuijing.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "LAB_crystal3",
+            "position": [
+              47.0,
+              11.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.0
+            ],
+            "size": [
+              67.0,
+              23.0
+            ],
+            "color_rgba": [
+              255,
+              252,
+              250,
+              250
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "999999"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "Panel_32_0",
+        "position": [
+          65.0,
+          527.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          166.0,
+          35.0
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "IMG_shuijing",
+            "position": [
+              18.0,
+              17.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              39.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "Wizard/shuijing.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_number",
+            "position": [
+              86.0,
+              16.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              95.0,
+              27.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "Text Label"
+              },
+              {
+                "field": 4,
+                "value": "Text Label"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

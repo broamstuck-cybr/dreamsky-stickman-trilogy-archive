@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_bg_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:res-auto="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/main_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true">
+        <RelativeLayout android:background="@drawable/shape_bg_title_green" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <Button android:textAppearance="?android:textAppearanceMedium" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/payment_back" android:background="#00000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="@android:string/cancel" android:drawableLeft="@drawable/dreamsky_payment_back" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:contentDescription="@android:string/cancel" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/dreamsky_payment_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dreamsky_lable_payment" android:layout_centerInParent="true" />
+            <Button android:textAppearance="?android:textAppearanceMedium" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/payment_info" android:background="#00000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="@string/dreamsky_info" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/dreamsky_info" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/split" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip">
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textStyle="bold" android:textColor="@android:color/black" android:id="@id/dreamsky_lable_pay_option" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dreamsky_lable_pay_option" android:layout_centerVertical="true" />
+            <View android:background="@color/dream_split_color" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="5.0dip" android:layout_toRightOf="@id/dreamsky_lable_pay_option" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <ScrollView android:id="@id/payment_list_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="40.0dip">
+            <com.dreamsky.model.FlowLayout android:layout_gravity="center_horizontal" android:id="@id/pay_flowLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageButton android:id="@id/dreamsky_pay_google" android:src="@drawable/dreamsky_googlepay" android:contentDescription="@string/dreamsky_lable_payment" style="@style/button.style.payment_2" />
+                <ImageButton android:id="@id/dreamsky_pay_amazon" android:src="@drawable/dreamsky_amazon" android:contentDescription="@string/dreamsky_lable_payment" style="@style/button.style.payment_2" />
+                <ImageButton android:id="@id/dreamsky_pay_mol" android:src="@drawable/dreamsky_mol" android:contentDescription="@string/dreamsky_lable_payment" style="@style/button.style.payment_2" />
+                <ImageButton android:id="@id/dreamsky_pay_mycard" android:src="@drawable/dreamsky_mycard" android:contentDescription="@string/dreamsky_lable_payment" style="@style/button.style.payment_2" />
+                <ImageButton android:id="@id/dreamsky_pay_other" android:src="@drawable/dreamsky_other" android:contentDescription="@string/dreamsky_lable_payment" style="@style/button.style.payment_2" />
+                <ImageButton android:id="@id/dreamsky_pay_debug" android:src="@drawable/dreamsky_debug" android:contentDescription="@string/dreamsky_lable_payment" style="@style/button.style.payment_2" />
+            </com.dreamsky.model.FlowLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:textColor="@android:color/black" android:id="@id/dreamsky_contact_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@string/dreamsky_lable_contact" android:layout_alignBottom="@id/main_view" android:layout_centerHorizontal="true" />
+</RelativeLayout>

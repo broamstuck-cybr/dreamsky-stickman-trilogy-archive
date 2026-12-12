@@ -1,0 +1,205 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity912233052",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      1650.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_3",
+        "position": [
+          539.0,
+          272.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          728.0,
+          549.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/g_960x640_3.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "LAB_3",
+        "position": [
+          569.0,
+          420.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          150.0,
+          30.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ArmatureNode",
+        "name": "arm_1",
+        "position": [
+          621.966,
+          431.114
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          0.0,
+          0.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "",
+            "plist": "MainCity/home_door.ExportJson"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Animation1"
+          }
+        ]
+      },
+      {
+        "class": "ArmatureNode",
+        "name": "arm_2",
+        "position": [
+          643.381,
+          514.954
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          0.0,
+          0.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "",
+            "plist": "MainCity/home_bat.ExportJson"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Animation1"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_LAB_3",
+        "position": [
+          581.0,
+          386.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          117.0,
+          27.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/Campaign.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "BTN_3",
+        "position": [
+          592.0,
+          361.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          250.0,
+          250.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "MainCity/touming.png"
+          },
+          {
+            "field": 2,
+            "path": "MainCity/touming.png"
+          },
+          {
+            "field": 3,
+            "path": "MainCity/touming.png"
+          }
+        ]
+      }
+    ]
+  }
+}

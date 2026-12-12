@@ -1,0 +1,74 @@
+{
+  "frames": {
+    "leiguan0003.png": {
+      "frame": "{{1429,97},{68,72}}",
+      "offset": "{1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{4,0},{68,72}}",
+      "sourceSize": "{74,74}"
+    },
+    "leiguan0004.png": {
+      "frame": "{{1429,0},{97,83}}",
+      "offset": "{8,5}",
+      "rotated": true,
+      "sourceColorRect": "{{87,81},{97,83}}",
+      "sourceSize": "{255,255}"
+    },
+    "leiguan0005.png": {
+      "frame": "{{1284,0},{169,145}}",
+      "offset": "{7,9}",
+      "rotated": true,
+      "sourceColorRect": "{{50,46},{169,145}}",
+      "sourceSize": "{255,255}"
+    },
+    "leiguan0006.png": {
+      "frame": "{{1113,0},{181,171}}",
+      "offset": "{-1,12}",
+      "rotated": true,
+      "sourceColorRect": "{{36,30},{181,171}}",
+      "sourceSize": "{255,255}"
+    },
+    "leiguan0007.png": {
+      "frame": "{{669,0},{223,215}}",
+      "offset": "{6,6}",
+      "rotated": false,
+      "sourceColorRect": "{{22,14},{223,215}}",
+      "sourceSize": "{255,255}"
+    },
+    "leiguan0008.png": {
+      "frame": "{{446,0},{223,215}}",
+      "offset": "{6,6}",
+      "rotated": false,
+      "sourceColorRect": "{{22,14},{223,215}}",
+      "sourceSize": "{255,255}"
+    },
+    "leiguan0009.png": {
+      "frame": "{{223,0},{223,215}}",
+      "offset": "{6,6}",
+      "rotated": false,
+      "sourceColorRect": "{{22,14},{223,215}}",
+      "sourceSize": "{255,255}"
+    },
+    "leiguan0010.png": {
+      "frame": "{{0,0},{223,215}}",
+      "offset": "{6,6}",
+      "rotated": false,
+      "sourceColorRect": "{{22,14},{223,215}}",
+      "sourceSize": "{255,255}"
+    },
+    "leiguan0011.png": {
+      "frame": "{{892,0},{221,215}}",
+      "offset": "{6,6}",
+      "rotated": false,
+      "sourceColorRect": "{{23,14},{221,215}}",
+      "sourceSize": "{255,255}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "leiguan.png",
+    "size": "{1512,215}",
+    "smartupdate": "$TexturePacker:SmartUpdate:be06311a4f9e770ea3762bf6d6ea0e9c:e5815b6f5e29416fba06bdf32e64f8e3:70fca26866b81a173268a8d9a69c0b65$",
+    "textureFileName": "leiguan.png"
+  }
+}

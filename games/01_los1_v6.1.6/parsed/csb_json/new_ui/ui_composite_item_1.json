@@ -1,0 +1,171 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "img_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          320.0,
+          75.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "spr_arrow_1",
+        "position": [
+          -48.0,
+          0.0
+        ],
+        "scale": [
+          2.5,
+          2.5
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          24.0,
+          17.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_pic_up_red_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "spr_item_bg_1",
+        "position": [
+          20.999,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          65.0,
+          65.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_item_bg_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "spr_item_icon_1",
+        "position": [
+          21.0,
+          -0.0
+        ],
+        "scale": [
+          0.65,
+          0.65
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          62.0,
+          74.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/wuqi.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_composite",
+        "position": [
+          105.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          85.0,
+          45.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_2_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_2_1.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_2_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "合成"
+          }
+        ]
+      }
+    ]
+  }
+}

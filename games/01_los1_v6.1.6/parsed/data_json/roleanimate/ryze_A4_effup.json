@@ -1,0 +1,284 @@
+{
+  "frames": {
+    "ryze_A4_effup/0000": {
+      "frame": "{{62,182},{52,50}}",
+      "offset": "{0,0}",
+      "rotated": false,
+      "sourceColorRect": "{{214,135},{52,50}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0001": {
+      "frame": "{{2,184},{50,48}}",
+      "offset": "{-2,1}",
+      "rotated": false,
+      "sourceColorRect": "{{213,135},{50,48}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0002": {
+      "frame": "{{70,2},{56,54}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,131},{56,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0003": {
+      "frame": "{{70,2},{56,54}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,131},{56,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0004": {
+      "frame": "{{70,58},{54,56}}",
+      "offset": "{-1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{212,131},{54,56}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0005": {
+      "frame": "{{70,58},{54,56}}",
+      "offset": "{-1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{212,131},{54,56}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0006": {
+      "frame": "{{2,128},{58,54}}",
+      "offset": "{-1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{210,133},{58,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0007": {
+      "frame": "{{2,128},{58,54}}",
+      "offset": "{-1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{210,133},{58,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0008": {
+      "frame": "{{70,2},{56,54}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,131},{56,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0009": {
+      "frame": "{{70,2},{56,54}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,131},{56,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0010": {
+      "frame": "{{70,58},{54,56}}",
+      "offset": "{-1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{212,131},{54,56}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0011": {
+      "frame": "{{70,58},{54,56}}",
+      "offset": "{-1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{212,131},{54,56}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0012": {
+      "frame": "{{2,128},{58,54}}",
+      "offset": "{-1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{210,133},{58,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0013": {
+      "frame": "{{2,128},{58,54}}",
+      "offset": "{-1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{210,133},{58,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0014": {
+      "frame": "{{70,2},{56,54}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,131},{56,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0015": {
+      "frame": "{{70,2},{56,54}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,131},{56,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0016": {
+      "frame": "{{70,58},{54,56}}",
+      "offset": "{-1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{212,131},{54,56}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0017": {
+      "frame": "{{70,58},{54,56}}",
+      "offset": "{-1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{212,131},{54,56}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0018": {
+      "frame": "{{2,128},{58,54}}",
+      "offset": "{-1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{210,133},{58,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0019": {
+      "frame": "{{2,128},{58,54}}",
+      "offset": "{-1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{210,133},{58,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0020": {
+      "frame": "{{70,2},{56,54}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,131},{56,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0021": {
+      "frame": "{{70,2},{56,54}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,131},{56,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0022": {
+      "frame": "{{70,58},{54,56}}",
+      "offset": "{-1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{212,131},{54,56}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0023": {
+      "frame": "{{70,58},{54,56}}",
+      "offset": "{-1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{212,131},{54,56}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0024": {
+      "frame": "{{2,128},{58,54}}",
+      "offset": "{-1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{210,133},{58,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0025": {
+      "frame": "{{2,128},{58,54}}",
+      "offset": "{-1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{210,133},{58,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0026": {
+      "frame": "{{70,2},{56,54}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,131},{56,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0027": {
+      "frame": "{{70,2},{56,54}}",
+      "offset": "{-3,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,131},{56,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0028": {
+      "frame": "{{70,58},{54,56}}",
+      "offset": "{-1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{212,131},{54,56}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0029": {
+      "frame": "{{70,58},{54,56}}",
+      "offset": "{-1,1}",
+      "rotated": true,
+      "sourceColorRect": "{{212,131},{54,56}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0030": {
+      "frame": "{{2,128},{58,54}}",
+      "offset": "{-1,0}",
+      "rotated": false,
+      "sourceColorRect": "{{210,133},{58,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0031": {
+      "frame": "{{2,66},{66,60}}",
+      "offset": "{2,2}",
+      "rotated": false,
+      "sourceColorRect": "{{209,128},{66,60}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0032": {
+      "frame": "{{2,2},{66,62}}",
+      "offset": "{3,3}",
+      "rotated": false,
+      "sourceColorRect": "{{210,126},{66,62}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0033": {
+      "frame": "{{2,2},{66,62}}",
+      "offset": "{3,3}",
+      "rotated": false,
+      "sourceColorRect": "{{210,126},{66,62}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0034": {
+      "frame": "{{2,2},{66,62}}",
+      "offset": "{3,3}",
+      "rotated": false,
+      "sourceColorRect": "{{210,126},{66,62}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0035": {
+      "frame": "{{70,114},{66,54}}",
+      "offset": "{3,4}",
+      "rotated": true,
+      "sourceColorRect": "{{210,129},{66,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0036": {
+      "frame": "{{70,114},{66,54}}",
+      "offset": "{3,4}",
+      "rotated": true,
+      "sourceColorRect": "{{210,129},{66,54}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0037": {
+      "frame": "{{62,128},{1,1}}",
+      "offset": "{-239.5,159.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{480,320}"
+    },
+    "ryze_A4_effup/0038": {
+      "frame": "{{62,128},{1,1}}",
+      "offset": "{-239.5,159.5}",
+      "rotated": false,
+      "sourceColorRect": "{{0,0},{1,1}}",
+      "sourceSize": "{480,320}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "ryze_A4_effup.png",
+    "size": "{128,256}",
+    "smartupdate": "$TexturePacker:SmartUpdate:262c7a2dc877085de89b42b57f3aa1b8:1/1$",
+    "textureFileName": "ryze_A4_effup.png"
+  }
+}

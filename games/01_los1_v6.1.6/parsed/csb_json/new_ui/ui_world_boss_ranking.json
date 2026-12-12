@@ -1,0 +1,805 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "img_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          767.0,
+          443.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "img_bg_2",
+        "position": [
+          0.0,
+          -15.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          744.0,
+          390.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/ui_world_boss_rank_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          367.0,
+          215.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title_1",
+        "position": [
+          0.0,
+          200.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          66.0,
+          26.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "排行榜"
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "SCROLL_hero1st",
+        "position": [
+          -75.0,
+          10.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          0.0,
+          0.0
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "jingling1",
+            "position": [
+              115.0,
+              136.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              48.0,
+              90.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "Wizard/ll.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_name_1",
+            "position": [
+              75.0,
+              -137.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              106.0,
+              27.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "xxxxxxxxxxxxxxxxxxxxxx"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_country_1",
+            "position": [
+              76.0,
+              -28.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              40.0,
+              40.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_icon_diamond_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "hero1-3",
+            "position": [
+              134.0,
+              67.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              101.0,
+              200.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "world_boss/1001__c.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "hero1-2",
+            "position": [
+              71.0,
+              67.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              101.0,
+              200.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "world_boss/1001__c.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "hero1-1",
+            "position": [
+              11.0,
+              68.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              101.0,
+              200.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "world_boss/1001__c.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "SCROLL_hero2st",
+        "position": [
+          -283.0,
+          -6.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          295.0,
+          252.0
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "jingling2",
+            "position": [
+              117.0,
+              122.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              43.0,
+              80.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "Wizard/ll.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_name_2",
+            "position": [
+              66.0,
+              -133.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              106.0,
+              27.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "xxx"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_country_2",
+            "position": [
+              66.0,
+              -34.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              40.0,
+              40.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_icon_diamond_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "hero2-3",
+            "position": [
+              118.0,
+              50.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              91.0,
+              180.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "world_boss/1001__c.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "hero2-2",
+            "position": [
+              72.0,
+              52.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              91.0,
+              180.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "world_boss/1001__c.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "hero2-1",
+            "position": [
+              23.0,
+              51.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              91.0,
+              180.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "world_boss/1001__c.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "SCROLL_hero3st",
+        "position": [
+          154.0,
+          -30.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          150.0,
+          110.0
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "jingling3",
+            "position": [
+              99.0,
+              115.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              38.0,
+              70.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "Wizard/ll.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_name_3",
+            "position": [
+              57.0,
+              -128.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              106.0,
+              27.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "xxxxxxxxxxxxxxxxxxxxxx"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "IMG_country_3",
+            "position": [
+              56.0,
+              -33.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              40.0,
+              40.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_icon_diamond_1.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "hero3-3",
+            "position": [
+              113.0,
+              49.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              86.0,
+              170.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "world_boss/1001__c.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "hero3-2",
+            "position": [
+              65.0,
+              47.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              86.0,
+              170.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "world_boss/1001__c.png"
+              }
+            ]
+          },
+          {
+            "class": "ImageView",
+            "name": "hero3-1",
+            "position": [
+              0.0,
+              47.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              86.0,
+              170.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "world_boss/1001__c.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "layout_last_kill_1",
+        "position": [
+          185.0,
+          108.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          182.0,
+          66.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "world_boss/battle_zhyj.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "ImageView",
+            "name": "IMG_country",
+            "position": [
+              42.0,
+              18.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              40.0,
+              40.0
+            ],
+            "resources": [
+              {
+                "field": 1,
+                "path": "common_res/ui_icon_diamond_1.png"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_name",
+            "position": [
+              61.0,
+              18.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.0,
+              0.5
+            ],
+            "size": [
+              120.0,
+              27.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "99999999999"
+              }
+            ]
+          },
+          {
+            "class": "Text",
+            "name": "LAB_RANK",
+            "position": [
+              104.0,
+              50.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              88.0,
+              26.0
+            ],
+            "color_rgba": [
+              255,
+              255,
+              255,
+              0
+            ],
+            "texts_or_props": [
+              {
+                "field": 4,
+                "value": "最后击杀"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Panel",
+        "name": "layout_scroll_size_1",
+        "position": [
+          -372.0,
+          -215.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          744.0,
+          44.0
+        ]
+      }
+    ]
+  }
+}

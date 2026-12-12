@@ -1,0 +1,221 @@
+{
+  "frames": {
+    "fengjingling cemian0001.png": {
+      "frame": "{{0,994},{106,76}}",
+      "offset": "{-5,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{422,283},{106,76}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0002.png": {
+      "frame": "{{0,918},{106,76}}",
+      "offset": "{-5,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{422,283},{106,76}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0003.png": {
+      "frame": "{{0,842},{106,76}}",
+      "offset": "{-5,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{422,283},{106,76}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0004.png": {
+      "frame": "{{0,766},{108,76}}",
+      "offset": "{-5,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{421,283},{108,76}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0005.png": {
+      "frame": "{{0,690},{108,76}}",
+      "offset": "{-5,-1}",
+      "rotated": false,
+      "sourceColorRect": "{{421,283},{108,76}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0006.png": {
+      "frame": "{{0,1410},{100,98}}",
+      "offset": "{-12,9}",
+      "rotated": false,
+      "sourceColorRect": "{{418,262},{100,98}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0007.png": {
+      "frame": "{{0,1410},{100,98}}",
+      "offset": "{-12,9}",
+      "rotated": false,
+      "sourceColorRect": "{{418,262},{100,98}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0008.png": {
+      "frame": "{{0,1410},{100,98}}",
+      "offset": "{-12,9}",
+      "rotated": false,
+      "sourceColorRect": "{{418,262},{100,98}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0009.png": {
+      "frame": "{{0,1410},{100,98}}",
+      "offset": "{-12,9}",
+      "rotated": false,
+      "sourceColorRect": "{{418,262},{100,98}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0010.png": {
+      "frame": "{{0,1410},{100,98}}",
+      "offset": "{-12,9}",
+      "rotated": false,
+      "sourceColorRect": "{{418,262},{100,98}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0011.png": {
+      "frame": "{{0,1508},{100,76}}",
+      "offset": "{-14,-4}",
+      "rotated": false,
+      "sourceColorRect": "{{416,286},{100,76}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0012.png": {
+      "frame": "{{0,1508},{100,76}}",
+      "offset": "{-14,-4}",
+      "rotated": false,
+      "sourceColorRect": "{{416,286},{100,76}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0013.png": {
+      "frame": "{{0,1508},{100,76}}",
+      "offset": "{-14,-4}",
+      "rotated": false,
+      "sourceColorRect": "{{416,286},{100,76}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0014.png": {
+      "frame": "{{0,1508},{100,76}}",
+      "offset": "{-14,-4}",
+      "rotated": false,
+      "sourceColorRect": "{{416,286},{100,76}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0015.png": {
+      "frame": "{{0,1508},{100,76}}",
+      "offset": "{-14,-4}",
+      "rotated": false,
+      "sourceColorRect": "{{416,286},{100,76}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0016.png": {
+      "frame": "{{0,620},{112,70}}",
+      "offset": "{-6,-8}",
+      "rotated": false,
+      "sourceColorRect": "{{418,293},{112,70}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0017.png": {
+      "frame": "{{0,550},{112,70}}",
+      "offset": "{-6,-8}",
+      "rotated": false,
+      "sourceColorRect": "{{418,293},{112,70}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0018.png": {
+      "frame": "{{0,480},{112,70}}",
+      "offset": "{-6,-8}",
+      "rotated": false,
+      "sourceColorRect": "{{418,293},{112,70}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0019.png": {
+      "frame": "{{0,410},{112,70}}",
+      "offset": "{-6,-8}",
+      "rotated": false,
+      "sourceColorRect": "{{418,293},{112,70}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0020.png": {
+      "frame": "{{0,340},{112,70}}",
+      "offset": "{-6,-8}",
+      "rotated": false,
+      "sourceColorRect": "{{418,293},{112,70}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0021.png": {
+      "frame": "{{0,272},{124,68}}",
+      "offset": "{3,-9}",
+      "rotated": false,
+      "sourceColorRect": "{{421,295},{124,68}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0022.png": {
+      "frame": "{{0,204},{124,68}}",
+      "offset": "{3,-9}",
+      "rotated": false,
+      "sourceColorRect": "{{421,295},{124,68}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0023.png": {
+      "frame": "{{0,136},{124,68}}",
+      "offset": "{3,-9}",
+      "rotated": false,
+      "sourceColorRect": "{{421,295},{124,68}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0024.png": {
+      "frame": "{{0,68},{124,68}}",
+      "offset": "{3,-9}",
+      "rotated": false,
+      "sourceColorRect": "{{421,295},{124,68}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0025.png": {
+      "frame": "{{0,0},{124,68}}",
+      "offset": "{3,-9}",
+      "rotated": false,
+      "sourceColorRect": "{{421,295},{124,68}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0026.png": {
+      "frame": "{{0,1342},{106,68}}",
+      "offset": "{-6,-8}",
+      "rotated": false,
+      "sourceColorRect": "{{421,294},{106,68}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0027.png": {
+      "frame": "{{0,1274},{106,68}}",
+      "offset": "{-6,-8}",
+      "rotated": false,
+      "sourceColorRect": "{{421,294},{106,68}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0028.png": {
+      "frame": "{{0,1206},{106,68}}",
+      "offset": "{-6,-8}",
+      "rotated": false,
+      "sourceColorRect": "{{421,294},{106,68}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0029.png": {
+      "frame": "{{0,1138},{106,68}}",
+      "offset": "{-6,-8}",
+      "rotated": false,
+      "sourceColorRect": "{{421,294},{106,68}}",
+      "sourceSize": "{960,640}"
+    },
+    "fengjingling cemian0030.png": {
+      "frame": "{{0,1070},{106,68}}",
+      "offset": "{-5,-8}",
+      "rotated": false,
+      "sourceColorRect": "{{422,294},{106,68}}",
+      "sourceSize": "{960,640}"
+    }
+  },
+  "metadata": {
+    "format": 2,
+    "realTextureFileName": "2105.png",
+    "size": "{124,1584}",
+    "smartupdate": "$TexturePacker:SmartUpdate:946dada18478e6a5294f87edc2fe3c9c:aa85b62e548b1d316745b859322ca74b:3dab5afdd579348315650b4b88813774$",
+    "textureFileName": "2105.png"
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "Node",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "children": [
+      {
+        "class": "Panel",
+        "name": "layout_bg_1",
+        "position": [
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          767.0,
+          443.0
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "spr_bg_1",
+        "position": [
+          0.0,
+          -15.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          744.0,
+          389.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "activity_combat/ui_activity_combat_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_title_1",
+        "position": [
+          0.0,
+          200.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          88.0,
+          26.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "活动副本"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_info",
+        "position": [
+          125.335,
+          200.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          32.0,
+          32.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_info_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_info_1_1.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_info_1_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_close",
+        "position": [
+          375.0,
+          210.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_reward_1",
+        "position": [
+          320.0,
+          130.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          55.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "activity_combat/ui_activity_combat_btn_reward_1.png"
+          },
+          {
+            "field": 2,
+            "path": "activity_combat/ui_activity_combat_btn_reward_1.png"
+          },
+          {
+            "field": 3,
+            "path": "activity_combat/ui_activity_combat_btn_reward_1.png"
+          }
+        ],
+        "children": [
+          {
+            "class": "Text",
+            "name": "lab_reward_1",
+            "position": [
+              27.805,
+              1.266
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "size": [
+              32.0,
+              18.0
+            ],
+            "texts_or_props": [
+              {
+                "field": 3,
+                "value": "奖励"
+              },
+              {
+                "field": 4,
+                "value": "奖励"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "Sprite",
+        "name": "ui_reward_title_bg_1",
+        "position": [
+          -316.959,
+          -105.384
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          112.0,
+          34.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_pic_0010.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_reward_title_1",
+        "position": [
+          -368.0,
+          -105.253
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.5
+        ],
+        "size": [
+          80.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "副本奖励"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "btn_combat_1",
+        "position": [
+          255.0,
+          -158.004
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          117.0,
+          56.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_2_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_2_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_2_2.png"
+          }
+        ],
+        "texts_or_props": [
+          {
+            "field": 5,
+            "value": "进入"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_combat_num_1",
+        "position": [
+          255.0,
+          -105.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          128.0,
+          23.0
+        ],
+        "color_rgba": [
+          255,
+          255,
+          255,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "剩余次数：3/3"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "lab_tips_1",
+        "position": [
+          0.0,
+          168.176
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          1.0
+        ],
+        "size": [
+          540.0,
+          91.0
+        ],
+        "color_rgba": [
+          255,
+          255,
+          255,
+          0
+        ],
+        "texts_or_props": [
+          {
+            "field": 3,
+            "value": "活动副本介绍"
+          },
+          {
+            "field": 4,
+            "value": "活动副本介绍"
+          }
+        ]
+      }
+    ]
+  }
+}

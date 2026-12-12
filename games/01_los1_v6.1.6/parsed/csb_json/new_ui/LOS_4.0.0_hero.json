@@ -1,0 +1,659 @@
+{
+  "version": "2.1.0.0",
+  "textures": [],
+  "texture_pngs": [],
+  "tree": {
+    "class": "Node",
+    "name": "UiEntity401408311",
+    "position": [
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      960.0,
+      640.0
+    ],
+    "children": [
+      {
+        "class": "ImageView",
+        "name": "IMG_BG",
+        "position": [
+          288.0,
+          160.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          570.0,
+          320.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_1.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Hui",
+        "position": [
+          287.0,
+          258.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          550.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_general_bg_3.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_di",
+        "position": [
+          287.0,
+          138.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          551.0,
+          201.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/bj.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Left",
+        "position": [
+          24.0,
+          137.0
+        ],
+        "scale": [
+          0.6,
+          0.6
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          79.0,
+          79.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/button_Left.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_Right",
+        "position": [
+          547.0,
+          137.0
+        ],
+        "scale": [
+          0.6,
+          0.6
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          79.0,
+          79.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/button_Right.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Label_2.0",
+        "position": [
+          285.0,
+          18.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          92.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "ListView",
+        "name": "ListView_3",
+        "position": [
+          12.0,
+          37.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.0,
+          0.0
+        ],
+        "size": [
+          550.0,
+          200.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 17,
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "Button_7",
+        "position": [
+          56.0,
+          255.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          81.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/benzhoupaiqi_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "Button_1",
+        "position": [
+          133.0,
+          255.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          81.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/benzhoupaiqi_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "Button_2",
+        "position": [
+          211.0,
+          255.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          81.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/benzhoupaiqi_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "Button_3",
+        "position": [
+          288.0,
+          255.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          81.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/benzhoupaiqi_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "Button_4",
+        "position": [
+          366.0,
+          255.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          81.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/benzhoupaiqi_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "Button_5",
+        "position": [
+          443.0,
+          255.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          81.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/benzhoupaiqi_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "Button_6",
+        "position": [
+          521.0,
+          255.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          81.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/benzhoupaiqi_2.png"
+          }
+        ]
+      },
+      {
+        "class": "ImageView",
+        "name": "IMG_zhe",
+        "position": [
+          56.0,
+          255.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          81.0,
+          40.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "HeroCopy/benzhoupaiqi_1.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Label_7",
+        "position": [
+          51.0,
+          257.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Label_1",
+        "position": [
+          129.0,
+          257.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Label_2",
+        "position": [
+          207.0,
+          257.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Label_3",
+        "position": [
+          285.0,
+          257.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Label_4",
+        "position": [
+          363.0,
+          257.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Label_5",
+        "position": [
+          441.0,
+          257.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Label_6",
+        "position": [
+          519.0,
+          257.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          55.0,
+          18.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      },
+      {
+        "class": "Button",
+        "name": "Button_colse",
+        "position": [
+          548.0,
+          300.0
+        ],
+        "scale": [
+          0.9,
+          0.9
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          47.0,
+          47.0
+        ],
+        "resources": [
+          {
+            "field": 1,
+            "path": "common_res/ui_btn_close_1_1.png"
+          },
+          {
+            "field": 2,
+            "path": "common_res/ui_btn_close_1_2.png"
+          },
+          {
+            "field": 3,
+            "path": "common_res/ui_btn_close_1_2.png"
+          }
+        ]
+      },
+      {
+        "class": "Text",
+        "name": "Label_Title",
+        "position": [
+          285.0,
+          298.0
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "size": [
+          92.0,
+          23.0
+        ],
+        "texts_or_props": [
+          {
+            "field": 4,
+            "value": "Text Label"
+          }
+        ]
+      }
+    ]
+  }
+}
